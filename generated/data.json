@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 221,
+      "date": "2026-11-29",
+      "kevAdded": 0,
+      "knownExploited": 1,
+      "projects": 18,
+      "releases": 1,
+      "techEntries": 13
+    },
+    {
       "cves": 712,
       "date": "2026-11-28",
       "kevAdded": 3,
@@ -659,16 +668,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-11-27",
-    "date": "2026-11-28",
-    "daysObserved": 73,
-    "generatedAt": "2026-11-28T01:35:32.119423+00:00",
-    "snapshots": 73,
+    "coveredDate": "2026-11-28",
+    "date": "2026-11-29",
+    "daysObserved": 74,
+    "generatedAt": "2026-11-28T23:53:39.097522+00:00",
+    "snapshots": 74,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": -137,
+      "daily_growth": 14,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -676,11 +685,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201728,
+      "stars": 201742,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": -4,
+      "daily_growth": 12,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -688,11 +697,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143741,
+      "stars": 143753,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": -326,
+      "daily_growth": 12,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -700,11 +709,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139834,
+      "stars": 139846,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": -122,
+      "daily_growth": 10,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -712,11 +721,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 129260,
+      "stars": 129270,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": -124,
+      "daily_growth": 17,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -724,11 +733,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123918,
+      "stars": 123935,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": -101,
+      "daily_growth": 23,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -736,11 +745,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122443,
+      "stars": 122466,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": -72,
+      "daily_growth": 23,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -748,11 +757,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115492,
+      "stars": 115515,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": -97,
+      "daily_growth": 15,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -760,11 +769,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105693,
+      "stars": 105708,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 4,
+      "daily_growth": 13,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -772,11 +781,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 98857,
+      "stars": 98870,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": -179,
+      "daily_growth": -13,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -784,224 +793,234 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91746,
+      "stars": 91733,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "kind": "patch",
+      "project": "rust",
+      "publishedAt": "2026-11-27T19:31:41Z",
+      "repository": "rust-lang/rust",
+      "source": "GitHub",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.100.1",
+      "version": "1.100.1"
+    }
+  ],
   "security": {
-    "critical": 54,
-    "high": 266,
+    "critical": 24,
+    "high": 82,
     "kevCatalogTotal": 1808,
     "latest": [
       {
-        "cvss_score": 7.7,
-        "cvss_version": "3.1",
-        "description": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation depends on conditions beyond the attacker's control and requires user interaction in that a victim must open a malicious file. Scope…",
-        "id": "CVE-2026-132876",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T18:16:46.217",
-        "publishedAt": "2026-11-27T18:16:46.217",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132876"
-      },
-      {
-        "cvss_score": 5.1,
+        "cvss_score": 6.9,
         "cvss_version": "4.0",
-        "description": "SunEditor from 3.0.0 before 3.4.3 contains a stored cross-site scripting vulnerability in the codeBlock plugin that allows attackers to inject script via entity-encoded pre language class values. Attackers can store content whose language- class decodes to HTML written via innerHTML into the hover button, executing script when victims hover over the block.",
-        "id": "CVE-2026-137557",
+        "description": "A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the file internal/httpx/runtime_api.go of the component Runtime Management API. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The patch is named 69cc02fabbd35f980d471d67306a035f9a5c9a9e. Applying a patch is the recommended action to…",
+        "id": "CVE-2026-138077",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:25:14.573",
-        "publishedAt": "2026-11-26T16:18:09.680",
+        "lastModifiedAt": "2026-11-28T18:17:27.850",
+        "publishedAt": "2026-11-28T18:17:27.610",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "SunEditor from 3.0.0 before 3.4.3 contains a stored cross-site scripting vulnerability in the codeBlock plugin that allows attackers to inject script via…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137557"
+        "title": "A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the file internal/httpx/runtime_api.go of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138077"
       },
       {
-        "cvss_score": 8.5,
+        "cvss_score": 6.3,
         "cvss_version": "4.0",
-        "description": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability in libavfilter/vf_boxblur.c because query_formats() accepts pixel formats deeper than 16 bits while the blur temporary buffers hold only 2 bytes per pixel. Attackers can supply crafted 32-bit float media, such as PFM or OpenEXR images, that when processed by the boxblur filter overflow the temporary buffers, crashing…",
-        "id": "CVE-2026-137907",
+        "description": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file api/src/tv-modules/auth/AuthController.ts of the component Magic-link Login. Such manipulation leads to improper restriction of excessive authentication attempts. It is possible to launch the attack remotely. The attack requires a high level of complexity. The exploitability…",
+        "id": "CVE-2026-138076",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:21:30.633",
-        "publishedAt": "2026-11-27T13:17:25.483",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-11-28T18:17:27.473",
+        "publishedAt": "2026-11-28T18:17:26.277",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability in libavfilter/vf_boxblur.c because query_formats() accepts pixel formats deeper than 16…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137907"
+        "title": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138076"
+      },
+      {
+        "cvss_score": 6.8,
+        "cvss_version": "4.0",
+        "description": "Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that allows attackers to crash applications via crafted Ogre binary .mesh files. Attackers can supply a large vertex count that wraps the 32-bit size calculation, desynchronising parsing and causing aiScene teardown to delete uninitialised mesh pointers.",
+        "id": "CVE-2026-138301",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-28T17:16:44.840",
+        "publishedAt": "2026-11-28T17:16:44.840",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that allows attackers to crash applications…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138301"
+      },
+      {
+        "cvss_score": 4.8,
+        "cvss_version": "4.0",
+        "description": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll exceptions on malformed XML attributes. Attackers can craft a document with non-numeric or out-of-range char_offset, frame_width, frame_height, col_max, or time attributes to repeatedly crash CherryTree and block access to content.",
+        "id": "CVE-2026-138300",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-28T17:16:44.697",
+        "publishedAt": "2026-11-28T17:16:44.697",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138300"
       },
       {
         "cvss_score": 5.7,
         "cvss_version": "4.0",
-        "description": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_receive_packet() in libavcodec/libsvtav1.c that returns without unreferencing the queued input frame when eb_send_frame() fails. Attackers can supply crafted video in which some frames lack Dolby Vision metadata to an SVT-AV1 encode with Dolby Vision RPU coding enabled, leaking each rejected frame's buffers or aborting in…",
-        "id": "CVE-2026-137908",
+        "description": "CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows attackers to read local files by building blocked command names with TeX macro expansion. Attackers can craft a document with a LaTeX node using \\csname verbatiminput\\endcsname to render user-readable files into the embedded note image when opened.",
+        "id": "CVE-2026-138299",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:21:21.980",
-        "publishedAt": "2026-11-27T13:17:25.660",
+        "lastModifiedAt": "2026-11-28T17:16:44.540",
+        "publishedAt": "2026-11-28T17:16:44.540",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_receive_packet() in libavcodec/libsvtav1.c that returns without unreferencing the queued input…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137908"
+        "title": "CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows attackers to read local files by building…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138299"
       },
       {
-        "cvss_score": 5.8,
+        "cvss_score": 6.9,
         "cvss_version": "4.0",
-        "description": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_encode_frame() in libavcodec/pcxenc.c that rounds each row up to an even number of bytes and run-length encodes that many bytes from the input frame. Attackers who control the width of images encoded to PCX by an application that supplies tightly packed frames can make the encoder read past the end of the frame buffer, crashing…",
-        "id": "CVE-2026-137910",
+        "description": "Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view_parse_oid() that allows authenticated attackers with SNMP write access to corrupt heap memory. Attackers can send a single SET to vacmViewTreeFamilyTable whose index begins with sub-identifier 4294967295, causing a one-byte write before a malloc(0) allocation and crashing snmpd.",
+        "id": "CVE-2026-138295",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:20:51.500",
-        "publishedAt": "2026-11-27T13:17:26.047",
+        "lastModifiedAt": "2026-11-28T17:16:44.373",
+        "publishedAt": "2026-11-28T17:16:44.373",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_encode_frame() in libavcodec/pcxenc.c that rounds each row up to an even number of bytes…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137910"
+        "title": "Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view_parse_oid() that allows authenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138295"
       },
       {
-        "cvss_score": 5.8,
+        "cvss_score": 8.7,
         "cvss_version": "4.0",
-        "description": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_encode_frame() in libavcodec/xwdenc.c that copies each RGB24 or BGR24 row using the padded XWD scanline size instead of the pixel row size. Attackers who control the width of video encoded to XWD by an application that supplies tightly packed frames can make the encoder read past the frame buffer, crashing the application or…",
-        "id": "CVE-2026-137911",
+        "description": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.",
+        "id": "CVE-2026-138294",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:20:44.937",
-        "publishedAt": "2026-11-27T13:17:26.230",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_encode_frame() in libavcodec/xwdenc.c that copies each RGB24 or BGR24 row using the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137911"
-      },
-      {
-        "cvss_score": 7.2,
-        "cvss_version": "3.1",
-        "description": "The Easy Form Builder by WhiteStudio – Drag & Drop Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via esign 'value' Field via Cross-Type 'r_matrix' Poisoning in all versions up to, and including, 4.3.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will…",
-        "id": "CVE-2026-95810",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:03.530",
-        "publishedAt": "2026-11-26T15:17:45.040",
+        "lastModifiedAt": "2026-11-28T17:16:44.330",
+        "publishedAt": "2026-11-28T17:16:44.200",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "The Easy Form Builder by WhiteStudio – Drag & Drop Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via esign 'value' Field via…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95810"
+        "title": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138294"
       },
       {
-        "cvss_score": 7.2,
-        "cvss_version": "3.1",
-        "description": "The Lenix Leads Collector plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Form Field Name in all versions up to, and including, 2.0.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is exploitable because…",
-        "id": "CVE-2026-85416",
+        "cvss_score": 8.3,
+        "cvss_version": "4.0",
+        "description": "emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject hidden recipients by abusing nested comments, semicolons, or backslash escapes. Attackers can craft recipient strings that pass conformant-parser allow lists but make emailjs send RCPT TO commands to attacker-chosen addresses, disclosing message content.",
+        "id": "CVE-2026-138293",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:03.387",
-        "publishedAt": "2026-11-26T16:18:12.440",
+        "lastModifiedAt": "2026-11-28T17:16:44.050",
+        "publishedAt": "2026-11-28T17:16:44.050",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "The Lenix Leads Collector plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Form Field Name in all versions up to, and including, 2.0.0 due…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85416"
-      },
-      {
-        "cvss_score": 6.0,
-        "cvss_version": "4.0",
-        "description": "Nmap before 7.992 contains an infinite loop vulnerability in the process_write function of the NSE tn3270.lua library, whose write loop does not advance when it processes a malformed Repeat to Address (RA) order. A malicious TN3270 server on a scanned host can embed a single 6-byte malformed RA order in an ordinary screen-write data stream after a normal negotiation, causing a permanent 100% CPU…",
-        "id": "CVE-2026-81416",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:03.243",
-        "publishedAt": "2026-11-25T18:18:56.720",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Nmap before 7.992 contains an infinite loop vulnerability in the process_write function of the NSE tn3270.lua library, whose write loop does not advance when…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81416"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "Nmap before 7.992 contains an infinite loop vulnerability in the ConfCreateResponse GCC block parser of the NSE rdp.lua library, which does not check that each block advances the read position. A malicious RDP server on a scanned host can include a single malformed zero-length block in an otherwise valid handshake, causing a permanent 100% CPU hang of the Nmap process that the script-timeout…",
-        "id": "CVE-2026-81411",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:03.090",
-        "publishedAt": "2026-11-25T18:18:55.963",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Nmap before 7.992 contains an infinite loop vulnerability in the ConfCreateResponse GCC block parser of the NSE rdp.lua library, which does not check that each…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81411"
-      },
-      {
-        "cvss_score": 6.0,
-        "cvss_version": "4.0",
-        "description": "Nmap before 7.992 contains a hardcoded cryptographic key vulnerability in the DHCAST128 login of the NSE afp.lua library, which uses a fixed, publicly known Diffie-Hellman private exponent. A passive observer of the network traffic between Nmap and an Apple Filing Protocol server can compute the shared secret from the hardcoded exponent and the server's public value and decrypt the password…",
-        "id": "CVE-2026-81407",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:02.940",
-        "publishedAt": "2026-11-25T18:18:55.340",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Nmap before 7.992 contains a hardcoded cryptographic key vulnerability in the DHCAST128 login of the NSE afp.lua library, which uses a fixed, publicly known…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81407"
-      },
-      {
-        "cvss_score": 2.9,
-        "cvss_version": "3.1",
-        "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Observable Timing Discrepancy vulnerability. A low privileged remote attacker could potentially exploit this vulnerability, leading to Session theft.",
-        "id": "CVE-2026-81055",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:02.803",
-        "publishedAt": "2026-11-27T17:18:02.803",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Observable Timing Discrepancy vulnerability. A low privileged remote…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81055"
+        "title": "emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject hidden recipients by abusing nested…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138293"
       },
       {
         "cvss_score": 5.5,
-        "cvss_version": "3.1",
-        "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
-        "id": "CVE-2026-81054",
+        "cvss_version": "4.0",
+        "description": "A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function of the file sm-core/src/main/resources/authentication.properties. This manipulation causes use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits…",
+        "id": "CVE-2026-138075",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:02.673",
-        "publishedAt": "2026-11-27T17:18:02.673",
+        "lastModifiedAt": "2026-11-28T17:16:44.010",
+        "publishedAt": "2026-11-28T17:16:43.857",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81054"
+        "title": "A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138075"
       },
       {
-        "cvss_score": 6.7,
-        "cvss_version": "3.1",
-        "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability. A low privileged remote attacker could potentially exploit this vulnerability, leading to Denial of service.",
-        "id": "CVE-2026-81053",
+        "cvss_score": 5.5,
+        "cvss_version": "4.0",
+        "description": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The project maintainer announces, that a separate auth certification center will…",
+        "id": "CVE-2026-138074",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:02.527",
-        "publishedAt": "2026-11-27T17:18:02.527",
+        "lastModifiedAt": "2026-11-28T17:16:43.813",
+        "publishedAt": "2026-11-28T17:16:43.657",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Concurrent Execution using Shared Resource with Improper…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81053"
+        "title": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138074"
       },
       {
-        "cvss_score": 2.9,
-        "cvss_version": "3.1",
-        "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insufficient Logging vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Session theft.",
-        "id": "CVE-2026-81050",
+        "cvss_score": 6.3,
+        "cvss_version": "4.0",
+        "description": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty allowedMimeTypes list was treated as \"no restriction\". Forms containing upload elements without any configured MIME type, for example in manually created form definitions or when all MIME types were deselected in the form editor, accepted any…",
+        "id": "CVE-2026-125163",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-27T17:18:02.397",
-        "publishedAt": "2026-11-27T17:18:02.397",
-        "severity": "LOW",
+        "lastModifiedAt": "2026-11-28T17:16:42.533",
+        "publishedAt": "2026-11-17T11:17:25.473",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insufficient Logging vulnerability. An unauthenticated local attacker…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81050"
+        "title": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125163"
+      },
+      {
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "Worklenz before 3.4.3 fails to properly validate the sort-field query parameter in pagination helper functions, allowing authenticated users to inject arbitrary PostgreSQL expressions into ORDER BY clauses. Attackers can use time-based and boolean-based blind SQL injection techniques to extract sensitive database content including password hashes from other tenants. This is an incomplete fix for…",
+        "id": "CVE-2026-85388",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-28T16:16:49.400",
+        "publishedAt": "2026-09-03T19:17:30.403",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Worklenz before 3.4.3 fails to properly validate the sort-field query parameter in pagination helper functions, allowing authenticated users to inject…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85388"
+      },
+      {
+        "cvss_score": 9.2,
+        "cvss_version": "4.0",
+        "description": "AVideo before 29.1.0 contains an OS command injection vulnerability in the ffmpeg.json.php endpoint where notifyCode and callback parameters are concatenated into a shell command without escaping. Attackers who can craft a valid encrypted payload can inject arbitrary shell metacharacters into these fields to execute OS commands as the web-server user.",
+        "id": "CVE-2026-63305",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-28T16:16:48.837",
+        "publishedAt": "2026-07-16T13:16:33.460",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "AVideo before 29.1.0 contains an OS command injection vulnerability in the ffmpeg.json.php endpoint where notifyCode and callback parameters are concatenated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63305"
+      },
+      {
+        "cvss_score": 9.2,
+        "cvss_version": "4.0",
+        "description": "AVideo before 29.1.0 contains an OS command injection vulnerability in plugin/API/standAlone/functions.php where the listFFmpegProcesses() function interpolates unsanitized keyword parameters inside single quotes without escaping. Attackers who can craft a valid encrypted codeToExec payload can break out of the single-quoted grep context and execute arbitrary OS commands as the web-server user.",
+        "id": "CVE-2026-63304",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-28T16:16:48.420",
+        "publishedAt": "2026-07-16T13:16:33.320",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "AVideo before 29.1.0 contains an OS command injection vulnerability in plugin/API/standAlone/functions.php where the listFFmpegProcesses() function…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63304"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate that allows unprivileged local users to corrupt kernel memory via crafted extended-attribute responses. Attackers can mount a WinFsp file system and answer QueryEa or SetEa requests with malformed NextEntryOffset values, writing zero bytes past the pool allocation to crash the…",
+        "id": "CVE-2026-138262",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-28T16:16:48.260",
+        "publishedAt": "2026-11-28T16:16:48.260",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate that allows unprivileged local users to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138262"
       }
     ],
-    "low": 45,
-    "medium": 333,
+    "low": 18,
+    "medium": 89,
     "none": 0,
-    "unscored": 14
+    "unscored": 8
   },
   "snapshot": {
-    "cves": 712,
-    "kevAdded": 3,
-    "knownExploited": 13,
+    "cves": 221,
+    "kevAdded": 0,
+    "knownExploited": 1,
     "projects": 18,
-    "releases": 0,
-    "techEntries": 24
+    "releases": 1,
+    "techEntries": 13
   },
   "sources": {
     "opensource": {
@@ -1015,7 +1034,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 0,
+        "inWindow": 1,
         "status": "partial",
         "total": 52
       }
@@ -1023,27 +1042,35 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 3,
-        "status": "success",
+        "inWindow": 0,
+        "status": "empty",
         "total": 1808
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 712,
+        "inWindow": 221,
         "status": "success",
-        "total": 712
+        "total": 221
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 24,
+        "inWindow": 13,
         "status": "success",
         "total": 229
       }
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-28T08:34:00+00:00",
+      "source": "The Register",
+      "summary": "A fun demo has the potential to flip computing inside-out",
+      "title": "Unkernel and Trynix just transported computing to 2035",
+      "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"
+    },
     {
       "category": "security",
       "publishedAt": "2026-11-27T10:01:00+00:00",
@@ -1139,30 +1166,6 @@
       "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
       "title": "Backblaze explains why it's sharing customer information with advertisers",
       "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-25T17:01:00+00:00",
-      "source": "The Register",
-      "summary": "It's not our fault if you've implemented it wrong",
-      "title": "Microsoft's NTLM security changes trip up third-party logins",
-      "url": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-25T16:40:16+00:00",
-      "source": "The Register",
-      "summary": "FinCEN takes systems offline and extends filing deadlines while investigating 'unauthorized access'",
-      "title": "US Treasury financial crimes unit becomes latest fed breach victim",
-      "url": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-11-25T16:00:00+00:00",
-      "source": "GitHub Blog",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
-      "title": "Art of play in the age of AI",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/"
     }
   ]
 }
