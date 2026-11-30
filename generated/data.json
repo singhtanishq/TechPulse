@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 120,
+      "date": "2026-11-30",
+      "kevAdded": 0,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 4
+    },
+    {
       "cves": 221,
       "date": "2026-11-29",
       "kevAdded": 0,
@@ -668,16 +677,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-11-28",
-    "date": "2026-11-29",
-    "daysObserved": 74,
-    "generatedAt": "2026-11-28T23:53:39.097522+00:00",
-    "snapshots": 74,
+    "coveredDate": "2026-11-29",
+    "date": "2026-11-30",
+    "daysObserved": 75,
+    "generatedAt": "2026-11-30T00:38:51.704710+00:00",
+    "snapshots": 75,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 14,
+      "daily_growth": 99,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -685,11 +694,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201742,
+      "stars": 201841,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 12,
+      "daily_growth": 86,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -697,11 +706,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143753,
+      "stars": 143839,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 12,
+      "daily_growth": 103,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -709,11 +718,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139846,
+      "stars": 139949,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 10,
+      "daily_growth": 96,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -721,11 +730,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 129270,
+      "stars": 129366,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 17,
+      "daily_growth": 105,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -733,11 +742,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123935,
+      "stars": 124040,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 23,
+      "daily_growth": 126,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -745,11 +754,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122466,
+      "stars": 122592,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 23,
+      "daily_growth": 114,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -757,11 +766,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115515,
+      "stars": 115629,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 15,
+      "daily_growth": 45,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -769,11 +778,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105708,
+      "stars": 105753,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 13,
+      "daily_growth": 93,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -781,11 +790,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 98870,
+      "stars": 98963,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": -13,
+      "daily_growth": 88,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -793,234 +802,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91733,
+      "stars": 91821,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [
-    {
-      "kind": "patch",
-      "project": "rust",
-      "publishedAt": "2026-11-27T19:31:41Z",
-      "repository": "rust-lang/rust",
-      "source": "GitHub",
-      "url": "https://github.com/rust-lang/rust/releases/tag/1.100.1",
-      "version": "1.100.1"
-    }
-  ],
+  "releases": [],
   "security": {
-    "critical": 24,
-    "high": 82,
+    "critical": 20,
+    "high": 18,
     "kevCatalogTotal": 1808,
     "latest": [
       {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the file internal/httpx/runtime_api.go of the component Runtime Management API. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The patch is named 69cc02fabbd35f980d471d67306a035f9a5c9a9e. Applying a patch is the recommended action to…",
-        "id": "CVE-2026-138077",
+        "cvss_score": 7.7,
+        "cvss_version": "3.1",
+        "description": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely on Forgejo for authentication. It allows an authenticated user to set an unverified secondary email address as their primary email address when [service] REGISTER_EMAIL_CONFIRM is enabled. Although the web UI hides the \"Make primary\" button…",
+        "id": "CVE-2026-138408",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T18:17:27.850",
-        "publishedAt": "2026-11-28T18:17:27.610",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the file internal/httpx/runtime_api.go of the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138077"
-      },
-      {
-        "cvss_score": 6.3,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file api/src/tv-modules/auth/AuthController.ts of the component Magic-link Login. Such manipulation leads to improper restriction of excessive authentication attempts. It is possible to launch the attack remotely. The attack requires a high level of complexity. The exploitability…",
-        "id": "CVE-2026-138076",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T18:17:27.473",
-        "publishedAt": "2026-11-28T18:17:26.277",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138076"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "4.0",
-        "description": "Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that allows attackers to crash applications via crafted Ogre binary .mesh files. Attackers can supply a large vertex count that wraps the 32-bit size calculation, desynchronising parsing and causing aiScene teardown to delete uninitialised mesh pointers.",
-        "id": "CVE-2026-138301",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.840",
-        "publishedAt": "2026-11-28T17:16:44.840",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that allows attackers to crash applications…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138301"
-      },
-      {
-        "cvss_score": 4.8,
-        "cvss_version": "4.0",
-        "description": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll exceptions on malformed XML attributes. Attackers can craft a document with non-numeric or out-of-range char_offset, frame_width, frame_height, col_max, or time attributes to repeatedly crash CherryTree and block access to content.",
-        "id": "CVE-2026-138300",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.697",
-        "publishedAt": "2026-11-28T17:16:44.697",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138300"
-      },
-      {
-        "cvss_score": 5.7,
-        "cvss_version": "4.0",
-        "description": "CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows attackers to read local files by building blocked command names with TeX macro expansion. Attackers can craft a document with a LaTeX node using \\csname verbatiminput\\endcsname to render user-readable files into the embedded note image when opened.",
-        "id": "CVE-2026-138299",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.540",
-        "publishedAt": "2026-11-28T17:16:44.540",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows attackers to read local files by building…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138299"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view_parse_oid() that allows authenticated attackers with SNMP write access to corrupt heap memory. Attackers can send a single SET to vacmViewTreeFamilyTable whose index begins with sub-identifier 4294967295, causing a one-byte write before a malloc(0) allocation and crashing snmpd.",
-        "id": "CVE-2026-138295",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.373",
-        "publishedAt": "2026-11-28T17:16:44.373",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view_parse_oid() that allows authenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138295"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.",
-        "id": "CVE-2026-138294",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.330",
-        "publishedAt": "2026-11-28T17:16:44.200",
+        "lastModifiedAt": "2026-11-29T18:17:09.047",
+        "publishedAt": "2026-11-29T18:17:08.923",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138294"
+        "title": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138408"
       },
       {
-        "cvss_score": 8.3,
+        "cvss_score": 1.8,
         "cvss_version": "4.0",
-        "description": "emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject hidden recipients by abusing nested comments, semicolons, or backslash escapes. Attackers can craft recipient strings that pass conformant-parser allow lists but make emailjs send RCPT TO commands to attacker-chosen addresses, disclosing message content.",
-        "id": "CVE-2026-138293",
+        "description": "A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of the file mobilerun/config_manager/loader.py. The manipulation results in insecure default initialization of resource. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits…",
+        "id": "CVE-2026-138292",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.050",
-        "publishedAt": "2026-11-28T17:16:44.050",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-11-29T18:17:08.877",
+        "publishedAt": "2026-11-29T18:17:08.730",
+        "severity": "LOW",
         "source": "NVD",
-        "title": "emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject hidden recipients by abusing nested…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138293"
+        "title": "A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138292"
       },
       {
-        "cvss_score": 5.5,
+        "cvss_score": 1.9,
         "cvss_version": "4.0",
-        "description": "A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function of the file sm-core/src/main/resources/authentication.properties. This manipulation causes use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits…",
-        "id": "CVE-2026-138075",
+        "description": "A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle_llm_input of the file mobilerun/agent/fast_agent/fast_agent.py of the component FastAgent Coordinate-Action Guard. The manipulation leads to not failing securely. The attack can only be performed from a local environment. The exploit is publicly available and might be used. The…",
+        "id": "CVE-2026-138291",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:44.010",
-        "publishedAt": "2026-11-28T17:16:43.857",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-11-29T18:17:08.683",
+        "publishedAt": "2026-11-29T18:17:08.540",
+        "severity": "LOW",
         "source": "NVD",
-        "title": "A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138075"
+        "title": "A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle_llm_input of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138291"
       },
       {
-        "cvss_score": 5.5,
+        "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The project maintainer announces, that a separate auth certification center will…",
-        "id": "CVE-2026-138074",
+        "description": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+        "id": "CVE-2026-138290",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:43.813",
-        "publishedAt": "2026-11-28T17:16:43.657",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-11-29T18:17:08.490",
+        "publishedAt": "2026-11-29T18:17:07.420",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138074"
-      },
-      {
-        "cvss_score": 6.3,
-        "cvss_version": "4.0",
-        "description": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty allowedMimeTypes list was treated as \"no restriction\". Forms containing upload elements without any configured MIME type, for example in manually created form definitions or when all MIME types were deselected in the form editor, accepted any…",
-        "id": "CVE-2026-125163",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T17:16:42.533",
-        "publishedAt": "2026-11-17T11:17:25.473",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125163"
+        "title": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290"
       },
       {
         "cvss_score": 8.6,
         "cvss_version": "4.0",
-        "description": "Worklenz before 3.4.3 fails to properly validate the sort-field query parameter in pagination helper functions, allowing authenticated users to inject arbitrary PostgreSQL expressions into ORDER BY clauses. Attackers can use time-based and boolean-based blind SQL injection techniques to extract sensitive database content including password hashes from other tenants. This is an incomplete fix for…",
-        "id": "CVE-2026-85388",
+        "description": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has been made public and could be used.",
+        "id": "CVE-2026-138289",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T16:16:49.400",
-        "publishedAt": "2026-09-03T19:17:30.403",
+        "lastModifiedAt": "2026-11-29T17:17:28.810",
+        "publishedAt": "2026-11-29T17:17:28.667",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Worklenz before 3.4.3 fails to properly validate the sort-field query parameter in pagination helper functions, allowing authenticated users to inject…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85388"
+        "title": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289"
       },
       {
-        "cvss_score": 9.2,
+        "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "AVideo before 29.1.0 contains an OS command injection vulnerability in the ffmpeg.json.php endpoint where notifyCode and callback parameters are concatenated into a shell command without escaping. Attackers who can craft a valid encrypted payload can inject arbitrary shell metacharacters into these fields to execute OS commands as the web-server user.",
-        "id": "CVE-2026-63305",
+        "description": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+        "id": "CVE-2026-138288",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T16:16:48.837",
-        "publishedAt": "2026-07-16T13:16:33.460",
+        "lastModifiedAt": "2026-11-29T17:17:28.623",
+        "publishedAt": "2026-11-29T17:17:28.480",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "AVideo before 29.1.0 contains an OS command injection vulnerability in the ffmpeg.json.php endpoint where notifyCode and callback parameters are concatenated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63305"
+        "title": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288"
       },
       {
-        "cvss_score": 9.2,
+        "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "AVideo before 29.1.0 contains an OS command injection vulnerability in plugin/API/standAlone/functions.php where the listFFmpegProcesses() function interpolates unsanitized keyword parameters inside single quotes without escaping. Attackers who can craft a valid encrypted codeToExec payload can break out of the single-quoted grep context and execute arbitrary OS commands as the web-server user.",
-        "id": "CVE-2026-63304",
+        "description": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+        "id": "CVE-2026-138287",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T16:16:48.420",
-        "publishedAt": "2026-07-16T13:16:33.320",
+        "lastModifiedAt": "2026-11-29T17:17:28.437",
+        "publishedAt": "2026-11-29T17:17:28.297",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "AVideo before 29.1.0 contains an OS command injection vulnerability in plugin/API/standAlone/functions.php where the listFFmpegProcesses() function…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63304"
+        "title": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
       },
       {
-        "cvss_score": 6.9,
+        "cvss_score": 10.0,
         "cvss_version": "4.0",
-        "description": "WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate that allows unprivileged local users to corrupt kernel memory via crafted extended-attribute responses. Attackers can mount a WinFsp file system and answer QueryEa or SetEa requests with malformed NextEntryOffset values, writing zero bytes past the pool allocation to crash the…",
-        "id": "CVE-2026-138262",
+        "description": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The…",
+        "id": "CVE-2026-138286",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-28T16:16:48.260",
-        "publishedAt": "2026-11-28T16:16:48.260",
+        "lastModifiedAt": "2026-11-29T17:17:28.247",
+        "publishedAt": "2026-11-29T17:17:27.180",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
+      },
+      {
+        "cvss_score": 2.3,
+        "cvss_version": "4.0",
+        "description": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through apiChunkUploadRequestComplete. Attackers can upload chunks through a link with a larger limit and complete via a smaller-limit link, storing oversized files and consuming server storage.",
+        "id": "CVE-2026-138383",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:55.357",
+        "publishedAt": "2026-11-29T16:17:55.357",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138383"
+      },
+      {
+        "cvss_score": 7.3,
+        "cvss_version": "4.0",
+        "description": "Open Asset Import Library (assimp) 5.3.0 through 6.0.6 contains a use-after-free and double free vulnerability in the IRR importer (IRRLoader.cpp) caused by stale camera and light pointers. Attackers can supply a crafted .irr file with camera or light nodes to applications reusing an Importer instance, corrupting heap memory to cause crashes or potentially code execution.",
+        "id": "CVE-2026-138382",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:55.203",
+        "publishedAt": "2026-11-29T16:17:55.203",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Open Asset Import Library (assimp) 5.3.0 through 6.0.6 contains a use-after-free and double free vulnerability in the IRR importer (IRRLoader.cpp) caused by…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138382"
+      },
+      {
+        "cvss_score": 7.7,
+        "cvss_version": "4.0",
+        "description": "A security vulnerability has been detected in Tenda FH1201 1.2.0.19(946). Impacted is the function webCgiGetUploadFile of the file /cgi-bin/UploadCfg of the component Httpd Service. The manipulation of the argument boundary leads to stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+        "id": "CVE-2026-138285",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:55.153",
+        "publishedAt": "2026-11-29T16:17:55.013",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A security vulnerability has been detected in Tenda FH1201 1.2.0.19(946). Impacted is the function webCgiGetUploadFile of the file /cgi-bin/UploadCfg of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138285"
+      },
+      {
+        "cvss_score": 7.7,
+        "cvss_version": "4.0",
+        "description": "A weakness has been identified in Tenda FH1201 1.2.0.19(946). This issue affects the function authSecurityHandler of the file /bin/httpd of the component Login Authentication Handler. Executing a manipulation of the argument mitUSERNAME can lead to stack-based buffer overflow. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+        "id": "CVE-2026-138284",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:54.973",
+        "publishedAt": "2026-11-29T16:17:54.677",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A weakness has been identified in Tenda FH1201 1.2.0.19(946). This issue affects the function authSecurityHandler of the file /bin/httpd of the component Login…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138284"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "4.0",
+        "description": "A security flaw has been discovered in Tenda FH1201 1.2.0.19(946). This vulnerability affects the function UploadCfg of the file /bin/httpd. Performing a manipulation results in insufficient verification of data authenticity. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks.",
+        "id": "CVE-2026-138283",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:54.337",
+        "publishedAt": "2026-11-29T16:17:53.963",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate that allows unprivileged local users to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138262"
+        "title": "A security flaw has been discovered in Tenda FH1201 1.2.0.19(946). This vulnerability affects the function UploadCfg of the file /bin/httpd. Performing a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138283"
+      },
+      {
+        "cvss_score": 7.7,
+        "cvss_version": "4.0",
+        "description": "A vulnerability was identified in Tenda FH1201 1.2.0.19(946). This affects the function TendaAte of the file /goform/ate. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely. The exploit is publicly available and might be used.",
+        "id": "CVE-2026-138282",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:53.907",
+        "publishedAt": "2026-11-29T16:17:51.550",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A vulnerability was identified in Tenda FH1201 1.2.0.19(946). This affects the function TendaAte of the file /goform/ate. Such manipulation leads to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138282"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain control of the device.",
+        "id": "CVE-2017-20292",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-29T16:17:51.280",
+        "publishedAt": "2026-11-29T16:17:51.280",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
       }
     ],
-    "low": 18,
-    "medium": 89,
+    "low": 36,
+    "medium": 45,
     "none": 0,
-    "unscored": 8
+    "unscored": 1
   },
   "snapshot": {
-    "cves": 221,
+    "cves": 120,
     "kevAdded": 0,
-    "knownExploited": 1,
+    "knownExploited": 0,
     "projects": 18,
-    "releases": 1,
-    "techEntries": 13
+    "releases": 0,
+    "techEntries": 4
   },
   "sources": {
     "opensource": {
@@ -1034,7 +1033,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 1,
+        "inWindow": 0,
         "status": "partial",
         "total": 52
       }
@@ -1048,15 +1047,15 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 221,
+        "inWindow": 120,
         "status": "success",
-        "total": 221
+        "total": 120
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 13,
+        "inWindow": 4,
         "status": "success",
         "total": 229
       }
@@ -1094,78 +1093,6 @@
       "summary": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
       "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
       "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-11-26T18:15:00+00:00",
-      "source": "The Register",
-      "summary": "Upstart engine gets downloadable macOS and Linux builds, but no security guarantees",
-      "title": "Indie web browser Ladybird enters alpha testing",
-      "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T16:16:00+00:00",
-      "source": "The Register",
-      "summary": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
-      "title": "UK privacy watchdog faces probe into its workplace culture",
-      "url": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T15:29:00+00:00",
-      "source": "The Register",
-      "summary": "The latest attack in spate of similar incidents targeting booking systems globally",
-      "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-      "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T14:02:00+00:00",
-      "source": "The Register",
-      "summary": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
-      "title": "Wyoming uranium operation shuts down after cyberattack",
-      "url": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T13:22:00+00:00",
-      "source": "The Register",
-      "summary": "Never put the backup server in the same Windows domain as production",
-      "title": "Company was religious about backups but sinned by leaving them exposed",
-      "url": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T11:02:00+00:00",
-      "source": "The Register",
-      "summary": "An intruder planted malicious code in backend services, but the biz insists passwords are safe",
-      "title": "Hackers help themselves to 1Password's source code and customer data",
-      "url": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T09:30:00+00:00",
-      "source": "The Register",
-      "summary": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
-      "title": "UK Home Office waved through border system without a working fix for bad data",
-      "url": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-25T19:40:17+00:00",
-      "source": "The Register",
-      "summary": "And intruders don't always need to exploit bugs to break in",
-      "title": "The security of US water systems is even leakier than we thought",
-      "url": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-11-25T18:38:29+00:00",
-      "source": "Ars Technica",
-      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
     }
   ]
 }
