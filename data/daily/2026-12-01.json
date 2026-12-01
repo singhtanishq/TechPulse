@@ -1,0 +1,324 @@
+{
+  "coveredIstDay": "2026-11-30",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T08:41:11.979549+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 54,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201895,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 31,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 143870,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 56,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 140005,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 61,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 129427,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 60,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 124100,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 118,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122710,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 64,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115693,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 72,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105825,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 63,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99026,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 30,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91851,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 1,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": [
+      {
+        "project": "tensorflow",
+        "published_at": "2026-11-30T18:02:07Z",
+        "repository": "tensorflow/tensorflow",
+        "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0",
+        "version": "v2.22.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-61500",
+        "date_added": "2026-11-30",
+        "product": "HTTP File Server (HFS)",
+        "vendor_project": "Rejetto",
+        "vulnerability_name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-125160",
+        "date_added": "2026-11-30",
+        "product": "TYPO3 CMS",
+        "vendor_project": "TYPO3",
+        "vulnerability_name": "TYPO3 CMS Information Disclosure Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 5.5,
+        "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HCL iNotes from HCL Software allows reflected \n\n Cross-Site Scripting (XSS). \nSuccessful exploitat",
+        "id": "CVE-2026-9007",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9007"
+      },
+      {
+        "cvss": 8.5,
+        "description": "Ekia File Manager 1.2.7 exposes an exported ContentProvider without caller permissions. The provider maps a caller-controlled URI path directly to a filesystem path and supports read, write, and delet",
+        "id": "CVE-2026-81301",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81301"
+      },
+      {
+        "cvss": 6.1,
+        "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit ",
+        "id": "CVE-2026-80499",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80499"
+      },
+      {
+        "cvss": 7.8,
+        "description": "A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized ",
+        "id": "CVE-2026-78410",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78410"
+      },
+      {
+        "cvss": 7.9,
+        "description": "The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel c",
+        "id": "CVE-2026-78408",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78408"
+      },
+      {
+        "cvss": 7.1,
+        "description": "A flaw was found in MRTG. When the MRTG daemon is started as a root user and subsequently drops privileges, a local, low-privileged attacker can exploit a symbolic link (symlink) following vulnerabili",
+        "id": "CVE-2026-72694",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72694"
+      },
+      {
+        "cvss": 7.3,
+        "description": "Memory Corruption via Uncanceled AIO Requests on Error: libkcapi's one-shot AIO path can return an error before all submitted IOCBs are drained, allowing later kernel writes into caller-owned output b",
+        "id": "CVE-2026-71226",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71226"
+      },
+      {
+        "cvss": 4.3,
+        "description": "Rocket.Chat in versions before 8.8.0, 8.7.1, 8.6.2, 8.5.3, 8.4.6. 8.3.8, 8.2.8, 8.1.8, and 7.10.15, the Meteor DDP methods getThreadsList and getThreadMessages accept rid / tmid as raw, untyped parame",
+        "id": "CVE-2026-65645",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65645"
+      },
+      {
+        "cvss": 9.8,
+        "description": "'.../...//' in Microsoft Edge (Chromium-based) allows an unauthorized attacker to execute code over a network.",
+        "id": "CVE-2026-45495",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45495"
+      },
+      {
+        "cvss": 6.1,
+        "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Edge (Chromium-based) allows an unauthorized attacker to perform spoofing over a network.",
+        "id": "CVE-2026-45494",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45494"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 96,
+      "HIGH": 431,
+      "LOW": 118,
+      "MEDIUM": 382,
+      "NONE": 0,
+      "UNSCORED": 1409
+    }
+  },
+  "snapshot": {
+    "cves": 2436,
+    "kevAdded": 2,
+    "knownExploited": 6,
+    "projects": 18,
+    "releases": 1,
+    "techEntries": 11
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 2,
+      "status": "success",
+      "total": 1810
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 1,
+      "status": "partial",
+      "total": 53
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2436,
+      "status": "success",
+      "total": 2436
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 11,
+      "status": "success",
+      "total": 229
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 3,
+      "tech": 8
+    },
+    "recent": [
+      {
+        "published_at": "2026-11-30T17:30:00+00:00",
+        "source": "GitHub Blog",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      },
+      {
+        "published_at": "2026-11-30T17:01:05+00:00",
+        "source": "Netflix",
+        "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-11-30T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What’s new in AI infrastructure and orchestration in November",
+        "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
+      },
+      {
+        "published_at": "2026-11-30T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+        "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"
+      },
+      {
+        "published_at": "2026-11-30T16:15:00+00:00",
+        "source": "The Register",
+        "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+        "url": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391"
+      },
+      {
+        "published_at": "2026-11-30T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+      },
+      {
+        "published_at": "2026-11-30T16:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+        "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/"
+      },
+      {
+        "published_at": "2026-11-30T14:23:43+00:00",
+        "source": "The Register",
+        "title": "Norway's biggest universities resist an identity crisis made in America",
+        "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264"
+      },
+      {
+        "published_at": "2026-11-30T12:52:19+00:00",
+        "source": "The Register",
+        "title": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+        "url": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325"
+      },
+      {
+        "published_at": "2026-11-30T08:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+        "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/"
+      }
+    ],
+    "sources": {
+      "GitHub Blog": 2,
+      "Google Cloud": 4,
+      "Netflix": 1,
+      "The Register": 4
+    }
+  },
+  "window": {
+    "end": "2026-11-30T18:30:00+00:00",
+    "start": "2026-11-29T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

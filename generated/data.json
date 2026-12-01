@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 2436,
+      "date": "2026-12-01",
+      "kevAdded": 2,
+      "knownExploited": 6,
+      "projects": 18,
+      "releases": 1,
+      "techEntries": 11
+    },
+    {
       "cves": 120,
       "date": "2026-11-30",
       "kevAdded": 0,
@@ -677,16 +686,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-11-29",
-    "date": "2026-11-30",
-    "daysObserved": 75,
-    "generatedAt": "2026-11-30T00:38:51.704710+00:00",
-    "snapshots": 75,
+    "coveredDate": "2026-11-30",
+    "date": "2026-12-01",
+    "daysObserved": 76,
+    "generatedAt": "2026-12-01T08:41:11.979549+00:00",
+    "snapshots": 76,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 99,
+      "daily_growth": 54,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -694,11 +703,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201841,
+      "stars": 201895,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 86,
+      "daily_growth": 31,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -706,11 +715,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143839,
+      "stars": 143870,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 103,
+      "daily_growth": 56,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -718,11 +727,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139949,
+      "stars": 140005,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 96,
+      "daily_growth": 61,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -730,11 +739,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 129366,
+      "stars": 129427,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 105,
+      "daily_growth": 60,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -742,11 +751,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 124040,
+      "stars": 124100,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 126,
+      "daily_growth": 118,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -754,11 +763,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122592,
+      "stars": 122710,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 114,
+      "daily_growth": 64,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -766,11 +775,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115629,
+      "stars": 115693,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 45,
+      "daily_growth": 72,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -778,11 +787,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105753,
+      "stars": 105825,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 93,
+      "daily_growth": 63,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -790,11 +799,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 98963,
+      "stars": 99026,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 88,
+      "daily_growth": 30,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -802,224 +811,234 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91821,
+      "stars": 91851,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "kind": "minor",
+      "project": "tensorflow",
+      "publishedAt": "2026-11-30T18:02:07Z",
+      "repository": "tensorflow/tensorflow",
+      "source": "GitHub",
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0",
+      "version": "v2.22.0"
+    }
+  ],
   "security": {
-    "critical": 20,
-    "high": 18,
-    "kevCatalogTotal": 1808,
+    "critical": 96,
+    "high": 431,
+    "kevCatalogTotal": 1810,
     "latest": [
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "3.1",
-        "description": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely on Forgejo for authentication. It allows an authenticated user to set an unverified secondary email address as their primary email address when [service] REGISTER_EMAIL_CONFIRM is enabled. Although the web UI hides the \"Make primary\" button…",
-        "id": "CVE-2026-138408",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T18:17:09.047",
-        "publishedAt": "2026-11-29T18:17:08.923",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138408"
-      },
-      {
-        "cvss_score": 1.8,
-        "cvss_version": "4.0",
-        "description": "A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of the file mobilerun/config_manager/loader.py. The manipulation results in insecure default initialization of resource. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits…",
-        "id": "CVE-2026-138292",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T18:17:08.877",
-        "publishedAt": "2026-11-29T18:17:08.730",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138292"
-      },
-      {
-        "cvss_score": 1.9,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle_llm_input of the file mobilerun/agent/fast_agent/fast_agent.py of the component FastAgent Coordinate-Action Guard. The manipulation leads to not failing securely. The attack can only be performed from a local environment. The exploit is publicly available and might be used. The…",
-        "id": "CVE-2026-138291",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T18:17:08.683",
-        "publishedAt": "2026-11-29T18:17:08.540",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle_llm_input of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138291"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
-        "id": "CVE-2026-138290",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T18:17:08.490",
-        "publishedAt": "2026-11-29T18:17:07.420",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has been made public and could be used.",
-        "id": "CVE-2026-138289",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T17:17:28.810",
-        "publishedAt": "2026-11-29T17:17:28.667",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
-        "id": "CVE-2026-138288",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T17:17:28.623",
-        "publishedAt": "2026-11-29T17:17:28.480",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
-        "id": "CVE-2026-138287",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T17:17:28.437",
-        "publishedAt": "2026-11-29T17:17:28.297",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
-      },
-      {
-        "cvss_score": 10.0,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The…",
-        "id": "CVE-2026-138286",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T17:17:28.247",
-        "publishedAt": "2026-11-29T17:17:27.180",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
-      },
-      {
-        "cvss_score": 2.3,
-        "cvss_version": "4.0",
-        "description": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through apiChunkUploadRequestComplete. Attackers can upload chunks through a link with a larger limit and complete via a smaller-limit link, storing oversized files and consuming server storage.",
-        "id": "CVE-2026-138383",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:55.357",
-        "publishedAt": "2026-11-29T16:17:55.357",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138383"
-      },
-      {
-        "cvss_score": 7.3,
-        "cvss_version": "4.0",
-        "description": "Open Asset Import Library (assimp) 5.3.0 through 6.0.6 contains a use-after-free and double free vulnerability in the IRR importer (IRRLoader.cpp) caused by stale camera and light pointers. Attackers can supply a crafted .irr file with camera or light nodes to applications reusing an Importer instance, corrupting heap memory to cause crashes or potentially code execution.",
-        "id": "CVE-2026-138382",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:55.203",
-        "publishedAt": "2026-11-29T16:17:55.203",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Open Asset Import Library (assimp) 5.3.0 through 6.0.6 contains a use-after-free and double free vulnerability in the IRR importer (IRRLoader.cpp) caused by…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138382"
-      },
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "4.0",
-        "description": "A security vulnerability has been detected in Tenda FH1201 1.2.0.19(946). Impacted is the function webCgiGetUploadFile of the file /cgi-bin/UploadCfg of the component Httpd Service. The manipulation of the argument boundary leads to stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
-        "id": "CVE-2026-138285",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:55.153",
-        "publishedAt": "2026-11-29T16:17:55.013",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A security vulnerability has been detected in Tenda FH1201 1.2.0.19(946). Impacted is the function webCgiGetUploadFile of the file /cgi-bin/UploadCfg of the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138285"
-      },
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "4.0",
-        "description": "A weakness has been identified in Tenda FH1201 1.2.0.19(946). This issue affects the function authSecurityHandler of the file /bin/httpd of the component Login Authentication Handler. Executing a manipulation of the argument mitUSERNAME can lead to stack-based buffer overflow. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
-        "id": "CVE-2026-138284",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:54.973",
-        "publishedAt": "2026-11-29T16:17:54.677",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A weakness has been identified in Tenda FH1201 1.2.0.19(946). This issue affects the function authSecurityHandler of the file /bin/httpd of the component Login…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138284"
-      },
       {
         "cvss_score": 5.5,
         "cvss_version": "4.0",
-        "description": "A security flaw has been discovered in Tenda FH1201 1.2.0.19(946). This vulnerability affects the function UploadCfg of the file /bin/httpd. Performing a manipulation results in insufficient verification of data authenticity. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks.",
-        "id": "CVE-2026-138283",
+        "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HCL iNotes from HCL Software allows reflected \n\n Cross-Site Scripting (XSS). \nSuccessful exploitation allows an attacker to execute arbitrary JavaScript in the context of another user.\n\n\nThis issue affects HCL iNotes: Release 9.0.1 fixpack 6.\n\n\n\n\nNote: This issue was originally identified on a…",
+        "id": "CVE-2026-9007",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:54.337",
-        "publishedAt": "2026-11-29T16:17:53.963",
+        "lastModifiedAt": "2026-11-30T18:19:59.573",
+        "publishedAt": "2026-07-15T16:16:52.300",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A security flaw has been discovered in Tenda FH1201 1.2.0.19(946). This vulnerability affects the function UploadCfg of the file /bin/httpd. Performing a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138283"
+        "title": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HCL iNotes from HCL Software allows reflected \n\n…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9007"
       },
       {
-        "cvss_score": 7.7,
+        "cvss_score": 8.5,
         "cvss_version": "4.0",
-        "description": "A vulnerability was identified in Tenda FH1201 1.2.0.19(946). This affects the function TendaAte of the file /goform/ate. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely. The exploit is publicly available and might be used.",
-        "id": "CVE-2026-138282",
+        "description": "Ekia File Manager 1.2.7 exposes an exported ContentProvider without caller permissions. The provider maps a caller-controlled URI path directly to a filesystem path and supports read, write, and delete operations, allowing a local application to make File Manager access files available to its process.",
+        "id": "CVE-2026-81301",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:53.907",
-        "publishedAt": "2026-11-29T16:17:51.550",
+        "lastModifiedAt": "2026-11-30T18:19:59.090",
+        "publishedAt": "2026-09-14T16:17:19.360",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A vulnerability was identified in Tenda FH1201 1.2.0.19(946). This affects the function TendaAte of the file /goform/ate. Such manipulation leads to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138282"
+        "title": "Ekia File Manager 1.2.7 exposes an exported ContentProvider without caller permissions. The provider maps a caller-controlled URI path directly to a filesystem…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81301"
       },
       {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain control of the device.",
-        "id": "CVE-2017-20292",
+        "cvss_score": 6.1,
+        "cvss_version": "3.1",
+        "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+        "id": "CVE-2026-80499",
         "known_exploited": false,
-        "lastModifiedAt": "2026-11-29T16:17:51.280",
-        "publishedAt": "2026-11-29T16:17:51.280",
+        "lastModifiedAt": "2026-11-30T18:19:58.957",
+        "publishedAt": "2026-11-27T14:17:06.457",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80499"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or…",
+        "id": "CVE-2026-78410",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:58.773",
+        "publishedAt": "2026-09-02T16:17:23.983",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78410"
+      },
+      {
+        "cvss_score": 7.9,
+        "cvss_version": "3.1",
+        "description": "The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a…",
+        "id": "CVE-2026-78408",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:58.540",
+        "publishedAt": "2026-09-02T16:17:23.687",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78408"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in MRTG. When the MRTG daemon is started as a root user and subsequently drops privileges, a local, low-privileged attacker can exploit a symbolic link (symlink) following vulnerability. By influencing or pre-placing a symlink in the process ID (PID) file path, the attacker can trick the root process into changing the ownership of an arbitrary existing file to the daemon user…",
+        "id": "CVE-2026-72694",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:58.277",
+        "publishedAt": "2026-08-11T09:17:14.493",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A flaw was found in MRTG. When the MRTG daemon is started as a root user and subsequently drops privileges, a local, low-privileged attacker can exploit a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72694"
+      },
+      {
+        "cvss_score": 7.3,
+        "cvss_version": "3.1",
+        "description": "Memory Corruption via Uncanceled AIO Requests on Error: libkcapi's one-shot AIO path can return an error before all submitted IOCBs are drained, allowing later kernel writes into caller-owned output buffers.",
+        "id": "CVE-2026-71226",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:58.033",
+        "publishedAt": "2026-08-05T13:24:47.223",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Memory Corruption via Uncanceled AIO Requests on Error: libkcapi's one-shot AIO path can return an error before all submitted IOCBs are drained, allowing later…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71226"
+      },
+      {
+        "cvss_score": 4.3,
+        "cvss_version": "3.1",
+        "description": "Rocket.Chat in versions before 8.8.0, 8.7.1, 8.6.2, 8.5.3, 8.4.6. 8.3.8, 8.2.8, 8.1.8, and 7.10.15, the Meteor DDP methods getThreadsList and getThreadMessages accept rid / tmid as raw, untyped parameters with no schema validation. A MongoDB operator object (e.g. {\"$gt\": \"4\"}) can be substituted for a string room-id or message-id. The authorization check resolves to a room the attacker already…",
+        "id": "CVE-2026-65645",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:57.810",
+        "publishedAt": "2026-08-21T04:18:14.690",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Rocket.Chat in versions before 8.8.0, 8.7.1, 8.6.2, 8.5.3, 8.4.6. 8.3.8, 8.2.8, 8.1.8, and 7.10.15, the Meteor DDP methods getThreadsList and getThreadMessages…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65645"
+      },
+      {
+        "cvss_score": 9.8,
+        "cvss_version": "3.1",
+        "description": "'.../...//' in Microsoft Edge (Chromium-based) allows an unauthorized attacker to execute code over a network.",
+        "id": "CVE-2026-45495",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:57.180",
+        "publishedAt": "2026-05-18T18:17:38.600",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
+        "title": "'.../...//' in Microsoft Edge (Chromium-based) allows an unauthorized attacker to execute code over a network.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45495"
+      },
+      {
+        "cvss_score": 6.1,
+        "cvss_version": "3.1",
+        "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Edge (Chromium-based) allows an unauthorized attacker to perform spoofing over a network.",
+        "id": "CVE-2026-45494",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:57.030",
+        "publishedAt": "2026-05-18T18:17:38.390",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Edge (Chromium-based) allows an unauthorized attacker to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45494"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "Loop with unreachable exit condition ('infinite loop') in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+        "id": "CVE-2026-42899",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:56.553",
+        "publishedAt": "2026-05-12T18:17:26.733",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Loop with unreachable exit condition ('infinite loop') in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42899"
+      },
+      {
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "User interface (ui) misrepresentation of critical information in Microsoft Edge (Chromium-based) allows an unauthorized attacker to perform spoofing over a network.",
+        "id": "CVE-2026-42891",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:56.157",
+        "publishedAt": "2026-05-12T18:17:26.207",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "User interface (ui) misrepresentation of critical information in Microsoft Edge (Chromium-based) allows an unauthorized attacker to perform spoofing over a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42891"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "Improper link resolution before file access ('link following') in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-42834",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:55.953",
+        "publishedAt": "2026-05-20T13:16:34.500",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Improper link resolution before file access ('link following') in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42834"
+      },
+      {
+        "cvss_score": 9.1,
+        "cvss_version": "3.1",
+        "description": "Execution with unnecessary privileges in Microsoft Dynamics 365 (on-premises) allows an authorized attacker to execute code over a network.",
+        "id": "CVE-2026-42833",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:55.813",
+        "publishedAt": "2026-05-12T18:17:25.933",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Execution with unnecessary privileges in Microsoft Dynamics 365 (on-premises) allows an authorized attacker to execute code over a network.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42833"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "External control of file name or path in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-41088",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-11-30T18:19:53.773",
+        "publishedAt": "2026-05-12T18:17:20.573",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "External control of file name or path in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41088"
       }
     ],
-    "low": 36,
-    "medium": 45,
+    "low": 118,
+    "medium": 382,
     "none": 0,
-    "unscored": 1
+    "unscored": 1409
   },
   "snapshot": {
-    "cves": 120,
-    "kevAdded": 0,
-    "knownExploited": 0,
+    "cves": 2436,
+    "kevAdded": 2,
+    "knownExploited": 6,
     "projects": 18,
-    "releases": 0,
-    "techEntries": 4
+    "releases": 1,
+    "techEntries": 11
   },
   "sources": {
     "opensource": {
@@ -1033,29 +1052,29 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 0,
+        "inWindow": 1,
         "status": "partial",
-        "total": 52
+        "total": 53
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 1808
+        "inWindow": 2,
+        "status": "success",
+        "total": 1810
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 120,
+        "inWindow": 2436,
         "status": "success",
-        "total": 120
+        "total": 2436
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 4,
+        "inWindow": 11,
         "status": "success",
         "total": 229
       }
@@ -1064,35 +1083,91 @@
   "technology": [
     {
       "category": "tech",
+      "publishedAt": "2026-11-30T17:30:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-30T17:01:05+00:00",
+      "source": "Netflix",
+      "summary": "",
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "What’s the difference between AI infrastructure and traditional compute infrastructure? Accelerators, for one. In a month dominated by news of GPUs and their makers, we worked to dramatically expand the TPU ecosystem with new hardware, features, and tools that make them…",
+      "title": "What’s new in AI infrastructure and orchestration in November",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "As organizations move from AI prototypes to running fleets of agents in production, many are choosing Google Kubernetes Engine (GKE) to build and run their own AI agents and Model Context Protocol (MCP) servers. GKE gives AI engineering teams the flexibility to scale open-source…",
+      "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+      "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-11-30T16:15:00+00:00",
+      "source": "The Register",
+      "summary": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+      "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+      "url": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-30T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open…",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-30T16:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Welcome to the second Cloud CISO Perspectives for November 2026. Today, Sandra Joyce highlights CISO guidance from our Security Summit earlier this month. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading…",
+      "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-11-30T14:23:43+00:00",
+      "source": "The Register",
+      "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
+      "title": "Norway's biggest universities resist an identity crisis made in America",
+      "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-11-30T12:52:19+00:00",
+      "source": "The Register",
+      "summary": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
+      "title": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+      "url": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that…",
+      "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/"
+    },
+    {
+      "category": "tech",
       "publishedAt": "2026-11-28T08:34:00+00:00",
       "source": "The Register",
       "summary": "A fun demo has the potential to flip computing inside-out",
       "title": "Unkernel and Trynix just transported computing to 2035",
       "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-27T10:01:00+00:00",
-      "source": "The Register",
-      "summary": "Pensioners assured their funds will arrive as normal",
-      "title": "British social security system techies yank services offline following 'cyber incident'",
-      "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-27T01:19:31+00:00",
-      "source": "The Register",
-      "summary": "India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data",
-      "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-      "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-11-26T19:04:00+00:00",
-      "source": "The Register",
-      "summary": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
-      "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-      "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433"
     }
   ]
 }
