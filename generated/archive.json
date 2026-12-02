@@ -1,6 +1,260 @@
 {
   "archive": [
     {
+      "date": "2026-12-02",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 76,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201971,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 47,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 143917,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 64,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 140069,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": 84,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 129511,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 74,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 124174,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 140,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122850,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 72,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 115765,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 79,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 105904,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 60,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99086,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 43,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91894,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 7,
+          "other": 0,
+          "patch": 0
+        },
+        "recent": [
+          {
+            "project": "framework",
+            "published_at": "2026-12-01T17:13:16Z",
+            "repository": "laravel/framework",
+            "url": "https://github.com/laravel/framework/releases/tag/v12.75.0",
+            "version": "v12.75.0"
+          },
+          {
+            "project": "framework",
+            "published_at": "2026-12-01T17:12:18Z",
+            "repository": "laravel/framework",
+            "url": "https://github.com/laravel/framework/releases/tag/v13.45.0",
+            "version": "v13.45.0"
+          },
+          {
+            "project": "anthropic-sdk-python",
+            "published_at": "2026-12-01T16:38:55Z",
+            "repository": "anthropics/anthropic-sdk-python",
+            "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+            "version": "v2.16.0"
+          },
+          {
+            "project": "node",
+            "published_at": "2026-11-30T23:07:40Z",
+            "repository": "nodejs/node",
+            "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
+            "version": "v24.23.0"
+          },
+          {
+            "project": "node",
+            "published_at": "2026-11-30T23:07:33Z",
+            "repository": "nodejs/node",
+            "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+            "version": "v26.14.0"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-11-30T21:21:41Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+            "version": "v3.61.0"
+          },
+          {
+            "project": "anthropic-sdk-python",
+            "published_at": "2026-11-30T19:30:21Z",
+            "repository": "anthropics/anthropic-sdk-python",
+            "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+            "version": "v2.15.0"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 131,
+          "HIGH": 630,
+          "LOW": 117,
+          "MEDIUM": 570,
+          "NONE": 0,
+          "UNSCORED": 23
+        }
+      },
+      "snapshot": {
+        "cves": 1471,
+        "kevAdded": 0,
+        "knownExploited": 6,
+        "projects": 18,
+        "releases": 7,
+        "techEntries": 30
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 0,
+          "status": "empty",
+          "total": 1810
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 7,
+          "status": "partial",
+          "total": 54
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 1471,
+          "status": "success",
+          "total": 1471
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 30,
+          "status": "success",
+          "total": 229
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 10,
+          "tech": 20
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-01T17:52:24+00:00",
+            "source": "AWS",
+            "title": "AWS builds for more ambitious agents",
+            "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+          },
+          {
+            "published_at": "2026-12-01T17:23:00+00:00",
+            "source": "The Register",
+            "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+            "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+          },
+          {
+            "published_at": "2026-12-01T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+            "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/"
+          },
+          {
+            "published_at": "2026-12-01T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+            "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/"
+          },
+          {
+            "published_at": "2026-12-01T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+            "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/"
+          },
+          {
+            "published_at": "2026-12-01T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+            "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/"
+          },
+          {
+            "published_at": "2026-12-01T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+            "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/"
+          },
+          {
+            "published_at": "2026-12-01T16:32:44+00:00",
+            "source": "AWS",
+            "title": "AWS is making a higher standard of security possible",
+            "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+          },
+          {
+            "published_at": "2026-12-01T16:30:00+00:00",
+            "source": "The Register",
+            "title": "AWS presents a new way to rein in rogue agents",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+          },
+          {
+            "published_at": "2026-12-01T14:02:00+00:00",
+            "source": "The Register",
+            "title": "Raspberry Pi moves to daily OS images in the name of security",
+            "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-01",
       "opensource": {
         "topProjects": [
@@ -16743,8 +16997,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T08:41:11.979549+00:00",
-    "totalSnapshots": 76,
+    "generatedAt": "2026-12-02T15:16:33.209039+00:00",
+    "totalSnapshots": 77,
     "warnings": []
   }
 }
