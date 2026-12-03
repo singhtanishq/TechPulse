@@ -1,6 +1,24 @@
 {
   "history": [
     {
+      "cves": 2945,
+      "date": "2026-12-04",
+      "kevAdded": 1,
+      "knownExploited": 5,
+      "projects": 18,
+      "releases": 2,
+      "techEntries": 51
+    },
+    {
+      "cves": 1392,
+      "date": "2026-12-03",
+      "kevAdded": 0,
+      "knownExploited": 13,
+      "projects": 18,
+      "releases": 6,
+      "techEntries": 43
+    },
+    {
       "cves": 1471,
       "date": "2026-12-02",
       "kevAdded": 0,
@@ -695,16 +713,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-01",
-    "date": "2026-12-02",
-    "daysObserved": 77,
-    "generatedAt": "2026-12-02T15:16:33.209039+00:00",
-    "snapshots": 77,
+    "coveredDate": "2026-12-03",
+    "date": "2026-12-04",
+    "daysObserved": 79,
+    "generatedAt": "2026-12-03T19:52:48.885744+00:00",
+    "snapshots": 79,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 76,
+      "daily_growth": 0,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -712,11 +730,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201971,
+      "stars": 201653,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 47,
+      "daily_growth": 0,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -724,11 +742,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143917,
+      "stars": 143945,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 64,
+      "daily_growth": 0,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -736,11 +754,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 140069,
+      "stars": 139735,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 84,
+      "daily_growth": 0,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -748,11 +766,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 129511,
+      "stars": 129186,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 74,
+      "daily_growth": 2,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -760,11 +778,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 124174,
+      "stars": 123836,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 140,
+      "daily_growth": 0,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -772,11 +790,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122850,
+      "stars": 122579,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 72,
+      "daily_growth": 0,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -784,11 +802,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115765,
+      "stars": 115825,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 79,
+      "daily_growth": 0,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -796,11 +814,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105904,
+      "stars": 105934,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 60,
+      "daily_growth": 0,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -808,11 +826,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99086,
+      "stars": 99118,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 43,
+      "daily_growth": 0,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -820,288 +838,243 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91894,
+      "stars": 91561,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-01T17:13:16Z",
-      "repository": "laravel/framework",
+      "kind": "patch",
+      "project": "core",
+      "publishedAt": "2026-12-03T07:08:42Z",
+      "repository": "vuejs/core",
       "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v12.75.0",
-      "version": "v12.75.0"
-    },
-    {
-      "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-01T17:12:18Z",
-      "repository": "laravel/framework",
-      "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v13.45.0",
-      "version": "v13.45.0"
-    },
-    {
-      "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-01T16:38:55Z",
-      "repository": "anthropics/anthropic-sdk-python",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "version": "v2.16.0"
-    },
-    {
-      "kind": "minor",
-      "project": "node",
-      "publishedAt": "2026-11-30T23:07:40Z",
-      "repository": "nodejs/node",
-      "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
-      "version": "v24.23.0"
-    },
-    {
-      "kind": "minor",
-      "project": "node",
-      "publishedAt": "2026-11-30T23:07:33Z",
-      "repository": "nodejs/node",
-      "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
-      "version": "v26.14.0"
+      "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
+      "version": "v3.5.47"
     },
     {
       "kind": "minor",
       "project": "openai-python",
-      "publishedAt": "2026-11-30T21:21:41Z",
+      "publishedAt": "2026-12-03T05:40:40Z",
       "repository": "openai/openai-python",
       "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
-      "version": "v3.61.0"
-    },
-    {
-      "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-11-30T19:30:21Z",
-      "repository": "anthropics/anthropic-sdk-python",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-      "version": "v2.15.0"
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "version": "v3.63.0"
     }
   ],
   "security": {
-    "critical": 131,
-    "high": 630,
-    "kevCatalogTotal": 1810,
+    "critical": 209,
+    "high": 883,
+    "kevCatalogTotal": 1811,
     "latest": [
       {
         "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u501, 11.0.32, 17.0.20, 21.0.12, 25.0.4, 26.0.2; Oracle GraalVM for JDK: 17.0.20 and  21.0.12; Oracle GraalVM Enterprise Edition: 21.3.19. Easily exploitable vulnerability allows unauthenticated…",
-        "id": "CVE-2026-70907",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:28:57.733",
-        "publishedAt": "2026-08-18T21:17:48.513",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70907"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.1",
-        "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/super: fix emergency thaw double-unlock of s_umount\n\ndo_thaw_all() iterates over all superblocks via __iterate_supers()\nwith SUPER_ITER_EXCL, which acquires s_umount exclusively before\ncalling the callback and releases it afterwards. However, the\ncallback do_thaw_all_callback() calls thaw_super_locked() which\nunconditionally…",
-        "id": "CVE-2026-68150",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:27:49.343",
-        "publishedAt": "2026-08-10T13:20:01.010",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/super: fix emergency thaw double-unlock of s_umount\n\ndo_thaw_all() iterates over all…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68150"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "3.1",
-        "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nublk: wait on ublk_dev_ready() instead of ub->completion\n\nub->completion is only re-armed by a successful START_USER_RECOVERY. If\nthe ublk server sends END_USER_RECOVERY without one - e.g. its START\nfailed with -EBUSY and the error was ignored - the wait is satisfied by\nthe stale completion of the previous recovery cycle, and…",
-        "id": "CVE-2026-68173",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:27:01.303",
-        "publishedAt": "2026-08-10T13:20:04.067",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nublk: wait on ublk_dev_ready() instead of ub->completion\n\nub->completion is only re-armed…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68173"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "3.1",
-        "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Fix union collision of module and refcnt for dynamic events\n\nIn 'struct trace_event_call', the 'module' pointer and the 'refcnt'\natomic variable share the same memory space in a union. For dynamic\nevents, the union member is 'refcnt', which acts as an active\nreference counter.\n\nWhen a dynamic event (such as kprobe…",
-        "id": "CVE-2026-68174",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:22:44.160",
-        "publishedAt": "2026-08-10T13:20:04.213",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Fix union collision of module and refcnt for dynamic events\n\nIn 'struct…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68174"
-      },
-      {
-        "cvss_score": 8.4,
-        "cvss_version": "3.1",
-        "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs: preserve ACL_DONT_CACHE state in forget_cached_acl()\n\nThe ACL_DONT_CACHE state is meant to be a constant state for the inode\nfor filesystems that want to opt out of posix acl caching.\n\nCommit facd61053cff1 (\"fuse: fixes after adapting to new posix acl api\")\nused this facility to opt out of posix acl caching for fuse inodes…",
-        "id": "CVE-2026-68149",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:19:00.260",
-        "publishedAt": "2026-08-10T13:20:00.863",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs: preserve ACL_DONT_CACHE state in forget_cached_acl()\n\nThe ACL_DONT_CACHE state is…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68149"
-      },
-      {
-        "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "An Improper Neutralization of Special Elements used in an OS Command（'OS Command Injection') in the ASUS GPU Tweak III allows a remote user to execute arbitrary OS commands via a crafted request to an HTTP endpoint of the service.\nRefer to the '\nSecurity Update for ASUS GPU Tweak III  ' section on the ASUS Security Advisory for more information.",
-        "id": "CVE-2026-114203",
+        "description": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders to pass object values to Nodemailer. Attackers can set textContent or htmlContent to path or href content objects to email server files or internal cloud metadata responses to themselves.",
+        "id": "CVE-2026-137966",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:45.780",
-        "publishedAt": "2026-11-24T02:17:46.410",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "An Improper Neutralization of Special Elements used in an OS Command（'OS Command Injection') in the ASUS GPU Tweak III allows a remote user to execute…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114203"
-      },
-      {
-        "cvss_score": 6.2,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in libmodulemd. In the module stream v2 rpm-map emission path, an inner loop incorrectly uses the count of digest algorithms as its bound instead of the number of checksums in the current digest table. Crafted modulemd v2 metadata with multiple digest types can trigger an out-of-bounds read during YAML serialization, typically causing a crash and resulting in a denial of service.",
-        "id": "CVE-2026-92824",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:31.107",
-        "publishedAt": "2026-10-21T04:18:12.263",
+        "lastModifiedAt": "2026-12-03T18:27:58.533",
+        "publishedAt": "2026-11-27T16:18:09.363",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A flaw was found in libmodulemd. In the module stream v2 rpm-map emission path, an inner loop incorrectly uses the count of digest algorithms as its bound…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92824"
+        "title": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders to pass object…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137966"
       },
       {
-        "cvss_score": 6.2,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in libmodulemd. In builds with rpmio support enabled, compressed modulemd YAML is decompressed through a custom read handler that does not enforce a cumulative decompressed-size limit before parsing. An attacker who can supply a highly compressible compressed YAML file can cause excessive CPU and memory consumption, resulting in a denial of service.",
-        "id": "CVE-2026-92823",
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which sends requests to an unvalidated, user-configured access_token_url. Authenticated users can trigger the authorize_oauth2 endpoint to reach loopback, cloud metadata, or private network services, with internal response bodies reflected in some API error responses.",
+        "id": "CVE-2026-137968",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:30.877",
-        "publishedAt": "2026-10-21T04:18:12.127",
+        "lastModifiedAt": "2026-12-03T18:23:05.143",
+        "publishedAt": "2026-11-27T16:18:09.673",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A flaw was found in libmodulemd. In builds with rpmio support enabled, compressed modulemd YAML is decompressed through a custom read handler that does not…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92823"
+        "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which sends requests to an…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137968"
       },
       {
-        "cvss_score": 6.2,
+        "cvss_score": 8.2,
         "cvss_version": "3.1",
-        "description": "A flaw was found in libmodulemd. When parsing module metadata, the xmd field is converted into nested GVariant values through recursive YAML mapping and sequence helpers without a recursion-depth or node-count limit. An attacker who can supply crafted modulemd YAML with deeply nested xmd content can cause stack exhaustion or excessive resource consumption, resulting in a denial of service.",
-        "id": "CVE-2026-92822",
+        "description": "A maliciously modified field in the locally stored JSON description for an update made available by Autodesk, when processed by Autodesk Access, can cause attacker-controlled HTML content to be executed in another user's session. A local, authenticated malicious actor can leverage this vulnerability to execute arbitrary code in the context of another user if that user interacts with an injected…",
+        "id": "CVE-2026-93087",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:30.643",
-        "publishedAt": "2026-10-21T04:18:11.980",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-12-03T18:17:27.897",
+        "publishedAt": "2026-11-26T15:17:42.827",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "A flaw was found in libmodulemd. When parsing module metadata, the xmd field is converted into nested GVariant values through recursive YAML mapping and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92822"
+        "title": "A maliciously modified field in the locally stored JSON description for an update made available by Autodesk, when processed by Autodesk Access, can cause…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93087"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "4.0",
+        "description": "Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the traditional_compatible or expressions router, can select an unintended Route so that route-scoped authentication and authorization plugins do not run. Setting route_match_calculation to strict resolves the issue.",
+        "id": "CVE-2026-92440",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:27.770",
+        "publishedAt": "2026-11-30T21:17:33.800",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92440"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ ..., locale }) pass an unsanitized locale to getStorageFilePath, whose path normalization does not reject traversal outside the configured locales directory. An application that forwards attacker-controlled locale values can read a named key…",
+        "id": "CVE-2026-144324",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:27.380",
+        "publishedAt": "2026-12-03T18:17:27.380",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ …",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144324"
       },
       {
         "cvss_score": 7.5,
         "cvss_version": "3.1",
-        "description": "The ZarinPal Payment Gateway for WooCommerce plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 5.1.1 via the `Return_from_ZarinPal_Gateway()` handler registered on the `woocommerce_api_wc_zpal` (`?wc-api=wc_zpal`) endpoint. The handler accepts a `wc_order` parameter from the query string, loads the corresponding WooCommerce order without any…",
-        "id": "CVE-2026-92251",
+        "description": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to 6.6.13, the Engine.IO server processes polling POST requests with unbounded request body chunk buffering, allowing an unauthenticated attacker with direct server access to establish a polling session and then use its session identifier in a POST request fragmented into many small chunks, forcing excessive…",
+        "id": "CVE-2026-144306",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:30.527",
-        "publishedAt": "2026-11-26T16:18:12.753",
+        "lastModifiedAt": "2026-12-03T18:17:27.210",
+        "publishedAt": "2026-12-03T18:17:27.210",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "The ZarinPal Payment Gateway for WooCommerce plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 5.1.1 via…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92251"
+        "title": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to 6.6.13, the Engine.IO server processes polling POST requests with…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144306"
       },
       {
-        "cvss_score": 5.4,
-        "cvss_version": "3.1",
-        "description": "The SVG import filter in Apache OpenOffice versions through 4.1.16 allows a crafted document to read any local file without prompt, and include its contents when the document is saved or exported as PDF.\nUsers are recommended to upgrade to version 4.1.17, which fixes this issue.",
-        "id": "CVE-2026-90640",
+        "cvss_score": 9.1,
+        "cvss_version": "4.0",
+        "description": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the…",
+        "id": "CVE-2026-144304",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:30.380",
-        "publishedAt": "2026-12-01T11:18:58.357",
+        "lastModifiedAt": "2026-12-03T18:17:27.080",
+        "publishedAt": "2026-12-03T18:17:27.080",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144304"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, an application following the documented Node HTTP upgrade integration can pass a nonempty Node HTTP upgrade body to driver.io.write(body) before driver.start() initializes the RFC 6455 parser. An unauthenticated remote client can place WebSocket frame data in the same TCP chunk as the handshake…",
+        "id": "CVE-2026-144303",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:26.903",
+        "publishedAt": "2026-12-03T18:17:26.903",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, an application following the documented Node HTTP upgrade…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144303"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, after a server calls close(), the parser continues accepting client message data while waiting for the peer's Close response but does not enforce maxLength as it normally would. An unauthenticated client can ignore the server's Close frame and continue a large message over a half-open TCP connection…",
+        "id": "CVE-2026-144302",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:26.737",
+        "publishedAt": "2026-12-03T18:17:26.737",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, after a server calls close(), the parser continues accepting…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144302"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, a server with allowDrafts enabled does not enforce maxLength while the draft-75/76 parser buffers an unterminated delimited message. An unauthenticated remote client can start a legacy frame without sending its terminator and continue supplying data, causing the server to retain memory beyond the…",
+        "id": "CVE-2026-144295",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:26.557",
+        "publishedAt": "2026-12-03T18:17:26.557",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, a server with allowDrafts enabled does not enforce maxLength…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144295"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.2, a server created with WebSocket::Driver.server() and allow_drafts enabled can select the draft-75/76 delimited-frame parser, which continues buffering an unterminated message beyond max_length. An unauthenticated remote client can start a legacy draft text frame and omit its terminating delimiter…",
+        "id": "CVE-2026-144293",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:26.213",
+        "publishedAt": "2026-12-03T18:17:26.213",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.2, a server created with WebSocket::Driver.server() and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144293"
+      },
+      {
+        "cvss_score": 7.6,
+        "cvss_version": "4.0",
+        "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.5.0, DOMPurify.sanitize() with SAFE_FOR_TEMPLATES can return attacker-controlled markup whose brace fragments remain separated during sanitization but become adjacent when nested form elements are reparsed through innerHTML. A template engine that compiles the reparsed DOM can evaluate the reconstructed…",
+        "id": "CVE-2026-144292",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:26.073",
+        "publishedAt": "2026-12-03T18:17:26.073",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.5.0, DOMPurify.sanitize() with SAFE_FOR_TEMPLATES can return…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144292"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "4.0",
+        "description": "A flaw has been found in macrozheng mall-swarm up to 1.0.3. Affected is the function MinioController.upload of the file SaTokenConfig.java of the component MinIO Upload Handler. Executing a manipulation of the argument File can lead to unrestricted upload. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but…",
+        "id": "CVE-2026-143860",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:24.480",
+        "publishedAt": "2026-12-03T18:17:24.243",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The SVG import filter in Apache OpenOffice versions through 4.1.16 allows a crafted document to read any local file without prompt, and include its contents…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90640"
+        "title": "A flaw has been found in macrozheng mall-swarm up to 1.0.3. Affected is the function MinioController.upload of the file SaTokenConfig.java of the component…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143860"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "4.0",
+        "description": "A security vulnerability has been detected in PlayEdu up to 2.2. This affects the function loginByMailOrUid of the file LdapUtil.java of the component LDAP Login. Such manipulation of the argument Username leads to ldap injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 2.3 mitigates this issue. It is advisable to…",
+        "id": "CVE-2026-143859",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-03T18:17:24.200",
+        "publishedAt": "2026-12-03T18:17:23.980",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A security vulnerability has been detected in PlayEdu up to 2.2. This affects the function loginByMailOrUid of the file LdapUtil.java of the component LDAP…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143859"
       },
       {
         "cvss_score": 2.1,
         "cvss_version": "4.0",
-        "description": "GNU Screen is vulnerable to a Use-After-Free in the utf8_handle_comb() function in encoding.c. Due to improper error handling during memory allocation failure, the global combchars pointer is freed but not reset to NULL. When a subsequent combining Unicode character arrives at the terminal, the function dereferences the freed pointer. An attacker who controls terminal content sent to the screen…",
-        "id": "CVE-2026-71410",
+        "description": "A vulnerability was detected in PlayEdu up to 2.2. This impacts the function changeAvatar of the file frontend/UserController.java of the component Student Avatar Upload. Performing a manipulation of the argument File results in unrestricted upload. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 2.3 will fix this issue. The patch is named…",
+        "id": "CVE-2026-143858",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:30.247",
-        "publishedAt": "2026-11-26T14:17:37.230",
+        "lastModifiedAt": "2026-12-03T18:17:23.933",
+        "publishedAt": "2026-12-03T18:17:23.680",
         "severity": "LOW",
         "source": "NVD",
-        "title": "GNU Screen is vulnerable to a Use-After-Free in the utf8_handle_comb() function in encoding.c. Due to improper error handling during memory allocation failure…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71410"
-      },
-      {
-        "cvss_score": 4.6,
-        "cvss_version": "4.0",
-        "description": "GNU screen is vulnerable to a global buffer overflow in the SendCmdMessage() function within attacher.c. Due to the use of an unchecked sprintf() call when appending the STY environment variable to the global SocketPath buffer. The vulnerability occurs when GNU screen is executed in an environment where the HOME and STY environment variables contain attacker-controlled values that are…",
-        "id": "CVE-2026-71409",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:30.113",
-        "publishedAt": "2026-11-26T14:17:37.040",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "GNU screen is vulnerable to a global buffer overflow in the SendCmdMessage() function within attacher.c. Due to the use of an unchecked sprintf() call when…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71409"
-      },
-      {
-        "cvss_score": 7.2,
-        "cvss_version": "4.0",
-        "description": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, with preservePaths disabled, a crafted archive can first create an in-root symlink and then create a second SymbolicLink whose linkpath traverses that symlink followed by a parent component. STRIPABSOLUTEPATH evaluates the target lexically, while the filesystem follows the first symlink before applying the parent…",
-        "id": "CVE-2026-140248",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:29.383",
-        "publishedAt": "2026-12-01T18:17:29.267",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, with preservePaths disabled, a crafted archive can first create an in-root…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140248"
-      },
-      {
-        "cvss_score": 7.2,
-        "cvss_version": "4.0",
-        "description": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink linkpath containment bypass via entry paths ending in '/.'. A crafted archive can create a symlink pointing outside the extraction directory using default options and without any warning. The affected security path includes [STRIPABSOLUTEPATH], linkpath, path.posix.dirname(entry.path). This issue is fixed…",
-        "id": "CVE-2026-140245",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-01T18:17:28.897",
-        "publishedAt": "2026-12-01T18:17:28.777",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink linkpath containment bypass via entry paths ending in '/.'. A…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140245"
+        "title": "A vulnerability was detected in PlayEdu up to 2.2. This impacts the function changeAvatar of the file frontend/UserController.java of the component Student…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143858"
       }
     ],
-    "low": 117,
-    "medium": 570,
-    "none": 0,
-    "unscored": 23
+    "low": 200,
+    "medium": 967,
+    "none": 3,
+    "unscored": 683
   },
   "snapshot": {
-    "cves": 1471,
-    "kevAdded": 0,
-    "knownExploited": 6,
+    "cves": 2945,
+    "kevAdded": 1,
+    "knownExploited": 5,
     "projects": 18,
-    "releases": 7,
-    "techEntries": 30
+    "releases": 2,
+    "techEntries": 51
   },
   "sources": {
     "opensource": {
@@ -1115,29 +1088,29 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 7,
+        "inWindow": 2,
         "status": "partial",
-        "total": 54
+        "total": 55
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 1810
+        "inWindow": 1,
+        "status": "success",
+        "total": 1811
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1471,
+        "inWindow": 2945,
         "status": "success",
-        "total": 1471
+        "total": 2945
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 30,
+        "inWindow": 51,
         "status": "success",
         "total": 229
       }
@@ -1146,123 +1119,123 @@
   "technology": [
     {
       "category": "tech",
-      "publishedAt": "2026-12-01T17:52:24+00:00",
-      "source": "AWS",
-      "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
-      "title": "AWS builds for more ambitious agents",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards…",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and…",
+      "title": "How state health agencies can tackle complex workflows with Gemini",
+      "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate…",
+      "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+      "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has…",
+      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-01T17:23:00+00:00",
+      "publishedAt": "2026-12-03T16:33:38+00:00",
       "source": "The Register",
-      "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals…",
-      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
-      "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final report once the case closes. This work…",
-      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
-      "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure…",
-      "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
-      "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached…",
-      "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
-      "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables…",
-      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
-      "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T16:32:44+00:00",
-      "source": "AWS",
-      "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
-      "title": "AWS is making a higher standard of security possible",
-      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+      "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+      "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+      "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-01T16:30:00+00:00",
+      "publishedAt": "2026-12-03T16:30:00+00:00",
       "source": "The Register",
-      "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-      "title": "AWS presents a new way to rein in rogue agents",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-01T14:02:00+00:00",
+      "publishedAt": "2026-12-03T14:44:00+00:00",
       "source": "The Register",
-      "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
-      "title": "Raspberry Pi moves to daily OS images in the name of security",
-      "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-01T12:32:00+00:00",
-      "source": "The Register",
-      "summary": "A seasonal gift for the bold, but we suggest waiting for the release – or a month or two after",
-      "title": "Fancy a taste of Mint 27? It's just gone into testing – and its Wayland session has graduated",
-      "url": "https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426"
+      "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+      "title": "UK tells public services to stop paying the ransomware racket",
+      "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-01T11:00:00+00:00",
+      "publishedAt": "2026-12-03T14:01:00+00:00",
       "source": "The Register",
-      "summary": "Government orders three security reviews but offers no timeline for restoring online services",
-      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
-      "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+      "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-03T12:13:29+00:00",
+      "source": "Cloudflare",
+      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-03T11:07:00+00:00",
+      "source": "The Register",
+      "summary": "Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions",
+      "title": "Tiny Hat puts old PCs back in the game",
+      "url": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-01T04:19:46+00:00",
+      "publishedAt": "2026-12-03T10:30:00+00:00",
       "source": "The Register",
-      "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
-      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
-      "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+      "summary": "The company lost millions of dollars",
+      "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+      "url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-01T03:44:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas…",
-      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/"
+      "publishedAt": "2026-12-03T03:15:30+00:00",
+      "source": "The Register",
+      "summary": "Company’s private training college to focus on medical instruments and chips instead",
+      "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
+      "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169"
     },
     {
-      "category": "tech",
-      "publishedAt": "2026-12-01T03:30:48+00:00",
-      "source": "AWS",
-      "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
-      "title": "AWS builds new paths from idea to app for developers",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+      "category": "security",
+      "publishedAt": "2026-12-02T21:59:00+00:00",
+      "source": "The Register",
+      "summary": "AI-assisted cryptanalysis adds another reason to worry",
+      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-02T21:28:00+00:00",
+      "source": "The Register",
+      "summary": "And seven other orgs likely fell victim to similar attacks, too",
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-02T20:23:33+00:00",
+      "source": "The Register",
+      "summary": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
+      "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+      "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
     }
   ]
 }

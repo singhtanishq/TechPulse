@@ -1,6 +1,472 @@
 {
   "archive": [
     {
+      "date": "2026-12-04",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 0,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201653,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 143945,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 139735,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 129186,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 2,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 123836,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122579,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 115825,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 105934,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99118,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 0,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91561,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 1,
+          "other": 0,
+          "patch": 1
+        },
+        "recent": [
+          {
+            "project": "core",
+            "published_at": "2026-12-03T07:08:42Z",
+            "repository": "vuejs/core",
+            "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
+            "version": "v3.5.47"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-03T05:40:40Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+            "version": "v3.63.0"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 209,
+          "HIGH": 883,
+          "LOW": 200,
+          "MEDIUM": 967,
+          "NONE": 3,
+          "UNSCORED": 683
+        }
+      },
+      "snapshot": {
+        "cves": 2945,
+        "kevAdded": 1,
+        "knownExploited": 5,
+        "projects": 18,
+        "releases": 2,
+        "techEntries": 51
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 1,
+          "status": "success",
+          "total": 1811
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 2,
+          "status": "partial",
+          "total": 55
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 2945,
+          "status": "success",
+          "total": 2945
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 51,
+          "status": "success",
+          "total": 229
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 20,
+          "tech": 31
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-03T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+            "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/"
+          },
+          {
+            "published_at": "2026-12-03T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How state health agencies can tackle complex workflows with Gemini",
+            "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/"
+          },
+          {
+            "published_at": "2026-12-03T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+            "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/"
+          },
+          {
+            "published_at": "2026-12-03T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+            "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/"
+          },
+          {
+            "published_at": "2026-12-03T16:33:38+00:00",
+            "source": "The Register",
+            "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+            "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+          },
+          {
+            "published_at": "2026-12-03T16:30:00+00:00",
+            "source": "The Register",
+            "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+            "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+          },
+          {
+            "published_at": "2026-12-03T14:44:00+00:00",
+            "source": "The Register",
+            "title": "UK tells public services to stop paying the ransomware racket",
+            "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
+          },
+          {
+            "published_at": "2026-12-03T14:01:00+00:00",
+            "source": "The Register",
+            "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+            "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+          },
+          {
+            "published_at": "2026-12-03T12:13:29+00:00",
+            "source": "Cloudflare",
+            "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+            "url": "https://blog.cloudflare.com/project-quantum-leap/"
+          },
+          {
+            "published_at": "2026-12-03T11:07:00+00:00",
+            "source": "The Register",
+            "title": "Tiny Hat puts old PCs back in the game",
+            "url": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": -318,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201653,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 28,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 143945,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": -334,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 139735,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": -325,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 129186,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": -340,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 123834,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": -271,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122579,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 60,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 115825,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 30,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 105934,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 32,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99118,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": -333,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91561,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 2,
+          "other": 0,
+          "patch": 4
+        },
+        "recent": [
+          {
+            "project": "next.js",
+            "published_at": "2026-12-02T16:19:47Z",
+            "repository": "vercel/next.js",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
+            "version": "v16.5.0"
+          },
+          {
+            "project": "terraform",
+            "published_at": "2026-12-02T13:43:10Z",
+            "repository": "hashicorp/terraform",
+            "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+            "version": "v1.17.3"
+          },
+          {
+            "project": "vite",
+            "published_at": "2026-12-02T03:21:59Z",
+            "repository": "vitejs/vite",
+            "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+            "version": "v8.4.1"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-02T02:35:18Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+            "version": "v3.62.2"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-02T01:22:18Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+            "version": "v3.62.1"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-01T22:57:00Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+            "version": "v3.62.0"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 71,
+          "HIGH": 596,
+          "LOW": 78,
+          "MEDIUM": 585,
+          "NONE": 0,
+          "UNSCORED": 62
+        }
+      },
+      "snapshot": {
+        "cves": 1392,
+        "kevAdded": 0,
+        "knownExploited": 13,
+        "projects": 18,
+        "releases": 6,
+        "techEntries": 43
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 0,
+          "status": "empty",
+          "total": 1811
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 6,
+          "status": "partial",
+          "total": 55
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 1392,
+          "status": "success",
+          "total": 1392
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 43,
+          "status": "success",
+          "total": 229
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 14,
+          "tech": 29
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-02T18:00:15+00:00",
+            "source": "Meta",
+            "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+            "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
+          },
+          {
+            "published_at": "2026-12-02T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
+            "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/"
+          },
+          {
+            "published_at": "2026-12-02T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
+            "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/"
+          },
+          {
+            "published_at": "2026-12-02T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+            "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/"
+          },
+          {
+            "published_at": "2026-12-02T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How Confidential Agents can help you achieve continuous compliance",
+            "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/"
+          },
+          {
+            "published_at": "2026-12-02T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+            "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/"
+          },
+          {
+            "published_at": "2026-12-02T16:31:02+00:00",
+            "source": "AWS",
+            "title": "AWS helps agents do more with your data",
+            "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+          },
+          {
+            "published_at": "2026-12-02T16:00:00+00:00",
+            "source": "The Register",
+            "title": "You're scaling content. But can you scale trust?",
+            "url": "https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132"
+          },
+          {
+            "published_at": "2026-12-02T14:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+            "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/"
+          },
+          {
+            "published_at": "2026-12-02T14:00:00+00:00",
+            "source": "Cloudflare",
+            "title": "Varlock is joining Cloudflare",
+            "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-02",
       "opensource": {
         "topProjects": [
@@ -16997,8 +17463,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T15:16:33.209039+00:00",
-    "totalSnapshots": 77,
+    "generatedAt": "2026-12-03T19:52:48.885744+00:00",
+    "totalSnapshots": 79,
     "warnings": []
   }
 }

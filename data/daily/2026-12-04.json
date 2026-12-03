@@ -1,0 +1,327 @@
+{
+  "coveredIstDay": "2026-12-03",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T19:52:48.885744+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 0,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201653,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 143945,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139735,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 129186,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 2,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123836,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122579,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115825,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105934,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99118,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91561,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 1,
+      "other": 0,
+      "patch": 1
+    },
+    "recent": [
+      {
+        "project": "core",
+        "published_at": "2026-12-03T07:08:42Z",
+        "repository": "vuejs/core",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
+        "version": "v3.5.47"
+      },
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-03T05:40:40Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+        "version": "v3.63.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-87887",
+        "date_added": "2026-12-03",
+        "product": "Acronis Backup",
+        "vendor_project": "Acronis",
+        "vulnerability_name": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 5.3,
+        "description": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders to pass object values to Nodemailer. Attackers can set textC",
+        "id": "CVE-2026-137966",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137966"
+      },
+      {
+        "cvss": 5.3,
+        "description": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which sends requests to an unvalidated, user-configured access_token",
+        "id": "CVE-2026-137968",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137968"
+      },
+      {
+        "cvss": 8.2,
+        "description": "A maliciously modified field in the locally stored JSON description for an update made available by Autodesk, when processed by Autodesk Access, can cause attacker-controlled HTML content to be execut",
+        "id": "CVE-2026-93087",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93087"
+      },
+      {
+        "cvss": 7.0,
+        "description": "Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the traditional_compatible or expressions router, can s",
+        "id": "CVE-2026-92440",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92440"
+      },
+      {
+        "cvss": 7.0,
+        "description": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ ..., locale }) pass an unsanitized locale to ",
+        "id": "CVE-2026-144324",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144324"
+      },
+      {
+        "cvss": 7.5,
+        "description": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to 6.6.13, the Engine.IO server processes polling POST requests with unbounded request body chunk buffering, all",
+        "id": "CVE-2026-144306",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144306"
+      },
+      {
+        "cvss": 9.1,
+        "description": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi roo",
+        "id": "CVE-2026-144304",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144304"
+      },
+      {
+        "cvss": 7.5,
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, an application following the documented Node HTTP upgrade integration can pass a nonempty Node HTTP up",
+        "id": "CVE-2026-144303",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144303"
+      },
+      {
+        "cvss": 7.5,
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, after a server calls close(), the parser continues accepting client message data while waiting for the",
+        "id": "CVE-2026-144302",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144302"
+      },
+      {
+        "cvss": 7.5,
+        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, a server with allowDrafts enabled does not enforce maxLength while the draft-75/76 parser buffers an u",
+        "id": "CVE-2026-144295",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144295"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 209,
+      "HIGH": 883,
+      "LOW": 200,
+      "MEDIUM": 967,
+      "NONE": 3,
+      "UNSCORED": 683
+    }
+  },
+  "snapshot": {
+    "cves": 2945,
+    "kevAdded": 1,
+    "knownExploited": 5,
+    "projects": 18,
+    "releases": 2,
+    "techEntries": 51
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 1,
+      "status": "success",
+      "total": 1811
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 2,
+      "status": "partial",
+      "total": 55
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2945,
+      "status": "success",
+      "total": 2945
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 51,
+      "status": "success",
+      "total": 229
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 20,
+      "tech": 31
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-03T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+        "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/"
+      },
+      {
+        "published_at": "2026-12-03T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "How state health agencies can tackle complex workflows with Gemini",
+        "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/"
+      },
+      {
+        "published_at": "2026-12-03T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+        "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/"
+      },
+      {
+        "published_at": "2026-12-03T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+        "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/"
+      },
+      {
+        "published_at": "2026-12-03T16:33:38+00:00",
+        "source": "The Register",
+        "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+        "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+      },
+      {
+        "published_at": "2026-12-03T16:30:00+00:00",
+        "source": "The Register",
+        "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+        "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+      },
+      {
+        "published_at": "2026-12-03T14:44:00+00:00",
+        "source": "The Register",
+        "title": "UK tells public services to stop paying the ransomware racket",
+        "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
+      },
+      {
+        "published_at": "2026-12-03T14:01:00+00:00",
+        "source": "The Register",
+        "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+      },
+      {
+        "published_at": "2026-12-03T12:13:29+00:00",
+        "source": "Cloudflare",
+        "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/"
+      },
+      {
+        "published_at": "2026-12-03T11:07:00+00:00",
+        "source": "The Register",
+        "title": "Tiny Hat puts old PCs back in the game",
+        "url": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940"
+      }
+    ],
+    "sources": {
+      "AWS": 4,
+      "Ars Technica": 3,
+      "Cloudflare": 3,
+      "GitHub Blog": 1,
+      "Google Cloud": 17,
+      "Meta": 1,
+      "The Register": 22
+    }
+  },
+  "window": {
+    "end": "2026-12-03T18:30:00+00:00",
+    "start": "2026-12-02T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}
