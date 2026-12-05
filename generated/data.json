@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1850,
+      "date": "2026-12-05",
+      "kevAdded": 3,
+      "knownExploited": 14,
+      "projects": 18,
+      "releases": 1,
+      "techEntries": 51
+    },
+    {
       "cves": 2945,
       "date": "2026-12-04",
       "kevAdded": 1,
@@ -713,16 +722,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-03",
-    "date": "2026-12-04",
-    "daysObserved": 79,
-    "generatedAt": "2026-12-03T19:52:48.885744+00:00",
-    "snapshots": 79,
+    "coveredDate": "2026-12-04",
+    "date": "2026-12-05",
+    "daysObserved": 80,
+    "generatedAt": "2026-12-05T01:14:58.804075+00:00",
+    "snapshots": 80,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 0,
+      "daily_growth": -283,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -730,11 +739,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201653,
+      "stars": 201370,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": 13,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -742,11 +751,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143945,
+      "stars": 143958,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": -272,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -754,11 +763,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139735,
+      "stars": 139463,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": -278,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -766,11 +775,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 129186,
+      "stars": 128908,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 2,
+      "daily_growth": -282,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -778,11 +787,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123836,
+      "stars": 123554,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": -246,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -790,11 +799,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122579,
+      "stars": 122333,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": 40,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -802,11 +811,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115825,
+      "stars": 115865,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": 30,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -814,11 +823,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105934,
+      "stars": 105964,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": 21,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -826,11 +835,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99118,
+      "stars": 99139,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 0,
+      "daily_growth": -300,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -838,242 +847,233 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91561,
+      "stars": 91261,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "patch",
-      "project": "core",
-      "publishedAt": "2026-12-03T07:08:42Z",
-      "repository": "vuejs/core",
-      "source": "GitHub",
-      "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
-      "version": "v3.5.47"
-    },
-    {
       "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-03T05:40:40Z",
-      "repository": "openai/openai-python",
+      "project": "anthropic-sdk-python",
+      "publishedAt": "2026-12-03T18:31:03Z",
+      "repository": "anthropics/anthropic-sdk-python",
       "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-      "version": "v3.63.0"
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "version": "v2.17.0"
     }
   ],
   "security": {
-    "critical": 209,
-    "high": 883,
-    "kevCatalogTotal": 1811,
+    "critical": 126,
+    "high": 830,
+    "kevCatalogTotal": 1814,
     "latest": [
       {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of service vulnerability in find() and findAll() caused by stack handling with unshift() and shift(). Attackers can supply deeply nested HTML or XML documents searched via filter(), getElements(), or getElementsByTagName() to block the Node.js event loop.",
+        "id": "CVE-2026-145168",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:49.107",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of service vulnerability in find() and findAll() caused by stack handling with unshift() and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145168"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnerability in getText(), textContent() and innerText() in src/stringify.ts that allows attackers to exhaust the call stack. Attackers can supply HTML or XML documents with about 10,000 nested levels to trigger a RangeError, failing requests or terminating the Node.js process.",
+        "id": "CVE-2026-145167",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:48.930",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnerability in getText(), textContent() and innerText() in src/stringify.ts that allows…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145167"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnerability in findOne(), existsOne() and getElementById() that allows attackers to exhaust the call stack with deeply nested documents. Attackers can supply HTML or XML with about 20,000 nested elements to trigger a RangeError, causing request failures or process termination.",
+        "id": "CVE-2026-145166",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:48.747",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnerability in findOne(), existsOne() and getElementById() that allows attackers to exhaust…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145166"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to crash Node.js processes by supplying feeds with nested items. Attackers can nest many item or entry elements around media:content elements, multiplying collected media objects and causing an uncatchable out-of-memory process termination.",
+        "id": "CVE-2026-145164",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:48.373",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to crash Node.js processes by supplying feeds…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
+      },
+      {
         "cvss_score": 5.3,
         "cvss_version": "4.0",
-        "description": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders to pass object values to Nodemailer. Attackers can set textContent or htmlContent to path or href content objects to email server files or internal cloud metadata responses to themselves.",
-        "id": "CVE-2026-137966",
+        "description": "Decap CMS before 3.19.0 contains a login cross-site request forgery vulnerability in validateNonce() that allows remote unauthenticated attackers to bypass the OAuth state check using a null nonce. Attackers can lure editors to an admin link with an attacker access token and null state nonce, causing saved content to be written using the attacker's Git provider identity.",
+        "id": "CVE-2026-145159",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:27:58.533",
-        "publishedAt": "2026-11-27T16:18:09.363",
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:47.467",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders to pass object…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137966"
+        "title": "Decap CMS before 3.19.0 contains a login cross-site request forgery vulnerability in validateNonce() that allows remote unauthenticated attackers to bypass the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145159"
       },
       {
-        "cvss_score": 5.3,
+        "cvss_score": 6.9,
         "cvss_version": "4.0",
-        "description": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which sends requests to an unvalidated, user-configured access_token_url. Authenticated users can trigger the authorize_oauth2 endpoint to reach loopback, cloud metadata, or private network services, with internal response bodies reflected in some API error responses.",
-        "id": "CVE-2026-137968",
+        "description": "domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability in compareDocumentPosition() that takes quadratic time when building ancestor chains with unshift(). Attackers can supply HTML or XML documents with deeply nested elements that applications compare or sort via uniqueSort() to block the Node.js event loop.",
+        "id": "CVE-2026-145158",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:23:05.143",
-        "publishedAt": "2026-11-27T16:18:09.673",
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:47.253",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which sends requests to an…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137968"
+        "title": "domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability in compareDocumentPosition() that takes quadratic time when building ancestor chains…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145158"
       },
       {
-        "cvss_score": 8.2,
-        "cvss_version": "3.1",
-        "description": "A maliciously modified field in the locally stored JSON description for an update made available by Autodesk, when processed by Autodesk Access, can cause attacker-controlled HTML content to be executed in another user's session. A local, authenticated malicious actor can leverage this vulnerability to execute arbitrary code in the context of another user if that user interacts with an injected…",
-        "id": "CVE-2026-93087",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:27.897",
-        "publishedAt": "2026-11-26T15:17:42.827",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A maliciously modified field in the locally stored JSON description for an update made available by Autodesk, when processed by Autodesk Access, can cause…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93087"
-      },
-      {
-        "cvss_score": 7.0,
+        "cvss_score": 2.3,
         "cvss_version": "4.0",
-        "description": "Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the traditional_compatible or expressions router, can select an unintended Route so that route-scoped authentication and authorization plugins do not run. Setting route_match_calculation to strict resolves the issue.",
-        "id": "CVE-2026-92440",
+        "description": "sanitize-html 2.17.7 before 2.18.2 contains a cross-site scripting vulnerability that allows attackers to bypass allowedSchemes by supplying SVG animation attributeName values with multiple colons. Attackers can submit markup like attributeName xlink:href:x with javascript: URLs in values, from, or to attributes, executing script when victims click the animated link.",
+        "id": "CVE-2026-145156",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:27.770",
-        "publishedAt": "2026-11-30T21:17:33.800",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92440"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ ..., locale }) pass an unsanitized locale to getStorageFilePath, whose path normalization does not reject traversal outside the configured locales directory. An application that forwards attacker-controlled locale values can read a named key…",
-        "id": "CVE-2026-144324",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:27.380",
-        "publishedAt": "2026-12-03T18:17:27.380",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ …",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144324"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to 6.6.13, the Engine.IO server processes polling POST requests with unbounded request body chunk buffering, allowing an unauthenticated attacker with direct server access to establish a polling session and then use its session identifier in a POST request fragmented into many small chunks, forcing excessive…",
-        "id": "CVE-2026-144306",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:27.210",
-        "publishedAt": "2026-12-03T18:17:27.210",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to 6.6.13, the Engine.IO server processes polling POST requests with…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144306"
-      },
-      {
-        "cvss_score": 9.1,
-        "cvss_version": "4.0",
-        "description": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the…",
-        "id": "CVE-2026-144304",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:27.080",
-        "publishedAt": "2026-12-03T18:17:27.080",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144304"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, an application following the documented Node HTTP upgrade integration can pass a nonempty Node HTTP upgrade body to driver.io.write(body) before driver.start() initializes the RFC 6455 parser. An unauthenticated remote client can place WebSocket frame data in the same TCP chunk as the handshake…",
-        "id": "CVE-2026-144303",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:26.903",
-        "publishedAt": "2026-12-03T18:17:26.903",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, an application following the documented Node HTTP upgrade…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144303"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, after a server calls close(), the parser continues accepting client message data while waiting for the peer's Close response but does not enforce maxLength as it normally would. An unauthenticated client can ignore the server's Close frame and continue a large message over a half-open TCP connection…",
-        "id": "CVE-2026-144302",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:26.737",
-        "publishedAt": "2026-12-03T18:17:26.737",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, after a server calls close(), the parser continues accepting…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144302"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, a server with allowDrafts enabled does not enforce maxLength while the draft-75/76 parser buffers an unterminated delimited message. An unauthenticated remote client can start a legacy frame without sending its terminator and continue supplying data, causing the server to retain memory beyond the…",
-        "id": "CVE-2026-144295",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:26.557",
-        "publishedAt": "2026-12-03T18:17:26.557",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.3, a server with allowDrafts enabled does not enforce maxLength…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144295"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.2, a server created with WebSocket::Driver.server() and allow_drafts enabled can select the draft-75/76 delimited-frame parser, which continues buffering an unterminated message beyond max_length. An unauthenticated remote client can start a legacy draft text frame and omit its terminating delimiter…",
-        "id": "CVE-2026-144293",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:26.213",
-        "publishedAt": "2026-12-03T18:17:26.213",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.2, a server created with WebSocket::Driver.server() and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144293"
-      },
-      {
-        "cvss_score": 7.6,
-        "cvss_version": "4.0",
-        "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.5.0, DOMPurify.sanitize() with SAFE_FOR_TEMPLATES can return attacker-controlled markup whose brace fragments remain separated during sanitization but become adjacent when nested form elements are reparsed through innerHTML. A template engine that compiles the reparsed DOM can evaluate the reconstructed…",
-        "id": "CVE-2026-144292",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:26.073",
-        "publishedAt": "2026-12-03T18:17:26.073",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.5.0, DOMPurify.sanitize() with SAFE_FOR_TEMPLATES can return…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144292"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "4.0",
-        "description": "A flaw has been found in macrozheng mall-swarm up to 1.0.3. Affected is the function MinioController.upload of the file SaTokenConfig.java of the component MinIO Upload Handler. Executing a manipulation of the argument File can lead to unrestricted upload. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but…",
-        "id": "CVE-2026-143860",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:24.480",
-        "publishedAt": "2026-12-03T18:17:24.243",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A flaw has been found in macrozheng mall-swarm up to 1.0.3. Affected is the function MinioController.upload of the file SaTokenConfig.java of the component…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143860"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "4.0",
-        "description": "A security vulnerability has been detected in PlayEdu up to 2.2. This affects the function loginByMailOrUid of the file LdapUtil.java of the component LDAP Login. Such manipulation of the argument Username leads to ldap injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 2.3 mitigates this issue. It is advisable to…",
-        "id": "CVE-2026-143859",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:24.200",
-        "publishedAt": "2026-12-03T18:17:23.980",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A security vulnerability has been detected in PlayEdu up to 2.2. This affects the function loginByMailOrUid of the file LdapUtil.java of the component LDAP…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143859"
-      },
-      {
-        "cvss_score": 2.1,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was detected in PlayEdu up to 2.2. This impacts the function changeAvatar of the file frontend/UserController.java of the component Student Avatar Upload. Performing a manipulation of the argument File results in unrestricted upload. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 2.3 will fix this issue. The patch is named…",
-        "id": "CVE-2026-143858",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-03T18:17:23.933",
-        "publishedAt": "2026-12-03T18:17:23.680",
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:46.850",
         "severity": "LOW",
         "source": "NVD",
-        "title": "A vulnerability was detected in PlayEdu up to 2.2. This impacts the function changeAvatar of the file frontend/UserController.java of the component Student…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143858"
+        "title": "sanitize-html 2.17.7 before 2.18.2 contains a cross-site scripting vulnerability that allows attackers to bypass allowedSchemes by supplying SVG animation…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145156"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to trigger large memory usage through the inline image fallback parsing path. Attackers can craft a malicious PDF whose content stream invokes the inline image fallback parser, consuming excessive memory and causing denial of service.",
+        "id": "CVE-2026-145091",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:43.067",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to trigger large memory usage through the inline image fallback parsing…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145091"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "pypdf before 7.1.1 does not enforce cross-reference stream entry limits when parsing PDFs with hybrid cross-reference tables, because overly broad exception handling suppresses the limit violations. Attackers can supply a crafted PDF that, when opened, causes excessive cross-reference stream entries to be processed, leading to uncontrolled resource consumption.",
+        "id": "CVE-2026-145085",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:41.840",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "pypdf before 7.1.1 does not enforce cross-reference stream entry limits when parsing PDFs with hybrid cross-reference tables, because overly broad exception…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145085"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "pypdf before 7.1.1 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage by supplying crafted page label prefixes. Attackers can craft a PDF with a very large page label prefix value that, when page labels are accessed, exhausts memory and causes denial of service.",
+        "id": "CVE-2026-145082",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:41.250",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "pypdf before 7.1.1 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage by supplying crafted page…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145082"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to cause large memory usage through crafted PDF files. Attackers can supply a PDF with many cross-reference streams whose content is unnecessarily kept in memory, exhausting memory and causing denial of service.",
+        "id": "CVE-2026-145060",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:29:11.153",
+        "publishedAt": "2026-12-04T17:19:36.563",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to cause large memory usage through crafted PDF files. Attackers can…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145060"
+      },
+      {
+        "cvss_score": 4.8,
+        "cvss_version": "3.1",
+        "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, EditEmailSent::getHtmlAction returns the stored EmailSent::html value through Tools::fixHtml(), which reverses the Tools::noHtml HTML-entity escaping that EmailSent::test() applied at write time. The browser-side Tab/EmailSentHtml.html.twig then assigns data.html straight to html.innerHTML inside an open…",
+        "id": "CVE-2026-77529",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:17:39.210",
+        "publishedAt": "2026-12-04T18:17:39.210",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, EditEmailSent::getHtmlAction returns the stored EmailSent::html…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77529"
+      },
+      {
+        "cvss_score": 9.9,
+        "cvss_version": "3.1",
+        "description": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an…",
+        "id": "CVE-2026-77526",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:17:39.027",
+        "publishedAt": "2026-12-04T18:17:39.027",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526"
+      },
+      {
+        "cvss_score": 6.0,
+        "cvss_version": "4.0",
+        "description": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.21.0, a namespace-scoped user with create permission on RabbitmqCluster CRs — but no create pods or pods/exec permission — can inject arbitrary shell commands via spec.rabbitmq.envConfig. The operator writes this field verbatim into a ConfigMap, which is mounted at /etc/rabbitmq/rabbitmq-env.conf and…",
+        "id": "CVE-2026-61830",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:17:38.730",
+        "publishedAt": "2026-12-04T17:19:58.063",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.21.0, a namespace-scoped user with create permission on…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61830"
+      },
+      {
+        "cvss_score": 8.0,
+        "cvss_version": "3.1",
+        "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Lib/Export/CSVExport.php::writeData() wraps every cell in the configured delimiter (\") and concatenates without inspecting the first character of the value. Spreadsheet applications interpret a cell that starts with =, +, -, @, \\t, or \\r as a formula. Because FacturaScripts only sanitises HTML…",
+        "id": "CVE-2026-45263",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-04T18:17:38.403",
+        "publishedAt": "2026-12-04T17:19:57.507",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Lib/Export/CSVExport.php::writeData() wraps every cell in the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45263"
       }
     ],
-    "low": 200,
-    "medium": 967,
-    "none": 3,
-    "unscored": 683
+    "low": 122,
+    "medium": 704,
+    "none": 0,
+    "unscored": 68
   },
   "snapshot": {
-    "cves": 2945,
-    "kevAdded": 1,
-    "knownExploited": 5,
+    "cves": 1850,
+    "kevAdded": 3,
+    "knownExploited": 14,
     "projects": 18,
-    "releases": 2,
+    "releases": 1,
     "techEntries": 51
   },
   "sources": {
@@ -1088,23 +1088,23 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 2,
+        "inWindow": 1,
         "status": "partial",
-        "total": 55
+        "total": 54
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 1,
+        "inWindow": 3,
         "status": "success",
-        "total": 1811
+        "total": 1814
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2945,
+        "inWindow": 1850,
         "status": "success",
-        "total": 2945
+        "total": 1850
       }
     },
     "technology": {
@@ -1112,130 +1112,130 @@
         "failures": 0,
         "inWindow": 51,
         "status": "success",
-        "total": 229
+        "total": 230
       }
     }
   },
   "technology": [
     {
       "category": "tech",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "publishedAt": "2026-12-04T18:03:45+00:00",
+      "source": "The Register",
+      "summary": "Model gets it right 36% of the time from individual 10-second recordings",
+      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T17:02:00+00:00",
+      "source": "The Register",
+      "summary": "Three-month deadline set to raise resilience of web infrastructure",
+      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-04T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards…",
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/"
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "publishedAt": "2026-12-04T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and…",
-      "title": "How state health agencies can tackle complex workflows with Gemini",
-      "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/"
+      "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is…",
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "publishedAt": "2026-12-04T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate…",
-      "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
-      "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/"
+      "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help…",
+      "title": "A guide to improve your brand safety",
+      "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "publishedAt": "2026-12-04T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has…",
-      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-03T16:33:38+00:00",
-      "source": "The Register",
-      "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
-      "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-      "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-03T16:30:00+00:00",
-      "source": "The Register",
-      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
-      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-03T14:44:00+00:00",
-      "source": "The Register",
-      "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-      "title": "UK tells public services to stop paying the ransomware racket",
-      "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-03T14:01:00+00:00",
-      "source": "The Register",
-      "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
-      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+      "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit…",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-03T12:13:29+00:00",
-      "source": "Cloudflare",
-      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+      "publishedAt": "2026-12-04T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding…",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T14:46:00+00:00",
+      "source": "The Register",
+      "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected",
+      "title": "AI-wielding crooks help themselves to DoorDash user data",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T14:01:00+00:00",
+      "source": "The Register",
+      "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
+      "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+      "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T12:29:00+00:00",
+      "source": "The Register",
+      "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
+      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T11:44:00+00:00",
+      "source": "The Register",
+      "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T08:45:00+00:00",
+      "source": "The Register",
+      "summary": "'This is a strategic call to arms. It is not a tactical emergency'",
+      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+      "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T07:03:00+00:00",
+      "source": "The Register",
+      "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
+      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-03T11:07:00+00:00",
-      "source": "The Register",
-      "summary": "Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions",
-      "title": "Tiny Hat puts old PCs back in the game",
-      "url": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940"
+      "publishedAt": "2026-12-03T23:55:00+00:00",
+      "source": "Google Cloud",
+      "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that…",
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-03T10:30:00+00:00",
+      "publishedAt": "2026-12-03T22:51:23+00:00",
       "source": "The Register",
-      "summary": "The company lost millions of dollars",
-      "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-      "url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-03T03:15:30+00:00",
-      "source": "The Register",
-      "summary": "Company’s private training college to focus on medical instruments and chips instead",
-      "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
-      "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-02T21:59:00+00:00",
-      "source": "The Register",
-      "summary": "AI-assisted cryptanalysis adds another reason to worry",
-      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
-      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-02T21:28:00+00:00",
-      "source": "The Register",
-      "summary": "And seven other orgs likely fell victim to similar attacks, too",
-      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
-      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-02T20:23:33+00:00",
-      "source": "The Register",
-      "summary": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
-      "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
-      "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
+      "summary": "No organization can live like this, making AI regulation imperative",
+      "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456"
     }
   ]
 }

@@ -1,6 +1,218 @@
 {
   "archive": [
     {
+      "date": "2026-12-05",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": -283,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201370,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 13,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 143958,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": -272,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 139463,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": -278,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 128908,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": -282,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 123554,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": -246,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122333,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 40,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 115865,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 30,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 105964,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 21,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99139,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": -300,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91261,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 1,
+          "other": 0,
+          "patch": 0
+        },
+        "recent": [
+          {
+            "project": "anthropic-sdk-python",
+            "published_at": "2026-12-03T18:31:03Z",
+            "repository": "anthropics/anthropic-sdk-python",
+            "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+            "version": "v2.17.0"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 126,
+          "HIGH": 830,
+          "LOW": 122,
+          "MEDIUM": 704,
+          "NONE": 0,
+          "UNSCORED": 68
+        }
+      },
+      "snapshot": {
+        "cves": 1850,
+        "kevAdded": 3,
+        "knownExploited": 14,
+        "projects": 18,
+        "releases": 1,
+        "techEntries": 51
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 3,
+          "status": "success",
+          "total": 1814
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 1,
+          "status": "partial",
+          "total": 54
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 1850,
+          "status": "success",
+          "total": 1850
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 51,
+          "status": "success",
+          "total": 230
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 25,
+          "tech": 26
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-04T18:03:45+00:00",
+            "source": "The Register",
+            "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
+          },
+          {
+            "published_at": "2026-12-04T17:02:00+00:00",
+            "source": "The Register",
+            "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+            "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "What’s new with Google Cloud",
+            "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+            "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "A guide to improve your brand safety",
+            "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+            "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
+          },
+          {
+            "published_at": "2026-12-04T14:46:00+00:00",
+            "source": "The Register",
+            "title": "AI-wielding crooks help themselves to DoorDash user data",
+            "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
+          },
+          {
+            "published_at": "2026-12-04T14:01:00+00:00",
+            "source": "The Register",
+            "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+            "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+          },
+          {
+            "published_at": "2026-12-04T12:29:00+00:00",
+            "source": "The Register",
+            "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+            "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-04",
       "opensource": {
         "topProjects": [
@@ -17463,8 +17675,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-03T19:52:48.885744+00:00",
-    "totalSnapshots": 79,
+    "generatedAt": "2026-12-05T01:14:58.804075+00:00",
+    "totalSnapshots": 80,
     "warnings": []
   }
 }
