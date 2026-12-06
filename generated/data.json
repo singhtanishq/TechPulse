@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1286,
+      "date": "2026-12-06",
+      "kevAdded": 0,
+      "knownExploited": 3,
+      "projects": 18,
+      "releases": 2,
+      "techEntries": 40
+    },
+    {
       "cves": 1850,
       "date": "2026-12-05",
       "kevAdded": 3,
@@ -722,16 +731,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-04",
-    "date": "2026-12-05",
-    "daysObserved": 80,
-    "generatedAt": "2026-12-05T01:14:58.804075+00:00",
-    "snapshots": 80,
+    "coveredDate": "2026-12-05",
+    "date": "2026-12-06",
+    "daysObserved": 81,
+    "generatedAt": "2026-12-06T00:27:42.831612+00:00",
+    "snapshots": 81,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": -283,
+      "daily_growth": 26,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -739,11 +748,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201370,
+      "stars": 201396,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 13,
+      "daily_growth": 4,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -751,11 +760,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143958,
+      "stars": 143962,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": -272,
+      "daily_growth": 38,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -763,11 +772,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139463,
+      "stars": 139501,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": -278,
+      "daily_growth": 30,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -775,11 +784,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128908,
+      "stars": 128938,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": -282,
+      "daily_growth": 34,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -787,11 +796,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123554,
+      "stars": 123588,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": -246,
+      "daily_growth": 65,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -799,11 +808,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122333,
+      "stars": 122398,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 40,
+      "daily_growth": 25,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -811,11 +820,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115865,
+      "stars": 115890,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 30,
+      "daily_growth": 26,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -823,11 +832,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105964,
+      "stars": 105990,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 21,
+      "daily_growth": 8,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -835,11 +844,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99139,
+      "stars": 99147,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": -300,
+      "daily_growth": 17,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -847,234 +856,243 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91261,
+      "stars": 91278,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
       "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-03T18:31:03Z",
-      "repository": "anthropics/anthropic-sdk-python",
+      "project": "openai-python",
+      "publishedAt": "2026-12-05T04:19:10Z",
+      "repository": "openai/openai-python",
       "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
-      "version": "v2.17.0"
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "version": "v3.65.0"
+    },
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-05T02:59:33Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "version": "v3.64.0"
     }
   ],
   "security": {
-    "critical": 126,
-    "high": 830,
+    "critical": 77,
+    "high": 418,
     "kevCatalogTotal": 1814,
     "latest": [
       {
-        "cvss_score": 6.9,
+        "cvss_score": 2.1,
         "cvss_version": "4.0",
-        "description": "domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of service vulnerability in find() and findAll() caused by stack handling with unshift() and shift(). Attackers can supply deeply nested HTML or XML documents searched via filter(), getElements(), or getElementsByTagName() to block the Node.js event loop.",
-        "id": "CVE-2026-145168",
+        "description": "A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processing of the file /admin/combo_save.php. The manipulation of the argument Name results in sql injection. The attack can be launched remotely. The exploit is now public and may be used.",
+        "id": "CVE-2026-145098",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:49.107",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-12-05T18:17:14.353",
+        "publishedAt": "2026-12-05T18:17:14.080",
+        "severity": "LOW",
         "source": "NVD",
-        "title": "domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of service vulnerability in find() and findAll() caused by stack handling with unshift() and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145168"
+        "title": "A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processing of the file /admin/combo_save.php…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145098"
       },
       {
-        "cvss_score": 6.9,
+        "cvss_score": 8.2,
         "cvss_version": "4.0",
-        "description": "domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnerability in getText(), textContent() and innerText() in src/stringify.ts that allows attackers to exhaust the call stack. Attackers can supply HTML or XML documents with about 10,000 nested levels to trigger a RangeError, failing requests or terminating the Node.js process.",
-        "id": "CVE-2026-145167",
+        "description": "Zebra before 7.1.0 contains an insufficient data authenticity verification vulnerability in the checkpoint verifier that trusts a peer-rewritable NU5 coinbase height. Malicious peers can relabel four real blocks to one needed height, filling its queue so the genuine block is rejected with QueuedLimit and checkpoint sync stalls.",
+        "id": "CVE-2026-145080",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:48.930",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnerability in getText(), textContent() and innerText() in src/stringify.ts that allows…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145167"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnerability in findOne(), existsOne() and getElementById() that allows attackers to exhaust the call stack with deeply nested documents. Attackers can supply HTML or XML with about 20,000 nested elements to trigger a RangeError, causing request failures or process termination.",
-        "id": "CVE-2026-145166",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:48.747",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnerability in findOne(), existsOne() and getElementById() that allows attackers to exhaust…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145166"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to crash Node.js processes by supplying feeds with nested items. Attackers can nest many item or entry elements around media:content elements, multiplying collected media objects and causing an uncatchable out-of-memory process termination.",
-        "id": "CVE-2026-145164",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:48.373",
+        "lastModifiedAt": "2026-12-05T18:17:13.890",
+        "publishedAt": "2026-12-04T17:19:40.817",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to crash Node.js processes by supplying feeds…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
+        "title": "Zebra before 7.1.0 contains an insufficient data authenticity verification vulnerability in the checkpoint verifier that trusts a peer-rewritable NU5 coinbase…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145080"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+        "id": "CVE-2026-144994",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T18:17:13.840",
+        "publishedAt": "2026-12-05T18:17:13.453",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+      },
+      {
+        "cvss_score": 5.1,
+        "cvss_version": "4.0",
+        "description": "Hugo after 0.140.2 and before 0.170.0 contains a stored cross-site scripting vulnerability in the highlight shortcode and transform.Highlight template function, which write the wrapperClass option unescaped into the wrapping div's class attribute. Content authors can supply a wrapperClass value that closes the attribute and appends a script element, executing JavaScript in visitors' browsers…",
+        "id": "CVE-2026-140394",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T18:17:11.857",
+        "publishedAt": "2026-12-01T15:18:04.590",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Hugo after 0.140.2 and before 0.170.0 contains a stored cross-site scripting vulnerability in the highlight shortcode and transform.Highlight template…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140394"
+      },
+      {
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used.",
+        "id": "CVE-2026-144993",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:26.043",
+        "publishedAt": "2026-12-05T17:17:25.827",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
+      },
+      {
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
+        "id": "CVE-2026-144991",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:25.777",
+        "publishedAt": "2026-12-05T17:17:25.487",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
       },
       {
         "cvss_score": 5.3,
-        "cvss_version": "4.0",
-        "description": "Decap CMS before 3.19.0 contains a login cross-site request forgery vulnerability in validateNonce() that allows remote unauthenticated attackers to bypass the OAuth state check using a null nonce. Attackers can lure editors to an admin link with an attacker access token and null state nonce, causing saved content to be written using the attacker's Git provider identity.",
-        "id": "CVE-2026-145159",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:47.467",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Decap CMS before 3.19.0 contains a login cross-site request forgery vulnerability in validateNonce() that allows remote unauthenticated attackers to bypass the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145159"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability in compareDocumentPosition() that takes quadratic time when building ancestor chains with unshift(). Attackers can supply HTML or XML documents with deeply nested elements that applications compare or sort via uniqueSort() to block the Node.js event loop.",
-        "id": "CVE-2026-145158",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:47.253",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability in compareDocumentPosition() that takes quadratic time when building ancestor chains…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145158"
-      },
-      {
-        "cvss_score": 2.3,
-        "cvss_version": "4.0",
-        "description": "sanitize-html 2.17.7 before 2.18.2 contains a cross-site scripting vulnerability that allows attackers to bypass allowedSchemes by supplying SVG animation attributeName values with multiple colons. Attackers can submit markup like attributeName xlink:href:x with javascript: URLs in values, from, or to attributes, executing script when victims click the animated link.",
-        "id": "CVE-2026-145156",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:46.850",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "sanitize-html 2.17.7 before 2.18.2 contains a cross-site scripting vulnerability that allows attackers to bypass allowedSchemes by supplying SVG animation…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145156"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to trigger large memory usage through the inline image fallback parsing path. Attackers can craft a malicious PDF whose content stream invokes the inline image fallback parser, consuming excessive memory and causing denial of service.",
-        "id": "CVE-2026-145091",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:43.067",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to trigger large memory usage through the inline image fallback parsing…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145091"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "pypdf before 7.1.1 does not enforce cross-reference stream entry limits when parsing PDFs with hybrid cross-reference tables, because overly broad exception handling suppresses the limit violations. Attackers can supply a crafted PDF that, when opened, causes excessive cross-reference stream entries to be processed, leading to uncontrolled resource consumption.",
-        "id": "CVE-2026-145085",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:41.840",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "pypdf before 7.1.1 does not enforce cross-reference stream entry limits when parsing PDFs with hybrid cross-reference tables, because overly broad exception…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145085"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "pypdf before 7.1.1 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage by supplying crafted page label prefixes. Attackers can craft a PDF with a very large page label prefix value that, when page labels are accessed, exhausts memory and causes denial of service.",
-        "id": "CVE-2026-145082",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:41.250",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "pypdf before 7.1.1 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage by supplying crafted page…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145082"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to cause large memory usage through crafted PDF files. Attackers can supply a PDF with many cross-reference streams whose content is unnecessarily kept in memory, exhausting memory and causing denial of service.",
-        "id": "CVE-2026-145060",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:29:11.153",
-        "publishedAt": "2026-12-04T17:19:36.563",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to cause large memory usage through crafted PDF files. Attackers can…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145060"
-      },
-      {
-        "cvss_score": 4.8,
         "cvss_version": "3.1",
-        "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, EditEmailSent::getHtmlAction returns the stored EmailSent::html value through Tools::fixHtml(), which reverses the Tools::noHtml HTML-entity escaping that EmailSent::test() applied at write time. The browser-side Tab/EmailSentHtml.html.twig then assigns data.html straight to html.innerHTML inside an open…",
-        "id": "CVE-2026-77529",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP ManageNinja LLC FluentForm fluentform allows Code Injection.This issue affects FluentForm: from n/a before 6.2.18.",
+        "id": "CVE-2026-141069",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:17:39.210",
-        "publishedAt": "2026-12-04T18:17:39.210",
+        "lastModifiedAt": "2026-12-05T17:17:25.330",
+        "publishedAt": "2026-12-05T09:17:45.190",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, EditEmailSent::getHtmlAction returns the stored EmailSent::html…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77529"
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP ManageNinja LLC FluentForm fluentform allows Code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141069"
       },
       {
-        "cvss_score": 9.9,
+        "cvss_score": 5.3,
         "cvss_version": "3.1",
-        "description": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an…",
-        "id": "CVE-2026-77526",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Kit Kit (formerly ConvertKit) convertkit allows Code Injection.This issue affects Kit (formerly ConvertKit): from n/a before 3.5.5.",
+        "id": "CVE-2026-141064",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:17:39.027",
-        "publishedAt": "2026-12-04T18:17:39.027",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526"
-      },
-      {
-        "cvss_score": 6.0,
-        "cvss_version": "4.0",
-        "description": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.21.0, a namespace-scoped user with create permission on RabbitmqCluster CRs — but no create pods or pods/exec permission — can inject arbitrary shell commands via spec.rabbitmq.envConfig. The operator writes this field verbatim into a ConfigMap, which is mounted at /etc/rabbitmq/rabbitmq-env.conf and…",
-        "id": "CVE-2026-61830",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:17:38.730",
-        "publishedAt": "2026-12-04T17:19:58.063",
+        "lastModifiedAt": "2026-12-05T17:17:25.183",
+        "publishedAt": "2026-12-05T09:17:44.663",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.21.0, a namespace-scoped user with create permission on…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61830"
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Kit Kit (formerly ConvertKit) convertkit allows Code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141064"
       },
       {
-        "cvss_score": 8.0,
+        "cvss_score": 5.3,
         "cvss_version": "3.1",
-        "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Lib/Export/CSVExport.php::writeData() wraps every cell in the configured delimiter (\") and concatenates without inspecting the first character of the value. Spreadsheet applications interpret a cell that starts with =, +, -, @, \\t, or \\r as a formula. Because FacturaScripts only sanitises HTML…",
-        "id": "CVE-2026-45263",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Syed Balkhi PushEngage – Web Push Notifications, eCommerce Automation &amp; Chat Widget pushengage allows Code Injection.This issue affects PushEngage – Web Push Notifications, eCommerce Automation &amp; Chat Widget: from n/a before 4.3.2.",
+        "id": "CVE-2026-141063",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-04T18:17:38.403",
-        "publishedAt": "2026-12-04T17:19:57.507",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-05T17:17:25.040",
+        "publishedAt": "2026-12-05T09:17:44.487",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Lib/Export/CSVExport.php::writeData() wraps every cell in the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45263"
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Syed Balkhi PushEngage – Web Push Notifications, eCommerce…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141063"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Bold Grid weForms weforms allows Code Injection.This issue affects weForms: from n/a before 1.6.31.",
+        "id": "CVE-2026-141055",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:24.900",
+        "publishedAt": "2026-12-05T09:17:43.963",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Bold Grid weForms weforms allows Code Injection.This issue…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141055"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPDeveloper Essential Addons for Elementor essential-addons-for-elementor-lite allows Code Injection.This issue affects Essential Addons for Elementor: from n/a before 6.8.11.",
+        "id": "CVE-2026-141038",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:24.767",
+        "publishedAt": "2026-12-05T09:17:42.710",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPDeveloper Essential Addons for Elementor…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141038"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Everest Forms Everest Forms everest-forms allows Code Injection.This issue affects Everest Forms: from n/a before 3.6.7.",
+        "id": "CVE-2026-138529",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:24.630",
+        "publishedAt": "2026-12-05T09:17:38.790",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Everest Forms Everest Forms everest-forms allows Code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138529"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Code Injection.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.23.",
+        "id": "CVE-2026-138527",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:24.490",
+        "publishedAt": "2026-12-05T09:17:38.430",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138527"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WC Product Table WooCommerce Product Table Lite wc-product-table-lite allows Code Injection.This issue affects WooCommerce Product Table Lite: from n/a before 5.8.2.",
+        "id": "CVE-2026-138509",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:24.350",
+        "publishedAt": "2026-12-05T09:17:37.050",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WC Product Table WooCommerce Product Table Lite…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138509"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code Injection.This issue affects Product Filter by WBW: from n/a before 4.0.1.",
+        "id": "CVE-2026-138505",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-05T17:17:24.207",
+        "publishedAt": "2026-12-05T09:17:36.697",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138505"
       }
     ],
-    "low": 122,
-    "medium": 704,
+    "low": 69,
+    "medium": 603,
     "none": 0,
-    "unscored": 68
+    "unscored": 119
   },
   "snapshot": {
-    "cves": 1850,
-    "kevAdded": 3,
-    "knownExploited": 14,
+    "cves": 1286,
+    "kevAdded": 0,
+    "knownExploited": 3,
     "projects": 18,
-    "releases": 1,
-    "techEntries": 51
+    "releases": 2,
+    "techEntries": 40
   },
   "sources": {
     "opensource": {
@@ -1088,7 +1106,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 1,
+        "inWindow": 2,
         "status": "partial",
         "total": 54
       }
@@ -1096,27 +1114,51 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 3,
-        "status": "success",
+        "inWindow": 0,
+        "status": "empty",
         "total": 1814
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1850,
+        "inWindow": 1286,
         "status": "success",
-        "total": 1850
+        "total": 1286
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 51,
+        "inWindow": 40,
         "status": "success",
         "total": 230
       }
     }
   },
   "technology": [
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T21:50:23+00:00",
+      "source": "The Register",
+      "summary": "If you use OpenEMR, update to the latest fixed version ASAP",
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-04T20:09:20+00:00",
+      "source": "Ars Technica",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-04T18:56:54+00:00",
+      "source": "Meta",
+      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques…",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-04T18:03:45+00:00",
@@ -1212,30 +1254,6 @@
       "summary": "'This is a strategic call to arms. It is not a tactical emergency'",
       "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
       "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T07:03:00+00:00",
-      "source": "The Register",
-      "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
-      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-03T23:55:00+00:00",
-      "source": "Google Cloud",
-      "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that…",
-      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
-      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-03T22:51:23+00:00",
-      "source": "The Register",
-      "summary": "No organization can live like this, making AI regulation imperative",
-      "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456"
     }
   ]
 }

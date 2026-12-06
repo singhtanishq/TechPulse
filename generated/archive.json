@@ -1,6 +1,225 @@
 {
   "archive": [
     {
+      "date": "2026-12-06",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 26,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201396,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 4,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 143962,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 38,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 139501,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": 30,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 128938,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 34,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 123588,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 65,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122398,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 25,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 115890,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 26,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 105990,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 8,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99147,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 17,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91278,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 2,
+          "other": 0,
+          "patch": 0
+        },
+        "recent": [
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-05T04:19:10Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+            "version": "v3.65.0"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-05T02:59:33Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+            "version": "v3.64.0"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 77,
+          "HIGH": 418,
+          "LOW": 69,
+          "MEDIUM": 603,
+          "NONE": 0,
+          "UNSCORED": 119
+        }
+      },
+      "snapshot": {
+        "cves": 1286,
+        "kevAdded": 0,
+        "knownExploited": 3,
+        "projects": 18,
+        "releases": 2,
+        "techEntries": 40
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 0,
+          "status": "empty",
+          "total": 1814
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 2,
+          "status": "partial",
+          "total": 54
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 1286,
+          "status": "success",
+          "total": 1286
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 40,
+          "status": "success",
+          "total": 230
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 23,
+          "tech": 17
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-04T21:50:23+00:00",
+            "source": "The Register",
+            "title": "Attackers batter open source medical record system a day after bugs disclosed",
+            "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+          },
+          {
+            "published_at": "2026-12-04T20:09:20+00:00",
+            "source": "Ars Technica",
+            "title": "Chrome will stop trusting popular HTTPS certificates in March",
+            "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+          },
+          {
+            "published_at": "2026-12-04T18:56:54+00:00",
+            "source": "Meta",
+            "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+            "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+          },
+          {
+            "published_at": "2026-12-04T18:03:45+00:00",
+            "source": "The Register",
+            "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
+          },
+          {
+            "published_at": "2026-12-04T17:02:00+00:00",
+            "source": "The Register",
+            "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+            "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "What’s new with Google Cloud",
+            "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+            "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "A guide to improve your brand safety",
+            "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+            "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
+          },
+          {
+            "published_at": "2026-12-04T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-05",
       "opensource": {
         "topProjects": [
@@ -17675,8 +17894,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-05T01:14:58.804075+00:00",
-    "totalSnapshots": 80,
+    "generatedAt": "2026-12-06T00:27:42.831612+00:00",
+    "totalSnapshots": 81,
     "warnings": []
   }
 }

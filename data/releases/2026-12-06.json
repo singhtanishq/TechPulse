@@ -1,0 +1,506 @@
+{
+  "meta": {
+    "collectedAt": "2026-12-06T00:27:27.104212+00:00",
+    "count": 54,
+    "failures": [
+      {
+        "error": "GitHub repository response was missing required fields or did not match the requested repository.",
+        "repository": "facebook/react"
+      },
+      {
+        "error": "GitHub repository response was missing required fields or did not match the requested repository.",
+        "repository": "prisma/prisma"
+      }
+    ],
+    "reportingDate": "2026-12-06",
+    "source": "GitHub"
+  },
+  "releases": [
+    {
+      "name": "v3.65.0",
+      "project": "openai-python",
+      "published_at": "2026-12-05T04:19:10Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "version": "v3.65.0"
+    },
+    {
+      "name": "v3.64.0",
+      "project": "openai-python",
+      "published_at": "2026-12-05T02:59:33Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "version": "v3.64.0"
+    },
+    {
+      "name": "v2.17.0",
+      "project": "anthropic-sdk-python",
+      "published_at": "2026-12-03T18:31:03Z",
+      "repository": "anthropics/anthropic-sdk-python",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "version": "v2.17.0"
+    },
+    {
+      "name": "v3.5.47",
+      "project": "core",
+      "published_at": "2026-12-03T07:08:42Z",
+      "repository": "vuejs/core",
+      "source": "GitHub",
+      "url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
+      "version": "v3.5.47"
+    },
+    {
+      "name": "v3.63.0",
+      "project": "openai-python",
+      "published_at": "2026-12-03T05:40:40Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "version": "v3.63.0"
+    },
+    {
+      "name": "v1.17.3",
+      "project": "terraform",
+      "published_at": "2026-12-02T13:43:10Z",
+      "repository": "hashicorp/terraform",
+      "source": "GitHub",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+      "version": "v1.17.3"
+    },
+    {
+      "name": "v8.4.1",
+      "project": "vite",
+      "published_at": "2026-12-02T03:21:59Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "version": "v8.4.1"
+    },
+    {
+      "name": "v3.62.2",
+      "project": "openai-python",
+      "published_at": "2026-12-02T02:35:18Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+      "version": "v3.62.2"
+    },
+    {
+      "name": "v3.62.1",
+      "project": "openai-python",
+      "published_at": "2026-12-02T01:22:18Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+      "version": "v3.62.1"
+    },
+    {
+      "name": "v12.75.0",
+      "project": "framework",
+      "published_at": "2026-12-01T17:13:16Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v12.75.0",
+      "version": "v12.75.0"
+    },
+    {
+      "name": "v13.45.0",
+      "project": "framework",
+      "published_at": "2026-12-01T17:12:18Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.45.0",
+      "version": "v13.45.0"
+    },
+    {
+      "name": "v2.16.0",
+      "project": "anthropic-sdk-python",
+      "published_at": "2026-12-01T16:38:55Z",
+      "repository": "anthropics/anthropic-sdk-python",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "version": "v2.16.0"
+    },
+    {
+      "name": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+      "project": "node",
+      "published_at": "2026-11-30T23:07:40Z",
+      "repository": "nodejs/node",
+      "source": "GitHub",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
+      "version": "v24.23.0"
+    },
+    {
+      "name": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+      "project": "node",
+      "published_at": "2026-11-30T23:07:33Z",
+      "repository": "nodejs/node",
+      "source": "GitHub",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+      "version": "v26.14.0"
+    },
+    {
+      "name": "v2.15.0",
+      "project": "anthropic-sdk-python",
+      "published_at": "2026-11-30T19:30:21Z",
+      "repository": "anthropics/anthropic-sdk-python",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "version": "v2.15.0"
+    },
+    {
+      "name": "TensorFlow 2.22.0",
+      "project": "tensorflow",
+      "published_at": "2026-11-30T18:02:07Z",
+      "repository": "tensorflow/tensorflow",
+      "source": "GitHub",
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0",
+      "version": "v2.22.0"
+    },
+    {
+      "name": "Rust 1.100.1",
+      "project": "rust",
+      "published_at": "2026-11-27T19:31:41Z",
+      "repository": "rust-lang/rust",
+      "source": "GitHub",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.100.1",
+      "version": "1.100.1"
+    },
+    {
+      "name": "create-vite@9.4.0",
+      "project": "vite",
+      "published_at": "2026-11-26T10:59:41Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
+      "version": "create-vite@9.4.0"
+    },
+    {
+      "name": "v8.4.0",
+      "project": "vite",
+      "published_at": "2026-11-26T10:57:29Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
+      "version": "v8.4.0"
+    },
+    {
+      "name": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+      "project": "node",
+      "published_at": "2026-11-26T08:45:39Z",
+      "repository": "nodejs/node",
+      "source": "GitHub",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+      "version": "v27.0.0-alpha.0.2.0"
+    },
+    {
+      "name": "v1.35.11",
+      "project": "kubernetes",
+      "published_at": "2026-11-25T14:57:49Z",
+      "repository": "kubernetes/kubernetes",
+      "source": "GitHub",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11",
+      "version": "v1.35.11"
+    },
+    {
+      "name": "v1.36.7",
+      "project": "kubernetes",
+      "published_at": "2026-11-25T14:57:06Z",
+      "repository": "kubernetes/kubernetes",
+      "source": "GitHub",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.7",
+      "version": "v1.36.7"
+    },
+    {
+      "name": "v1.37.3",
+      "project": "kubernetes",
+      "published_at": "2026-11-25T14:55:41Z",
+      "repository": "kubernetes/kubernetes",
+      "source": "GitHub",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
+      "version": "v1.37.3"
+    },
+    {
+      "name": "v2.14.0",
+      "project": "anthropic-sdk-python",
+      "published_at": "2026-11-24T21:00:57Z",
+      "repository": "anthropics/anthropic-sdk-python",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
+      "version": "v2.14.0"
+    },
+    {
+      "name": "v12.74.0",
+      "project": "framework",
+      "published_at": "2026-11-24T16:22:37Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v12.74.0",
+      "version": "v12.74.0"
+    },
+    {
+      "name": "v13.44.1",
+      "project": "framework",
+      "published_at": "2026-11-24T16:11:28Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.44.1",
+      "version": "v13.44.1"
+    },
+    {
+      "name": "v2.13.0",
+      "project": "anthropic-sdk-python",
+      "published_at": "2026-11-23T18:34:26Z",
+      "repository": "anthropics/anthropic-sdk-python",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
+      "version": "v2.13.0"
+    },
+    {
+      "name": "v3.5.46",
+      "project": "core",
+      "published_at": "2026-11-20T08:18:41Z",
+      "repository": "vuejs/core",
+      "source": "GitHub",
+      "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
+      "version": "v3.5.46"
+    },
+    {
+      "name": "v13.43.0",
+      "project": "framework",
+      "published_at": "2026-11-17T15:00:52Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.43.0",
+      "version": "v13.43.0"
+    },
+    {
+      "name": "2026-11-16, Version 27.0.0-alpha.0.1.1 (Alpha), @aduh95",
+      "project": "node",
+      "published_at": "2026-11-17T03:48:38Z",
+      "repository": "nodejs/node",
+      "source": "GitHub",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.1",
+      "version": "v27.0.0-alpha.0.1.1"
+    },
+    {
+      "name": "Rust 1.100.0",
+      "project": "rust",
+      "published_at": "2026-11-12T18:19:42Z",
+      "repository": "rust-lang/rust",
+      "source": "GitHub",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.100.0",
+      "version": "1.100.0"
+    },
+    {
+      "name": "v1.17.2",
+      "project": "terraform",
+      "published_at": "2026-11-11T11:56:51Z",
+      "repository": "hashicorp/terraform",
+      "source": "GitHub",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
+      "version": "v1.17.2"
+    },
+    {
+      "name": "v4.3.5",
+      "project": "tailwindcss",
+      "published_at": "2026-11-06T15:05:05Z",
+      "repository": "tailwindlabs/tailwindcss",
+      "source": "GitHub",
+      "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5",
+      "version": "v4.3.5"
+    },
+    {
+      "name": "v4.3.4",
+      "project": "tailwindcss",
+      "published_at": "2026-11-02T21:16:50Z",
+      "repository": "tailwindlabs/tailwindcss",
+      "source": "GitHub",
+      "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.4",
+      "version": "v4.3.4"
+    },
+    {
+      "name": "v1.17.1",
+      "project": "terraform",
+      "published_at": "2026-10-28T18:02:22Z",
+      "repository": "hashicorp/terraform",
+      "source": "GitHub",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.1",
+      "version": "v1.17.1"
+    },
+    {
+      "name": "PyTorch 2.15.0 Release",
+      "project": "pytorch",
+      "published_at": "2026-10-28T17:09:49Z",
+      "repository": "pytorch/pytorch",
+      "source": "GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.15.0",
+      "version": "v2.15.0"
+    },
+    {
+      "name": "v1.16.7",
+      "project": "terraform",
+      "published_at": "2026-10-22T09:30:19Z",
+      "repository": "hashicorp/terraform",
+      "source": "GitHub",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.16.7",
+      "version": "v1.16.7"
+    },
+    {
+      "name": "v1.17.0",
+      "project": "terraform",
+      "published_at": "2026-10-21T17:32:54Z",
+      "repository": "hashicorp/terraform",
+      "source": "GitHub",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
+      "version": "v1.17.0"
+    },
+    {
+      "name": "Rust 1.99.1",
+      "project": "rust",
+      "published_at": "2026-10-16T04:47:44Z",
+      "repository": "rust-lang/rust",
+      "source": "GitHub",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.99.1",
+      "version": "1.99.1"
+    },
+    {
+      "name": "Rust 1.99.0",
+      "project": "rust",
+      "published_at": "2026-10-01T12:41:12Z",
+      "repository": "rust-lang/rust",
+      "source": "GitHub",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.99.0",
+      "version": "1.99.0"
+    },
+    {
+      "name": "PyTorch 2.14.1 Release",
+      "project": "pytorch",
+      "published_at": "2026-09-30T19:14:48Z",
+      "repository": "pytorch/pytorch",
+      "source": "GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.14.1",
+      "version": "v2.14.1"
+    },
+    {
+      "name": "Rust 1.98.1",
+      "project": "rust",
+      "published_at": "2026-09-03T13:14:07Z",
+      "repository": "rust-lang/rust",
+      "source": "GitHub",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.98.1",
+      "version": "1.98.1"
+    },
+    {
+      "name": "PyTorch 2.14.0 Release",
+      "project": "pytorch",
+      "published_at": "2026-09-02T17:40:10Z",
+      "repository": "pytorch/pytorch",
+      "source": "GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.14.0",
+      "version": "v2.14.0"
+    },
+    {
+      "name": "Developer Update - August 2026",
+      "project": "supabase",
+      "published_at": "2026-08-07T13:57:57Z",
+      "repository": "supabase/supabase",
+      "source": "GitHub",
+      "url": "https://github.com/supabase/supabase/releases/tag/v1.26.08",
+      "version": "v1.26.08"
+    },
+    {
+      "name": "v4.3.3",
+      "project": "tailwindcss",
+      "published_at": "2026-07-16T11:55:08Z",
+      "repository": "tailwindlabs/tailwindcss",
+      "source": "GitHub",
+      "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.3",
+      "version": "v4.3.3"
+    },
+    {
+      "name": "Developer Update - July 2026",
+      "project": "supabase",
+      "published_at": "2026-07-09T21:13:24Z",
+      "repository": "supabase/supabase",
+      "source": "GitHub",
+      "url": "https://github.com/supabase/supabase/releases/tag/v1.26.07",
+      "version": "v1.26.07"
+    },
+    {
+      "name": "PyTorch 2.13.0 Release",
+      "project": "pytorch",
+      "published_at": "2026-07-08T17:39:58Z",
+      "repository": "pytorch/pytorch",
+      "source": "GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.13.0",
+      "version": "v2.13.0"
+    },
+    {
+      "name": "v4.3.2",
+      "project": "tailwindcss",
+      "published_at": "2026-06-29T14:21:45Z",
+      "repository": "tailwindlabs/tailwindcss",
+      "source": "GitHub",
+      "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.2",
+      "version": "v4.3.2"
+    },
+    {
+      "name": "PyTorch 2.12.1 Release, bug fix release",
+      "project": "pytorch",
+      "published_at": "2026-06-18T00:41:17Z",
+      "repository": "pytorch/pytorch",
+      "source": "GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.12.1",
+      "version": "v2.12.1"
+    },
+    {
+      "name": "v4.3.1",
+      "project": "tailwindcss",
+      "published_at": "2026-06-12T17:50:58Z",
+      "repository": "tailwindlabs/tailwindcss",
+      "source": "GitHub",
+      "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.1",
+      "version": "v4.3.1"
+    },
+    {
+      "name": "Developer Update - May 2026",
+      "project": "supabase",
+      "published_at": "2026-05-07T23:45:42Z",
+      "repository": "supabase/supabase",
+      "source": "GitHub",
+      "url": "https://github.com/supabase/supabase/releases/tag/v1.26.05",
+      "version": "v1.26.05"
+    },
+    {
+      "name": "Developer Update - April 2026",
+      "project": "supabase",
+      "published_at": "2026-04-09T14:38:08Z",
+      "repository": "supabase/supabase",
+      "source": "GitHub",
+      "url": "https://github.com/supabase/supabase/releases/tag/v1.26.04",
+      "version": "v1.26.04"
+    },
+    {
+      "name": "TensorFlow 2.21.0",
+      "project": "tensorflow",
+      "published_at": "2026-03-06T19:48:15Z",
+      "repository": "tensorflow/tensorflow",
+      "source": "GitHub",
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0",
+      "version": "v2.21.0"
+    },
+    {
+      "name": "Developer Update - March 2026",
+      "project": "supabase",
+      "published_at": "2026-03-05T18:43:08Z",
+      "repository": "supabase/supabase",
+      "source": "GitHub",
+      "url": "https://github.com/supabase/supabase/releases/tag/v1.26.03",
+      "version": "v1.26.03"
+    }
+  ]
+}
