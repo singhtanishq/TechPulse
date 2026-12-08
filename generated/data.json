@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1166,
+      "date": "2026-12-08",
+      "kevAdded": 1,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 16
+    },
+    {
       "cves": 737,
       "date": "2026-12-07",
       "kevAdded": 0,
@@ -740,16 +749,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-06",
-    "date": "2026-12-07",
-    "daysObserved": 82,
-    "generatedAt": "2026-12-07T00:31:46.143900+00:00",
-    "snapshots": 82,
+    "coveredDate": "2026-12-07",
+    "date": "2026-12-08",
+    "daysObserved": 83,
+    "generatedAt": "2026-12-08T06:13:29.808473+00:00",
+    "snapshots": 83,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 36,
+      "daily_growth": 12,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -757,11 +766,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201432,
+      "stars": 201444,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 12,
+      "daily_growth": 60,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -769,11 +778,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143974,
+      "stars": 144034,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 21,
+      "daily_growth": 38,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -781,11 +790,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139522,
+      "stars": 139560,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 35,
+      "daily_growth": 17,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -793,11 +802,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128973,
+      "stars": 128990,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 33,
+      "daily_growth": 45,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -805,11 +814,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123621,
+      "stars": 123666,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 83,
+      "daily_growth": 65,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -817,11 +826,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122481,
+      "stars": 122546,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 45,
+      "daily_growth": 52,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -829,11 +838,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115935,
+      "stars": 115987,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 38,
+      "daily_growth": -2,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -841,11 +850,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106028,
+      "stars": 106026,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 15,
+      "daily_growth": 54,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -853,11 +862,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99162,
+      "stars": 99216,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 25,
+      "daily_growth": 41,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -865,224 +874,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91303,
+      "stars": 91344,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [],
   "security": {
-    "critical": 29,
-    "high": 223,
-    "kevCatalogTotal": 1814,
+    "critical": 59,
+    "high": 376,
+    "kevCatalogTotal": 1815,
     "latest": [
       {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to generic SQL Injection via 'scope[name]' Parameter in all versions up to, and including, 7.4.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for authenticated attackers, with…",
-        "id": "CVE-2026-96610",
+        "cvss_score": 6.3,
+        "cvss_version": "4.0",
+        "description": "ImageMagick before 7.1.2-36 contains a heap buffer overflow vulnerability in the EXR decoder that allows attackers to overwrite heap memory via crafted images. Attackers can supply an EXR image with large dimensions to trigger the heap over-write, causing crashes or memory corruption.",
+        "id": "CVE-2026-140363",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:51.023",
-        "publishedAt": "2026-12-05T10:17:36.660",
+        "lastModifiedAt": "2026-12-07T18:20:40.903",
+        "publishedAt": "2026-12-01T15:17:59.043",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to generic SQL Injection via 'scope[name]'…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96610"
-      },
-      {
-        "cvss_score": 6.6,
-        "cvss_version": "3.1",
-        "description": "The Membership For WooCommerce WordPress plugin before 3.1.4 does not validate or restrict the data it deserialises from membership settings, allowing users with the contributor role and above to inject arbitrary PHP objects. No POP chain is present in the Membership For WooCommerce WordPress plugin before 3.1.4 itself, however one may be present in another Membership For WooCommerce WordPress…",
-        "id": "CVE-2026-94248",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:50.847",
-        "publishedAt": "2026-12-05T06:16:43.803",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "The Membership For WooCommerce WordPress plugin before 3.1.4 does not validate or restrict the data it deserialises from membership settings, allowing users…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94248"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "3.1",
-        "description": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query, allowing unauthenticated attackers to extract data from the database through SQL injection.",
-        "id": "CVE-2026-92988",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:50.683",
-        "publishedAt": "2026-12-05T06:16:43.710",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92988"
+        "title": "ImageMagick before 7.1.2-36 contains a heap buffer overflow vulnerability in the EXR decoder that allows attackers to overwrite heap memory via crafted images…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140363"
       },
       {
         "cvss_score": 4.3,
         "cvss_version": "3.1",
-        "description": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 7.4.3 via the POST /wp-json/events-manager/v1/media REST endpoint. This is due to the endpoint's permission callback only verifying the generic 'upload_files' capability, and the underlying Service::upload_media() and…",
-        "id": "CVE-2026-92711",
+        "description": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 7.1.4, exporting user defined form submissions to CSV gives the exporting user access to uploaded files that the user does not have permission to view. This issue is fixed in version 7.1.4.",
+        "id": "CVE-2026-88992",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:50.517",
-        "publishedAt": "2026-12-05T10:17:36.460",
+        "lastModifiedAt": "2026-12-07T18:18:05.947",
+        "publishedAt": "2026-12-07T18:18:05.947",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92711"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "3.1",
-        "description": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not sanitise and escape a parameter before using it in a SQL query, allowing unauthenticated attackers to append additional SQL queries and extract sensitive information from the database.",
-        "id": "CVE-2026-89273",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:50.360",
-        "publishedAt": "2026-12-05T06:16:43.617",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not sanitise and escape a parameter before using it in a SQL query, allowing unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89273"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "3.1",
-        "description": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise request input used in a SQL statement, allowing unauthenticated attackers to reassign ownership of business listings and to extract sensitive data from the database via SQL injection.",
-        "id": "CVE-2026-89272",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:50.200",
-        "publishedAt": "2026-12-05T06:16:43.523",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89272"
+        "title": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 7.1.4, exporting user defined form submissions to CSV gives the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88992"
       },
       {
         "cvss_score": 8.8,
         "cvss_version": "3.1",
-        "description": "Cross-Site Request Forgery (CSRF) vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Cross Site Request Forgery.This issue affects WP Travel Engine: from n/a before 6.9.2.",
-        "id": "CVE-2026-144026",
+        "description": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 6.4.10 and 7.1.4, the email subject of a user defined form email recipient is rendered as a template when the form is submitted. A CMS author who can edit user defined forms can insert template code into the subject field to run code on the server. This issue is fixed in versions 6.4.10 and 7.1.4.",
+        "id": "CVE-2026-88991",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:47.447",
-        "publishedAt": "2026-12-06T13:17:17.607",
+        "lastModifiedAt": "2026-12-07T18:18:05.697",
+        "publishedAt": "2026-12-07T18:18:05.697",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Cross-Site Request Forgery (CSRF) vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Cross Site Request Forgery.This issue affects WP…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144026"
+        "title": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 6.4.10 and 7.1.4, the email subject of a user defined form email…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88991"
       },
       {
-        "cvss_score": 8.8,
+        "cvss_score": 7.2,
         "cvss_version": "3.1",
-        "description": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeAtelier Chat Help chat-help allows Cross Site Request Forgery.This issue affects Chat Help: from n/a before 3.8.4.",
-        "id": "CVE-2026-144009",
+        "description": "Silverstripe Advanced Workflow is a highly configurable step-based workflow module. Prior to 6.4.6 and 7.2.4, the email template of an advanced workflow Notify Users action is rendered as a template when the action runs. A CMS user who can edit workflow definitions can insert template code into this field to run code on the server. This issue is fixed in versions 6.4.6 and 7.2.4.",
+        "id": "CVE-2026-88990",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:47.303",
-        "publishedAt": "2026-12-06T13:17:16.917",
+        "lastModifiedAt": "2026-12-07T18:18:05.423",
+        "publishedAt": "2026-12-07T18:18:05.423",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeAtelier Chat Help chat-help allows Cross Site Request Forgery.This issue affects Chat Help: from n/a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144009"
+        "title": "Silverstripe Advanced Workflow is a highly configurable step-based workflow module. Prior to 6.4.6 and 7.2.4, the email template of an advanced workflow Notify…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88990"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Cross-Site Request Forgery (CSRF) vulnerability in Arraytics WPCafe wp-cafe allows Cross Site Request Forgery.This issue affects WPCafe: from n/a before 3.1.1.",
-        "id": "CVE-2026-144008",
+        "cvss_score": 2.1,
+        "cvss_version": "4.0",
+        "description": "In Teltonika Networks RUTOS devices a vulnerability exists whereby a lower privilege user can view Site Manager wireless interface secrets. This issue affects RUT: from 7.21.0 through 7.26.2; RUTX: from 7.21.0 through 7.26.2; RUTM: from 7.21.0 through 7.26.2; RUTC: from 7.21.0 through 7.26.2; ATRM: from 7.21.0 through 7.26.2; CAP: from 7.21.0 through 7.24.8; TRB: from 7.21.0 through 7.24.8; OTD…",
+        "id": "CVE-2026-79702",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:47.167",
-        "publishedAt": "2026-12-06T13:17:16.740",
+        "lastModifiedAt": "2026-12-07T18:18:04.687",
+        "publishedAt": "2026-12-01T08:17:14.633",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "In Teltonika Networks RUTOS devices a vulnerability exists whereby a lower privilege user can view Site Manager wireless interface secrets. This issue affects…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79702"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling the AI tool invocation (or a malicious MCP client) can supply an arbitrary http:// URL including internal/cloud-metadata…",
+        "id": "CVE-2026-77245",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-07T18:18:04.517",
+        "publishedAt": "2026-12-07T16:18:26.350",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Cross-Site Request Forgery (CSRF) vulnerability in Arraytics WPCafe wp-cafe allows Cross Site Request Forgery.This issue affects WPCafe: from n/a before 3.1.1.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144008"
+        "title": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Cross-Site Request Forgery (CSRF) vulnerability in EventPrime EventPrime eventprime-event-calendar-management allows Cross Site Request Forgery.This issue affects EventPrime: from n/a before 4.4.1.0.",
-        "id": "CVE-2026-144007",
+        "cvss_score": 6.0,
+        "cvss_version": "4.0",
+        "description": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu or Terraform to scale. Prior to 1.1.1, the experimental IaC engine extracts ZIP archives from a direct URL in engine.source without limits on the size or number of extracted files. When an operator enables --experiment iac-engine or --experiment-mode and runs a configuration referencing an…",
+        "id": "CVE-2026-64673",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:47.020",
-        "publishedAt": "2026-12-06T13:17:16.543",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Cross-Site Request Forgery (CSRF) vulnerability in EventPrime EventPrime eventprime-event-calendar-management allows Cross Site Request Forgery.This issue…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144007"
-      },
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "3.1",
-        "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows Path Traversal.This issue affects Product Feed Manager: from n/a before 7.16.2.",
-        "id": "CVE-2026-143993",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:46.880",
-        "publishedAt": "2026-12-06T13:17:15.997",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143993"
-      },
-      {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "Missing Authorization vulnerability in DynamiApps Frontend Admin by DynamiApps acf-frontend-form-element allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Frontend Admin by DynamiApps: from n/a before 3.30.5.",
-        "id": "CVE-2026-143992",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:46.740",
-        "publishedAt": "2026-12-06T13:17:15.800",
+        "lastModifiedAt": "2026-12-07T18:18:04.077",
+        "publishedAt": "2026-12-07T18:18:04.077",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Missing Authorization vulnerability in DynamiApps Frontend Admin by DynamiApps acf-frontend-form-element allows Exploiting Incorrectly Configured Access…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143992"
+        "title": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu or Terraform to scale. Prior to 1.1.1, the experimental IaC…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64673"
       },
       {
-        "cvss_score": 6.5,
+        "cvss_score": 5.4,
         "cvss_version": "3.1",
-        "description": "Missing Authorization vulnerability in Booking Activities Team Booking Activities booking-activities allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Booking Activities: from n/a before 1.19.10.",
-        "id": "CVE-2026-143986",
+        "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HTM Yazılım mismenu allows Stored XSS.\n\nThis issue affects mismenu: before v1.5.",
+        "id": "CVE-2026-18940",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:46.607",
-        "publishedAt": "2026-12-06T13:17:15.513",
+        "lastModifiedAt": "2026-12-07T18:18:03.640",
+        "publishedAt": "2026-12-07T12:18:29.790",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Missing Authorization vulnerability in Booking Activities Team Booking Activities booking-activities allows Exploiting Incorrectly Configured Access Control…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143986"
+        "title": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HTM Yazılım mismenu allows Stored XSS.\n\nThis issue…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18940"
       },
       {
-        "cvss_score": 9.8,
-        "cvss_version": "3.1",
-        "description": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to…",
-        "id": "CVE-2026-142685",
+        "cvss_score": 9.2,
+        "cvss_version": "4.0",
+        "description": "GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc/func_boxes.php that compares visitor pseudos to configured administrator names using loose comparison. When data/config/config.inc is missing, an empty pseudo matches NULL, letting unauthenticated attackers access admin/admin.php and install PHP code through the plugin installer.",
+        "id": "CVE-2026-146751",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:46.447",
-        "publishedAt": "2026-12-05T10:17:34.993",
+        "lastModifiedAt": "2026-12-07T18:18:03.360",
+        "publishedAt": "2026-12-07T18:18:03.360",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
+        "title": "GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc/func_boxes.php that compares visitor pseudos to configured…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146751"
       },
       {
-        "cvss_score": 9.8,
-        "cvss_version": "3.1",
-        "description": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the…",
-        "id": "CVE-2026-142640",
+        "cvss_score": 8.5,
+        "cvss_version": "4.0",
+        "description": "asammdf GUI before 8.8.34 contains a code execution vulnerability that allows local attackers to run code by supplying crafted .dspf display files whose user-defined functions bypass an incomplete import denylist. Attackers can embed __import__('os').system calls in functions or global_variables that generate_python_function passes to exec(), running code as the victim user when the file is…",
+        "id": "CVE-2026-146662",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-06T17:16:46.253",
-        "publishedAt": "2026-12-05T10:17:34.797",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-07T18:18:02.803",
+        "publishedAt": "2026-12-07T15:22:54.493",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+        "title": "asammdf GUI before 8.8.34 contains a code execution vulnerability that allows local attackers to run code by supplying crafted .dspf display files whose…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146662"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "hsweb-framework before 5.0.2 contains an unrestricted file upload vulnerability in FileUploadProperties.denied() that allows users with upload-static permission to bypass extension deny-lists using trailing path separators. Attackers can upload filenames like x.jsp/ through POST /file/static so java.io.File strips the separator, storing denied types that may execute if served by an executing…",
+        "id": "CVE-2026-146657",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-07T18:18:02.540",
+        "publishedAt": "2026-12-07T15:22:53.577",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "hsweb-framework before 5.0.2 contains an unrestricted file upload vulnerability in FileUploadProperties.denied() that allows users with upload-static…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146657"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "Skipper before 0.29.0 contains a missing authentication vulnerability in its swim-based swarm gossip that allows unauthenticated attackers with access to the swarm port to forge shared state by joining the memberlist cluster without a SecretKey or Keyring. Attackers can inject sharedValue messages with forged Source, Key, and timestamp values to bypass cluster rate limits or deny legitimate…",
+        "id": "CVE-2026-146653",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-07T18:18:02.280",
+        "publishedAt": "2026-12-07T15:22:52.793",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Skipper before 0.29.0 contains a missing authentication vulnerability in its swim-based swarm gossip that allows unauthenticated attackers with access to the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146653"
+      },
+      {
+        "cvss_score": 7.2,
+        "cvss_version": "4.0",
+        "description": "isomorphic-git before 1.45.1 contains an arbitrary file deletion vulnerability in applyTreeChanges that allows attackers to remove files outside the repository by abusing symlinked directories. Attackers controlling repository content can trigger git.cherryPick() or stash apply, whose unchecked fs.rm and fs.rmdir calls follow symlinks to delete files writable by the process.",
+        "id": "CVE-2026-146601",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-07T18:18:02.020",
+        "publishedAt": "2026-12-07T15:22:48.937",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "isomorphic-git before 1.45.1 contains an arbitrary file deletion vulnerability in applyTreeChanges that allows attackers to remove files outside the repository…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146601"
+      },
+      {
+        "cvss_score": 7.2,
+        "cvss_version": "4.0",
+        "description": "Chaterm 0.9.0 before 0.12.6 contains a path traversal vulnerability in handleCrossTransfer that allows malicious SFTP servers to write files outside the chosen local folder. Attackers can return file names containing parent-directory sequences, backslashes, or absolute paths to create or overwrite local files with the Chaterm user's privileges.",
+        "id": "CVE-2026-146596",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-07T18:18:01.760",
+        "publishedAt": "2026-12-07T15:22:47.863",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Chaterm 0.9.0 before 0.12.6 contains a path traversal vulnerability in handleCrossTransfer that allows malicious SFTP servers to write files outside the chosen…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146596"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "Horde Mime_Viewer before 3.0.2 contains a cross-site scripting vulnerability that allows remote attackers to inject script by escaping richtext and enriched MIME parts before charset conversion. Attackers can send email declaring charset=utf-7 with UTF-7 encoded markup that becomes a live img onerror element, executing script in the victim's Horde IMP webmail session.",
+        "id": "CVE-2026-146592",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-07T18:18:01.450",
+        "publishedAt": "2026-12-07T15:22:47.023",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Horde Mime_Viewer before 3.0.2 contains a cross-site scripting vulnerability that allows remote attackers to inject script by escaping richtext and enriched…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146592"
       }
     ],
-    "low": 12,
-    "medium": 102,
+    "low": 43,
+    "medium": 380,
     "none": 0,
-    "unscored": 371
+    "unscored": 308
   },
   "snapshot": {
-    "cves": 737,
-    "kevAdded": 0,
+    "cves": 1166,
+    "kevAdded": 1,
     "knownExploited": 0,
     "projects": 18,
     "releases": 0,
-    "techEntries": 22
+    "techEntries": 16
   },
   "sources": {
     "opensource": {
@@ -1104,27 +1113,131 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 1814
+        "inWindow": 1,
+        "status": "success",
+        "total": 1815
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 737,
+        "inWindow": 1166,
         "status": "success",
-        "total": 737
+        "total": 1166
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 22,
+        "inWindow": 16,
         "status": "success",
         "total": 230
       }
     }
   },
   "technology": [
+    {
+      "category": "security",
+      "publishedAt": "2026-12-07T17:42:00+00:00",
+      "source": "The Register",
+      "summary": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
+      "title": "DoorDash data haul tops 273M email addresses",
+      "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T17:06:43+00:00",
+      "source": "Meta",
+      "summary": "Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its…",
+      "title": "Meta Is Contributing Velox to the Linux Foundation",
+      "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T17:01:02+00:00",
+      "source": "Netflix",
+      "summary": "",
+      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T17:00:57+00:00",
+      "source": "Meta",
+      "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA…",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we…",
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T16:54:29+00:00",
+      "source": "GitHub Blog",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost…",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-07T16:15:00+00:00",
+      "source": "The Register",
+      "summary": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
+      "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+      "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-07T16:00:00+00:00",
+      "source": "The Register",
+      "summary": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
+      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-07T14:45:00+00:00",
+      "source": "The Register",
+      "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+      "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-07T13:15:00+00:00",
+      "source": "The Register",
+      "summary": "Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion",
+      "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-07T11:45:00+00:00",
+      "source": "The Register",
+      "summary": "But, hey, it's never too early to start moving to better encryption",
+      "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+      "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T07:34:00+00:00",
+      "source": "The Register",
+      "summary": "Even other managers thought this was not unreasonable",
+      "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
+      "url": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-07T04:40:39+00:00",
+      "source": "The Register",
+      "summary": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it",
+      "title": "Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’",
+      "url": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887"
+    },
     {
       "category": "security",
       "publishedAt": "2026-12-04T21:50:23+00:00",
@@ -1140,110 +1253,6 @@
       "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
       "title": "Chrome will stop trusting popular HTTPS certificates in March",
       "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T18:56:54+00:00",
-      "source": "Meta",
-      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques…",
-      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T18:03:45+00:00",
-      "source": "The Register",
-      "summary": "Model gets it right 36% of the time from individual 10-second recordings",
-      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T17:02:00+00:00",
-      "source": "The Register",
-      "summary": "Three-month deadline set to raise resilience of web infrastructure",
-      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is…",
-      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
-      "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help…",
-      "title": "A guide to improve your brand safety",
-      "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit…",
-      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-04T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding…",
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T14:46:00+00:00",
-      "source": "The Register",
-      "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected",
-      "title": "AI-wielding crooks help themselves to DoorDash user data",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T14:01:00+00:00",
-      "source": "The Register",
-      "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
-      "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
-      "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T12:29:00+00:00",
-      "source": "The Register",
-      "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
-      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
-      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T11:44:00+00:00",
-      "source": "The Register",
-      "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear",
-      "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
-      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-04T08:45:00+00:00",
-      "source": "The Register",
-      "summary": "'This is a strategic call to arms. It is not a tactical emergency'",
-      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
-      "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
     }
   ]
 }

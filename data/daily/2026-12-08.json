@@ -1,0 +1,311 @@
+{
+  "coveredIstDay": "2026-12-07",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:13:29.808473+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 12,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201444,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 60,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144034,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 38,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139560,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 17,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128990,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 45,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123666,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 65,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122546,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 52,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115987,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": -2,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106026,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 54,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99216,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 41,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91344,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": []
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-145693",
+        "date_added": "2026-12-07",
+        "product": "Exchange Server",
+        "vendor_project": "Microsoft",
+        "vulnerability_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 6.3,
+        "description": "ImageMagick before 7.1.2-36 contains a heap buffer overflow vulnerability in the EXR decoder that allows attackers to overwrite heap memory via crafted images. Attackers can supply an EXR image with l",
+        "id": "CVE-2026-140363",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140363"
+      },
+      {
+        "cvss": 4.3,
+        "description": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 7.1.4, exporting user defined form submissions to CSV gives the exporting user access to uploaded files that th",
+        "id": "CVE-2026-88992",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88992"
+      },
+      {
+        "cvss": 8.8,
+        "description": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 6.4.10 and 7.1.4, the email subject of a user defined form email recipient is rendered as a template when the f",
+        "id": "CVE-2026-88991",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88991"
+      },
+      {
+        "cvss": 7.2,
+        "description": "Silverstripe Advanced Workflow is a highly configurable step-based workflow module. Prior to 6.4.6 and 7.2.4, the email template of an advanced workflow Notify Users action is rendered as a template w",
+        "id": "CVE-2026-88990",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88990"
+      },
+      {
+        "cvss": 2.1,
+        "description": "In Teltonika Networks RUTOS devices a vulnerability exists whereby a lower privilege user can view Site Manager wireless interface secrets. This issue affects RUT: from 7.21.0 through 7.26.2; RUTX: fr",
+        "id": "CVE-2026-79702",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79702"
+      },
+      {
+        "cvss": 8.7,
+        "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts",
+        "id": "CVE-2026-77245",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245"
+      },
+      {
+        "cvss": 6.0,
+        "description": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu or Terraform to scale. Prior to 1.1.1, the experimental IaC engine extracts ZIP archives from a direc",
+        "id": "CVE-2026-64673",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64673"
+      },
+      {
+        "cvss": 5.4,
+        "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HTM Yazılım mismenu allows Stored XSS.\n\nThis issue affects mismenu: before v1.5.",
+        "id": "CVE-2026-18940",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18940"
+      },
+      {
+        "cvss": 9.2,
+        "description": "GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc/func_boxes.php that compares visitor pseudos to configured administrator names using loose comparison. When dat",
+        "id": "CVE-2026-146751",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146751"
+      },
+      {
+        "cvss": 8.5,
+        "description": "asammdf GUI before 8.8.34 contains a code execution vulnerability that allows local attackers to run code by supplying crafted .dspf display files whose user-defined functions bypass an incomplete imp",
+        "id": "CVE-2026-146662",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146662"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 59,
+      "HIGH": 376,
+      "LOW": 43,
+      "MEDIUM": 380,
+      "NONE": 0,
+      "UNSCORED": 308
+    }
+  },
+  "snapshot": {
+    "cves": 1166,
+    "kevAdded": 1,
+    "knownExploited": 0,
+    "projects": 18,
+    "releases": 0,
+    "techEntries": 16
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 1,
+      "status": "success",
+      "total": 1815
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 0,
+      "status": "partial",
+      "total": 54
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 1166,
+      "status": "success",
+      "total": 1166
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 16,
+      "status": "success",
+      "total": 230
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 8,
+      "tech": 8
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-07T17:42:00+00:00",
+        "source": "The Register",
+        "title": "DoorDash data haul tops 273M email addresses",
+        "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+      },
+      {
+        "published_at": "2026-12-07T17:06:43+00:00",
+        "source": "Meta",
+        "title": "Meta Is Contributing Velox to the Linux Foundation",
+        "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+      },
+      {
+        "published_at": "2026-12-07T17:01:02+00:00",
+        "source": "Netflix",
+        "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+        "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-07T17:00:57+00:00",
+        "source": "Meta",
+        "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+        "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+      },
+      {
+        "published_at": "2026-12-07T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+        "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"
+      },
+      {
+        "published_at": "2026-12-07T16:54:29+00:00",
+        "source": "GitHub Blog",
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      },
+      {
+        "published_at": "2026-12-07T16:15:00+00:00",
+        "source": "The Register",
+        "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+        "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
+      },
+      {
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "source": "The Register",
+        "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+        "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650"
+      },
+      {
+        "published_at": "2026-12-07T14:45:00+00:00",
+        "source": "The Register",
+        "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+        "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+      },
+      {
+        "published_at": "2026-12-07T13:15:00+00:00",
+        "source": "The Register",
+        "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 1,
+      "GitHub Blog": 1,
+      "Google Cloud": 1,
+      "Meta": 3,
+      "Netflix": 1,
+      "The Register": 9
+    }
+  },
+  "window": {
+    "end": "2026-12-07T18:30:00+00:00",
+    "start": "2026-12-06T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}
