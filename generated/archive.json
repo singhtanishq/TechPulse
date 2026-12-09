@@ -1,6 +1,246 @@
 {
   "archive": [
     {
+      "date": "2026-12-09",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 19,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201463,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 25,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 144059,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 10,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 139570,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": 21,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 129011,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 95,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 123761,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 44,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122590,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 33,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 116020,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 35,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 106061,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 15,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99231,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 12,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91356,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 4,
+          "other": 0,
+          "patch": 1
+        },
+        "recent": [
+          {
+            "project": "framework",
+            "published_at": "2026-12-08T15:37:37Z",
+            "repository": "laravel/framework",
+            "url": "https://github.com/laravel/framework/releases/tag/v12.76.0",
+            "version": "v12.76.0"
+          },
+          {
+            "project": "framework",
+            "published_at": "2026-12-08T15:35:01Z",
+            "repository": "laravel/framework",
+            "url": "https://github.com/laravel/framework/releases/tag/v13.46.0",
+            "version": "v13.46.0"
+          },
+          {
+            "project": "vite",
+            "published_at": "2026-12-08T07:59:37Z",
+            "repository": "vitejs/vite",
+            "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+            "version": "v8.4.2"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-07T20:09:43Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+            "version": "v3.66.0"
+          },
+          {
+            "project": "anthropic-sdk-python",
+            "published_at": "2026-12-07T18:36:26Z",
+            "repository": "anthropics/anthropic-sdk-python",
+            "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+            "version": "v2.18.0"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 234,
+          "HIGH": 1057,
+          "LOW": 118,
+          "MEDIUM": 986,
+          "NONE": 0,
+          "UNSCORED": 62
+        }
+      },
+      "snapshot": {
+        "cves": 2457,
+        "kevAdded": 0,
+        "knownExploited": 9,
+        "projects": 18,
+        "releases": 5,
+        "techEntries": 26
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 0,
+          "status": "empty",
+          "total": 1815
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 5,
+          "status": "partial",
+          "total": 56
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 2457,
+          "status": "success",
+          "total": 2457
+        },
+        "rss": {
+          "failures": 1,
+          "inWindow": 26,
+          "status": "partial",
+          "total": 200
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 13,
+          "tech": 13
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-08T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+            "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"
+          },
+          {
+            "published_at": "2026-12-08T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Developer's guide to Nano Banana 3",
+            "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/"
+          },
+          {
+            "published_at": "2026-12-08T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Building Twist, a multimodal content understanding platform",
+            "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"
+          },
+          {
+            "published_at": "2026-12-08T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+            "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"
+          },
+          {
+            "published_at": "2026-12-08T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "The ultimate Nano Banana 3 prompting guide",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/"
+          },
+          {
+            "published_at": "2026-12-08T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/"
+          },
+          {
+            "published_at": "2026-12-08T16:46:00+00:00",
+            "source": "The Register",
+            "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+            "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+          },
+          {
+            "published_at": "2026-12-08T16:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+            "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/"
+          },
+          {
+            "published_at": "2026-12-08T07:53:55+00:00",
+            "source": "The Register",
+            "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+            "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"
+          },
+          {
+            "published_at": "2026-12-08T01:44:54+00:00",
+            "source": "The Register",
+            "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+            "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-08",
       "opensource": {
         "topProjects": [
@@ -18302,8 +18542,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T06:13:29.808473+00:00",
-    "totalSnapshots": 83,
+    "generatedAt": "2026-12-09T03:53:24.503590+00:00",
+    "totalSnapshots": 84,
     "warnings": []
   }
 }
