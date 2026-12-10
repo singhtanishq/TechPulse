@@ -1,0 +1,383 @@
+{
+  "coveredIstDay": "2026-12-09",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:51:26.228699+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": -83,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201380,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": -3,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144056,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": -64,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139506,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": -76,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128935,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": -43,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123718,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": -40,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122550,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": -77,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115943,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": -80,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105981,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 11,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99242,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": -63,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91293,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 3,
+      "other": 0,
+      "patch": 3
+    },
+    "recent": [
+      {
+        "project": "node",
+        "published_at": "2026-12-09T08:56:45Z",
+        "repository": "nodejs/node",
+        "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+        "version": "v26.15.0"
+      },
+      {
+        "project": "node",
+        "published_at": "2026-12-09T08:56:39Z",
+        "repository": "nodejs/node",
+        "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+        "version": "v24.24.0"
+      },
+      {
+        "project": "node",
+        "published_at": "2026-12-09T08:56:33Z",
+        "repository": "nodejs/node",
+        "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+        "version": "v22.24.0"
+      },
+      {
+        "project": "kubernetes",
+        "published_at": "2026-12-09T00:35:58Z",
+        "repository": "kubernetes/kubernetes",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+        "version": "v1.35.12"
+      },
+      {
+        "project": "kubernetes",
+        "published_at": "2026-12-09T00:35:03Z",
+        "repository": "kubernetes/kubernetes",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8",
+        "version": "v1.36.8"
+      },
+      {
+        "project": "kubernetes",
+        "published_at": "2026-12-09T00:34:31Z",
+        "repository": "kubernetes/kubernetes",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+        "version": "v1.37.4"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-52910",
+        "date_added": "2026-12-09",
+        "product": "Kernel",
+        "vendor_project": "Linux",
+        "vulnerability_name": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-23871",
+        "date_added": "2026-12-09",
+        "product": "WhatsApp",
+        "vendor_project": "Meta Platforms",
+        "vulnerability_name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-145717",
+        "date_added": "2026-12-09",
+        "product": "BIG-IP APM",
+        "vendor_project": "F5",
+        "vulnerability_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-144435",
+        "date_added": "2026-12-09",
+        "product": "AI Guardrails and Red Team",
+        "vendor_project": "F5",
+        "vulnerability_name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-142748",
+        "date_added": "2026-12-09",
+        "product": ".NET Framework",
+        "vendor_project": "Microsoft",
+        "vulnerability_name": "Microsoft .NET Framework Code Injection Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 5.4,
+        "description": "Adobe Experience Manager is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript w",
+        "id": "CVE-2026-123258",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123258"
+      },
+      {
+        "cvss": 5.4,
+        "description": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Mal",
+        "id": "CVE-2026-123259",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123259"
+      },
+      {
+        "cvss": 5.4,
+        "description": "Adobe Experience Manager is affected by a reflected Cross-Site Scripting (XSS) vulnerability. If a low-privileged attacker is able to convince a victim to visit a URL referencing a vulnerable page, ma",
+        "id": "CVE-2026-123341",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123341"
+      },
+      {
+        "cvss": 3.5,
+        "description": "In Splunk SOAR versions below 8.8.0, an authenticated user could cause Splunk SOAR to store excessive data in the Ingestion Status history through the Representational State Transfer (REST) API. When ",
+        "id": "CVE-2026-131240",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131240"
+      },
+      {
+        "cvss": 4.3,
+        "description": "In Splunk SOAR versions below 8.8.0, a user with edit permission for containers on only a subset of container labels could modify container pins outside the container labels that the role permits.\nThe",
+        "id": "CVE-2026-131241",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131241"
+      },
+      {
+        "cvss": 6.8,
+        "description": "The MongoDB C Driver places a submitted connection-string option value into a diagnostic message without redaction when that option fails validation. The message is returned to the calling application",
+        "id": "CVE-2026-129939",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129939"
+      },
+      {
+        "cvss": 6.5,
+        "description": "In Splunk SOAR versions below 8.8.0, a user that holds a role with the containers:view permission could access automation history for containers outside the label or tenant scope assigned to the user.",
+        "id": "CVE-2026-131242",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131242"
+      },
+      {
+        "cvss": 7.6,
+        "description": "In Splunk SOAR versions below 8.8.0, an authenticated user with permission to view an affected container could query the Representational State Transfer (REST) API for approvals to retrieve a live ext",
+        "id": "CVE-2026-131243",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131243"
+      },
+      {
+        "cvss": 5.9,
+        "description": "The MongoDB Node.js driver does not consistently enforce its permitted-host restriction during OIDC authentication. A bearer token produced by the embedding application's own login callback may theref",
+        "id": "CVE-2026-126835",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126835"
+      },
+      {
+        "cvss": 8.8,
+        "description": "Use after free in Forms in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium",
+        "id": "CVE-2026-141717",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141717"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 201,
+      "HIGH": 1400,
+      "LOW": 87,
+      "MEDIUM": 900,
+      "NONE": 0,
+      "UNSCORED": 214
+    }
+  },
+  "snapshot": {
+    "cves": 2802,
+    "kevAdded": 6,
+    "knownExploited": 2,
+    "projects": 18,
+    "releases": 6,
+    "techEntries": 52
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 6,
+      "status": "success",
+      "total": 1821
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 6,
+      "status": "partial",
+      "total": 56
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2802,
+      "status": "success",
+      "total": 2802
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 52,
+      "status": "success",
+      "total": 230
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 21,
+      "tech": 31
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-09T18:29:37+00:00",
+        "source": "GitHub Blog",
+        "title": "Creative coding from algoraves to quantum computing",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"
+      },
+      {
+        "published_at": "2026-12-09T17:59:00+00:00",
+        "source": "The Register",
+        "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+        "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+      },
+      {
+        "published_at": "2026-12-09T17:01:50+00:00",
+        "source": "GitHub Blog",
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+      },
+      {
+        "published_at": "2026-12-09T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
+        "url": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/"
+      },
+      {
+        "published_at": "2026-12-09T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
+        "url": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/"
+      },
+      {
+        "published_at": "2026-12-09T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
+        "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/"
+      },
+      {
+        "published_at": "2026-12-09T15:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "One year of Gemini on GenAI.mil",
+        "url": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/"
+      },
+      {
+        "published_at": "2026-12-09T14:30:00+00:00",
+        "source": "Google Cloud",
+        "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+        "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/"
+      },
+      {
+        "published_at": "2026-12-09T14:30:00+00:00",
+        "source": "Google Cloud",
+        "title": "Scaling the Gemini agent for every business",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/"
+      },
+      {
+        "published_at": "2026-12-09T14:30:00+00:00",
+        "source": "Google Cloud",
+        "title": "The latest governance, cost efficiency, and platform updates in Gemini",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 1,
+      "Cloudflare": 3,
+      "GitHub Blog": 4,
+      "Google Cloud": 16,
+      "Meta": 2,
+      "Netflix": 1,
+      "The Register": 25
+    }
+  },
+  "window": {
+    "end": "2026-12-09T18:30:00+00:00",
+    "start": "2026-12-08T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

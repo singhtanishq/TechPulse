@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 2802,
+      "date": "2026-12-10",
+      "kevAdded": 6,
+      "knownExploited": 2,
+      "projects": 18,
+      "releases": 6,
+      "techEntries": 52
+    },
+    {
       "cves": 2457,
       "date": "2026-12-09",
       "kevAdded": 0,
@@ -758,16 +767,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-08",
-    "date": "2026-12-09",
-    "daysObserved": 84,
-    "generatedAt": "2026-12-09T03:53:24.503590+00:00",
-    "snapshots": 84,
+    "coveredDate": "2026-12-09",
+    "date": "2026-12-10",
+    "daysObserved": 85,
+    "generatedAt": "2026-12-10T07:51:26.228699+00:00",
+    "snapshots": 85,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 19,
+      "daily_growth": -83,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -775,11 +784,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201463,
+      "stars": 201380,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 25,
+      "daily_growth": -3,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -787,11 +796,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144059,
+      "stars": 144056,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 10,
+      "daily_growth": -64,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -799,11 +808,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139570,
+      "stars": 139506,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 21,
+      "daily_growth": -76,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -811,11 +820,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 129011,
+      "stars": 128935,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 95,
+      "daily_growth": -43,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -823,11 +832,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123761,
+      "stars": 123718,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 44,
+      "daily_growth": -40,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -835,11 +844,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122590,
+      "stars": 122550,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 33,
+      "daily_growth": -77,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -847,11 +856,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116020,
+      "stars": 115943,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 35,
+      "daily_growth": -80,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -859,11 +868,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106061,
+      "stars": 105981,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 15,
+      "daily_growth": 11,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -871,11 +880,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99231,
+      "stars": 99242,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 12,
+      "daily_growth": -63,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -883,270 +892,279 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91356,
+      "stars": 91293,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
       "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-08T15:37:37Z",
-      "repository": "laravel/framework",
+      "project": "node",
+      "publishedAt": "2026-12-09T08:56:45Z",
+      "repository": "nodejs/node",
       "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v12.76.0",
-      "version": "v12.76.0"
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "version": "v26.15.0"
     },
     {
       "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-08T15:35:01Z",
-      "repository": "laravel/framework",
+      "project": "node",
+      "publishedAt": "2026-12-09T08:56:39Z",
+      "repository": "nodejs/node",
       "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v13.46.0",
-      "version": "v13.46.0"
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "version": "v24.24.0"
+    },
+    {
+      "kind": "minor",
+      "project": "node",
+      "publishedAt": "2026-12-09T08:56:33Z",
+      "repository": "nodejs/node",
+      "source": "GitHub",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "version": "v22.24.0"
     },
     {
       "kind": "patch",
-      "project": "vite",
-      "publishedAt": "2026-12-08T07:59:37Z",
-      "repository": "vitejs/vite",
+      "project": "kubernetes",
+      "publishedAt": "2026-12-09T00:35:58Z",
+      "repository": "kubernetes/kubernetes",
       "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-      "version": "v8.4.2"
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+      "version": "v1.35.12"
     },
     {
-      "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-07T20:09:43Z",
-      "repository": "openai/openai-python",
+      "kind": "patch",
+      "project": "kubernetes",
+      "publishedAt": "2026-12-09T00:35:03Z",
+      "repository": "kubernetes/kubernetes",
       "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
-      "version": "v3.66.0"
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8",
+      "version": "v1.36.8"
     },
     {
-      "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-07T18:36:26Z",
-      "repository": "anthropics/anthropic-sdk-python",
+      "kind": "patch",
+      "project": "kubernetes",
+      "publishedAt": "2026-12-09T00:34:31Z",
+      "repository": "kubernetes/kubernetes",
       "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
-      "version": "v2.18.0"
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+      "version": "v1.37.4"
     }
   ],
   "security": {
-    "critical": 234,
-    "high": 1057,
-    "kevCatalogTotal": 1815,
+    "critical": 201,
+    "high": 1400,
+    "kevCatalogTotal": 1821,
     "latest": [
-      {
-        "cvss_score": 3.8,
-        "cvss_version": "3.1",
-        "description": "In JetBrains YouTrack before 2026.2.19562 sprint creation allowed moving issues from inaccessible projects between sprints",
-        "id": "CVE-2026-123333",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:29:45.217",
-        "publishedAt": "2026-11-06T11:17:13.720",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "In JetBrains YouTrack before 2026.2.19562 sprint creation allowed moving issues from inaccessible projects between sprints",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123333"
-      },
-      {
-        "cvss_score": 3.8,
-        "cvss_version": "3.1",
-        "description": "In JetBrains YouTrack before 2026.2.19562 project admins of a related project could delete VCS integrations owned by another project",
-        "id": "CVE-2026-123334",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:29:14.073",
-        "publishedAt": "2026-11-06T11:17:13.853",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "In JetBrains YouTrack before 2026.2.19562 project admins of a related project could delete VCS integrations owned by another project",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123334"
-      },
       {
         "cvss_score": 5.4,
         "cvss_version": "3.1",
         "description": "Adobe Experience Manager is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript within the context of the victim's browser. Exploitation of this issue requires user interaction in that a victim must visit a crafted webpage. Scope is changed.",
-        "id": "CVE-2026-123219",
+        "id": "CVE-2026-123258",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:28:50.083",
-        "publishedAt": "2026-11-24T19:17:59.560",
+        "lastModifiedAt": "2026-12-09T18:28:52.277",
+        "publishedAt": "2026-11-10T22:18:29.120",
         "severity": "MEDIUM",
         "source": "NVD",
         "title": "Adobe Experience Manager is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123219"
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123258"
       },
       {
-        "cvss_score": 7.0,
+        "cvss_score": 5.4,
         "cvss_version": "3.1",
-        "description": "Use after free in WebDAV allows an authorized attacker to elevate privileges locally.",
-        "id": "CVE-2026-85370",
+        "description": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed.",
+        "id": "CVE-2026-123259",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:28:05.007",
-        "publishedAt": "2026-10-13T19:21:00.667",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Use after free in WebDAV allows an authorized attacker to elevate privileges locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85370"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.0",
-        "description": "NSF Unidata NetCDF-C Attribute Name Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of NSF Unidata NetCDF-C. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the parsing…",
-        "id": "CVE-2025-14936",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:25:52.060",
-        "publishedAt": "2025-12-23T21:15:49.190",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "NSF Unidata NetCDF-C Attribute Name Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14936"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.0",
-        "description": "NSF Unidata NetCDF-C Dimension Name Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of NSF Unidata NetCDF-C. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the parsing of…",
-        "id": "CVE-2025-14935",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:25:44.183",
-        "publishedAt": "2025-12-23T21:15:49.023",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "NSF Unidata NetCDF-C Dimension Name Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14935"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.0",
-        "description": "NSF Unidata NetCDF-C Variable Name Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of NSF Unidata NetCDF-C. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the parsing of…",
-        "id": "CVE-2025-14934",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:25:37.907",
-        "publishedAt": "2025-12-23T21:15:48.887",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "NSF Unidata NetCDF-C Variable Name Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14934"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.0",
-        "description": "NSF Unidata NetCDF-C NC Variable Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of NSF Unidata NetCDF-C. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the parsing of NC…",
-        "id": "CVE-2025-14933",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:25:31.187",
-        "publishedAt": "2025-12-23T21:15:48.757",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "NSF Unidata NetCDF-C NC Variable Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14933"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.0",
-        "description": "NSF Unidata NetCDF-C Time Unit Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of NSF Unidata NetCDF-C. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the parsing of…",
-        "id": "CVE-2025-14932",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:25:20.270",
-        "publishedAt": "2025-12-23T21:15:48.623",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "NSF Unidata NetCDF-C Time Unit Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14932"
-      },
-      {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.3.0 to before version 0.17.0, dtu-github-actions exposes DTU control endpoints for seeding jobs, registering runners, and dumping state without authentication. An attacker able to reach an active ephemeral DTU server can inject a job that a runner executes. This issue…",
-        "id": "CVE-2026-77417",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:24:27.900",
-        "publishedAt": "2026-12-04T00:19:19.673",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.3.0 to before version…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77417"
-      },
-      {
-        "cvss_score": 5.6,
-        "cvss_version": "4.0",
-        "description": "go-witness and witness are Go modules for generating attestations. Prior to version 0.12.0, the cross-step artifact check compares a step's materials against the referenced step's artifacts in one direction only, and treats an empty path-overlap as a pass. As a result an artifactsFrom edge, which is meant to prove that one step consumed the artifacts another step produced, can be satisfied by a…",
-        "id": "CVE-2026-77303",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:24:27.770",
-        "publishedAt": "2026-12-04T00:19:18.907",
+        "lastModifiedAt": "2026-12-09T18:28:16.250",
+        "publishedAt": "2026-11-10T22:18:29.240",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "go-witness and witness are Go modules for generating attestations. Prior to version 0.12.0, the cross-step artifact check compares a step's materials against…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77303"
+        "title": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123259"
       },
       {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.10.0 on later release lines, contain an unrestricted file upload vulnerability in the api/pages/company/upload.php and api/pages/product_asset/upload.php endpoints that allows authenticated attackers to execute arbitrary code by uploading PHP files. The upload handlers retain client-supplied filenames without…",
-        "id": "CVE-2026-76637",
+        "cvss_score": 5.4,
+        "cvss_version": "3.1",
+        "description": "Adobe Experience Manager is affected by a reflected Cross-Site Scripting (XSS) vulnerability. If a low-privileged attacker is able to convince a victim to visit a URL referencing a vulnerable page, malicious JavaScript content may be executed within the context of the victim's browser. Scope is changed.",
+        "id": "CVE-2026-123341",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:24:27.590",
-        "publishedAt": "2026-12-08T17:17:42.370",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.10.0 on later release lines, contain an unrestricted file upload…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76637"
-      },
-      {
-        "cvss_score": 6.3,
-        "cvss_version": "4.0",
-        "description": "The web server of the affected devices does not properly process incoming HTTP GET or HEAD requests that contain a Content-Length header and an associated request body. When persistent connections (Keep-Alive) are utilized, unread body bytes from the initial request can be misinterpreted as the start of a subsequent HTTP request. This could allow a remote attacker to cause request…",
-        "id": "CVE-2026-64979",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:24:25.123",
-        "publishedAt": "2026-12-08T13:20:44.943",
+        "lastModifiedAt": "2026-12-09T18:27:40.007",
+        "publishedAt": "2026-11-10T22:18:29.953",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The web server of the affected devices does not properly process incoming HTTP GET or HEAD requests that contain a Content-Length header and an associated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64979"
+        "title": "Adobe Experience Manager is affected by a reflected Cross-Site Scripting (XSS) vulnerability. If a low-privileged attacker is able to convince a victim to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123341"
+      },
+      {
+        "cvss_score": 3.5,
+        "cvss_version": "3.1",
+        "description": "In Splunk SOAR versions below 8.8.0, an authenticated user could cause Splunk SOAR to store excessive data in the Ingestion Status history through the Representational State Transfer (REST) API. When another user with permission to view system settings retrieves the Ingestion Status history, Splunk SOAR could use additional resources and return a larger response, which could degrade the…",
+        "id": "CVE-2026-131240",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:24:17.083",
+        "publishedAt": "2026-11-19T20:17:38.767",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "In Splunk SOAR versions below 8.8.0, an authenticated user could cause Splunk SOAR to store excessive data in the Ingestion Status history through the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131240"
+      },
+      {
+        "cvss_score": 4.3,
+        "cvss_version": "3.1",
+        "description": "In Splunk SOAR versions below 8.8.0, a user with edit permission for containers on only a subset of container labels could modify container pins outside the container labels that the role permits.\nThe vulnerability is possible because the Container Pin Representational State Transfer (REST) API does not enforce the container label authorization boundary when handling requests.\nFor more…",
+        "id": "CVE-2026-131241",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:20:39.883",
+        "publishedAt": "2026-11-19T20:17:38.897",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "In Splunk SOAR versions below 8.8.0, a user with edit permission for containers on only a subset of container labels could modify container pins outside the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131241"
+      },
+      {
+        "cvss_score": 6.8,
+        "cvss_version": "4.0",
+        "description": "The MongoDB C Driver places a submitted connection-string option value into a diagnostic message without redaction when that option fails validation. The message is returned to the calling application and is also written to the process's standard error by the driver's default logging behavior. A party that can influence the connection string given to an application using the driver may cause that…",
+        "id": "CVE-2026-129939",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:18:46.687",
+        "publishedAt": "2026-11-19T20:17:27.807",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "The MongoDB C Driver places a submitted connection-string option value into a diagnostic message without redaction when that option fails validation. The…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129939"
       },
       {
         "cvss_score": 6.5,
         "cvss_version": "3.1",
-        "description": "Insufficiently protected credentials in Microsoft Office allows an unauthorized attacker to perform spoofing over a network.",
-        "id": "CVE-2026-64918",
+        "description": "In Splunk SOAR versions below 8.8.0, a user that holds a role with the containers:view permission could access automation history for containers outside the label or tenant scope assigned to the user. This could expose action parameters, connector result summaries, and other investigation and response activity.\nThe vulnerability is possible because the Splunk SOAR Representational State Transfer…",
+        "id": "CVE-2026-131242",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:24:24.903",
-        "publishedAt": "2026-09-08T18:18:13.720",
+        "lastModifiedAt": "2026-12-09T18:14:51.353",
+        "publishedAt": "2026-11-19T20:17:39.027",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Insufficiently protected credentials in Microsoft Office allows an unauthorized attacker to perform spoofing over a network.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64918"
+        "title": "In Splunk SOAR versions below 8.8.0, a user that holds a role with the containers:view permission could access automation history for containers outside the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131242"
       },
       {
-        "cvss_score": 6.8,
+        "cvss_score": 7.6,
         "cvss_version": "3.1",
-        "description": "When an InetAddressFilter is used with the JDK HttpClient factory filtering only applies to the initial request.\nRedirect targets are never filtered and one request to an attacker-supplied URL that answers 302 to an internal address returns the internal response body to the caller.",
-        "id": "CVE-2026-59410",
+        "description": "In Splunk SOAR versions below 8.8.0, an authenticated user with permission to view an affected container could query the Representational State Transfer (REST) API for approvals to retrieve a live external prompt link belonging to another user. Using this link, the user could read the approval prompt without authentication and submit a response, potentially disrupting or altering the automated…",
+        "id": "CVE-2026-131243",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-08T18:24:24.297",
-        "publishedAt": "2026-12-02T08:17:44.957",
+        "lastModifiedAt": "2026-12-09T18:13:14.757",
+        "publishedAt": "2026-11-19T20:17:39.153",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "In Splunk SOAR versions below 8.8.0, an authenticated user with permission to view an affected container could query the Representational State Transfer (REST)…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131243"
+      },
+      {
+        "cvss_score": 5.9,
+        "cvss_version": "4.0",
+        "description": "The MongoDB Node.js driver does not consistently enforce its permitted-host restriction during OIDC authentication. A bearer token produced by the embedding application's own login callback may therefore be transmitted to a host outside the configured set of permitted hosts, which may result in unintended disclosure of that credential. No database account is required; the party supplying the…",
+        "id": "CVE-2026-126835",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:07:31.110",
+        "publishedAt": "2026-11-12T17:17:33.147",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "When an InetAddressFilter is used with the JDK HttpClient factory filtering only applies to the initial request.\nRedirect targets are never filtered and one…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59410"
+        "title": "The MongoDB Node.js driver does not consistently enforce its permitted-host restriction during OIDC authentication. A bearer token produced by the embedding…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126835"
+      },
+      {
+        "cvss_score": 8.8,
+        "cvss_version": "3.1",
+        "description": "Use after free in Forms in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+        "id": "CVE-2026-141717",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:04:57.200",
+        "publishedAt": "2026-12-09T07:21:22.897",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Use after free in Forms in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141717"
+      },
+      {
+        "cvss_score": 8.3,
+        "cvss_version": "3.1",
+        "description": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+        "id": "CVE-2026-141718",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:04:43.897",
+        "publishedAt": "2026-12-09T07:21:23.107",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141718"
+      },
+      {
+        "cvss_score": 9.6,
+        "cvss_version": "3.1",
+        "description": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+        "id": "CVE-2026-141719",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:04:18.570",
+        "publishedAt": "2026-12-09T07:21:23.340",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141719"
+      },
+      {
+        "cvss_score": 8.8,
+        "cvss_version": "3.1",
+        "description": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+        "id": "CVE-2026-141720",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:04:02.000",
+        "publishedAt": "2026-12-09T07:21:23.550",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141720"
+      },
+      {
+        "cvss_score": 8.8,
+        "cvss_version": "3.1",
+        "description": "Use after free in Loader in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+        "id": "CVE-2026-141721",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:03:49.083",
+        "publishedAt": "2026-12-09T07:21:23.760",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Use after free in Loader in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141721"
+      },
+      {
+        "cvss_score": 9.6,
+        "cvss_version": "3.1",
+        "description": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+        "id": "CVE-2026-141722",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-09T18:03:32.927",
+        "publishedAt": "2026-12-09T07:21:24.173",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141722"
       }
     ],
-    "low": 118,
-    "medium": 986,
+    "low": 87,
+    "medium": 900,
     "none": 0,
-    "unscored": 62
+    "unscored": 214
   },
   "snapshot": {
-    "cves": 2457,
-    "kevAdded": 0,
-    "knownExploited": 9,
+    "cves": 2802,
+    "kevAdded": 6,
+    "knownExploited": 2,
     "projects": 18,
-    "releases": 5,
-    "techEntries": 26
+    "releases": 6,
+    "techEntries": 52
   },
   "sources": {
     "opensource": {
@@ -1160,7 +1178,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 5,
+        "inWindow": 6,
         "status": "partial",
         "total": 56
       }
@@ -1168,146 +1186,146 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 1815
+        "inWindow": 6,
+        "status": "success",
+        "total": 1821
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2457,
+        "inWindow": 2802,
         "status": "success",
-        "total": 2457
+        "total": 2802
       }
     },
     "technology": {
       "rss": {
-        "failures": 1,
-        "inWindow": 26,
-        "status": "partial",
-        "total": 200
+        "failures": 0,
+        "inWindow": 52,
+        "status": "success",
+        "total": 230
       }
     }
   },
   "technology": [
     {
       "category": "tech",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager Finding software bugs automatically only helps if engineering teams can land fixes just as fast. In a recent post on securing infrastructure code with agentic AI , the Google AI…",
-      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
-      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Nano Banana 3 is now available to developers in Gemini for business via the API . Building on the generation and editing foundations of earlier Nano Banana releases, this model introduces production-focused controls for resolution, layout, grounding, compositing, and…",
-      "title": "Developer's guide to Nano Banana 3",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation…",
-      "title": "Building Twist, a multimodal content understanding platform",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work…",
-      "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
-      "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual…",
-      "title": "The ultimate Nano Banana 3 prompting guide",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Today, we're introducing Nano Banana 3 , our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text via the API, and keep products and characters consistent edit after edit. For…",
-      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/"
+      "publishedAt": "2026-12-09T18:29:37+00:00",
+      "source": "GitHub Blog",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-08T16:46:00+00:00",
+      "publishedAt": "2026-12-09T17:59:00+00:00",
       "source": "The Register",
-      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
+      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-08T16:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Welcome to the first Cloud CISO Perspectives for December 2026. Today, Jeanette Manfra shares her guidance for CISOs who want to engineer systemic resilience for their organizations. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google…",
-      "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-08T07:53:55+00:00",
-      "source": "The Register",
-      "summary": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
-      "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
-      "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-08T01:44:54+00:00",
-      "source": "The Register",
-      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
-      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
-      "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+      "publishedAt": "2026-12-09T17:01:50+00:00",
+      "source": "GitHub Blog",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared…",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-07T23:00:00+00:00",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and…",
-      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/"
+      "summary": "Applications built on Bigtable rarely maintain the same traffic profile that they launched with. A table built during an initial proof of concept for single-row lookups gradually takes on new work: A checkout service adds bounded prefix scans, a recommendation job fetches key…",
+      "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
+      "url": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "If you’ve started to use agents to report on business metrics, you know that agents often struggle with metrics that aren’t numerically defined, but simply described with text; when agents have a lot of room for interpretation, things can go sideways, fast. Alongside Open…",
+      "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
+      "url": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse …",
+      "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
+      "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T15:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "One year ago, the Department of War’s (DoW) Super Intelligence Office (SIO; formerly the Chief Digital and Artificial Intelligence Office) selected Google Cloud for its inaugural enterprise agentic capability on GenAI.mil. Available to roughly 3 million civilian and military…",
+      "title": "One year of Gemini on GenAI.mil",
+      "url": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time…",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work…",
+      "title": "Scaling the Gemini agent for every business",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend…",
+      "title": "The latest governance, cost efficiency, and platform updates in Gemini",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "source": "Cloudflare",
+      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "source": "Cloudflare",
+      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-07T22:38:15+00:00",
+      "publishedAt": "2026-12-09T13:23:00+00:00",
       "source": "The Register",
-      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
-      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
-      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+      "summary": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+      "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-07T20:03:00+00:00",
+      "publishedAt": "2026-12-09T12:01:23+00:00",
       "source": "The Register",
-      "summary": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
-      "title": "Google pays $75K bounty for executing code in feedback forms",
-      "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091"
+      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+      "title": "UK plans new powers to keep suspected hackers on a tight leash",
+      "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-07T19:30:00+00:00",
+      "publishedAt": "2026-12-09T06:17:35+00:00",
       "source": "The Register",
-      "summary": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
-      "title": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
-      "url": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-07T19:02:00+00:00",
-      "source": "The Register",
-      "summary": "Race to patch before attackers develop exploits is on",
-      "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
-      "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"
     }
   ]
 }
