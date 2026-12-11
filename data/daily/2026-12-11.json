@@ -1,0 +1,368 @@
+{
+  "coveredIstDay": "2026-12-10",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T09:22:42.312009+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 13,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201393,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 4,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144060,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 11,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139517,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 15,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128950,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 4,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123722,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 40,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122590,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 26,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115969,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 9,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105990,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 2,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99244,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 17,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91310,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 1,
+      "minor": 3,
+      "other": 1,
+      "patch": 0
+    },
+    "recent": [
+      {
+        "project": "anthropic-sdk-python",
+        "published_at": "2026-12-10T18:10:09Z",
+        "repository": "anthropics/anthropic-sdk-python",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+        "version": "v2.20.0"
+      },
+      {
+        "project": "framework",
+        "published_at": "2026-12-10T17:31:06Z",
+        "repository": "laravel/framework",
+        "url": "https://github.com/laravel/framework/releases/tag/v12.77.0",
+        "version": "v12.77.0"
+      },
+      {
+        "project": "vite",
+        "published_at": "2026-12-10T10:31:33Z",
+        "repository": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5",
+        "version": "plugin-legacy@8.2.5"
+      },
+      {
+        "project": "node",
+        "published_at": "2026-12-09T23:40:36Z",
+        "repository": "nodejs/node",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+        "version": "v27.0.0-alpha.0.3.0"
+      },
+      {
+        "project": "anthropic-sdk-python",
+        "published_at": "2026-12-09T18:49:16Z",
+        "repository": "anthropics/anthropic-sdk-python",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+        "version": "v2.19.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-147577",
+        "date_added": "2026-12-10",
+        "product": "FortiAnalyzer and FortiManager",
+        "vendor_project": "Fortinet",
+        "vulnerability_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-136858",
+        "date_added": "2026-12-10",
+        "product": "TeamCity",
+        "vendor_project": "JetBrains",
+        "vulnerability_name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-105519",
+        "date_added": "2026-12-10",
+        "product": "Windows",
+        "vendor_project": "Microsoft",
+        "vulnerability_name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-0342",
+        "date_added": "2026-12-10",
+        "product": "PAN-OS",
+        "vendor_project": "Palo Alto Networks",
+        "vulnerability_name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 6.0,
+        "description": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability that allows authenticated add-only accounts to bypass sports-squad restrictions by supplying another patient's ID to SDOH endpoints.",
+        "id": "CVE-2026-148894",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148894"
+      },
+      {
+        "cvss": 6.0,
+        "description": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in the CAMOS notegen.php print report that allows staff users to ignore patient squad restrictions. Attackers with patients/med perm",
+        "id": "CVE-2026-148895",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148895"
+      },
+      {
+        "cvss": 8.6,
+        "description": "OpenEMR before 8.6.0 contains an insecure direct object reference vulnerability in PatientRestController that allows authenticated API users to access patients outside their facility by supplying arbi",
+        "id": "CVE-2026-148898",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148898"
+      },
+      {
+        "cvss": 6.0,
+        "description": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in print_referral.php that allows staff with patients/med permission to access patients outside their squad by supplying arbitrary I",
+        "id": "CVE-2026-148899",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148899"
+      },
+      {
+        "cvss": 7.1,
+        "description": "OpenEMR before 8.6.0 contains an improper authorization vulnerability that allows authenticated staff with read-only ACL grants to modify data by calling POST, PUT, or DELETE API routes that omit requ",
+        "id": "CVE-2026-148900",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148900"
+      },
+      {
+        "cvss": 8.6,
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Standard REST Document API that allows authenticated API clients to bypass patient squad restrictions. Attackers holding a be",
+        "id": "CVE-2026-148901",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148901"
+      },
+      {
+        "cvss": 7.1,
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Patient List Report that allows authenticated reporting users to view patients outside their authorized squads. Attackers wit",
+        "id": "CVE-2026-148903",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148903"
+      },
+      {
+        "cvss": 7.1,
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Prior Authorization Manager public/index.php that lets authenticated users bypass patient squad restrictions. Attackers with ",
+        "id": "CVE-2026-148905",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148905"
+      },
+      {
+        "cvss": 7.1,
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in portal/lib/doc_lib.php that allows any authenticated core user to create documents in arbitrary patient charts. Attackers can sub",
+        "id": "CVE-2026-148908",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148908"
+      },
+      {
+        "cvss": 5.5,
+        "description": "Access of resource using incompatible type ('type confusion') in Windows DNS allows an authorized attacker to disclose information locally.",
+        "id": "CVE-2026-128279",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128279"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 123,
+      "HIGH": 658,
+      "LOW": 112,
+      "MEDIUM": 674,
+      "NONE": 0,
+      "UNSCORED": 96
+    }
+  },
+  "snapshot": {
+    "cves": 1663,
+    "kevAdded": 4,
+    "knownExploited": 6,
+    "projects": 18,
+    "releases": 5,
+    "techEntries": 55
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 4,
+      "status": "success",
+      "total": 1825
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 5,
+      "status": "partial",
+      "total": 56
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 1663,
+      "status": "success",
+      "total": 1663
+    },
+    "rss": {
+      "failures": 1,
+      "inWindow": 55,
+      "status": "partial",
+      "total": 200
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 21,
+      "tech": 34
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-10T18:00:32+00:00",
+        "source": "Meta",
+        "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+        "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"
+      },
+      {
+        "published_at": "2026-12-10T17:10:00+00:00",
+        "source": "The Register",
+        "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+        "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Securing the agentic era against complex threats",
+        "url": "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "How to choose the right architecture for your AI agents",
+        "url": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Securing the agentic supply chain with VirusTotal and Wiz",
+        "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What’s new with Google Data Cloud",
+        "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+        "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
+        "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "How to make your agentic workloads in BigQuery cost-effective with fluid scaling",
+        "url": "https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/"
+      },
+      {
+        "published_at": "2026-12-10T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Build and query Looker from Antigravity",
+        "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 2,
+      "Cloudflare": 7,
+      "GitHub Blog": 4,
+      "Google Cloud": 20,
+      "Meta": 2,
+      "The Register": 20
+    }
+  },
+  "window": {
+    "end": "2026-12-10T18:30:00+00:00",
+    "start": "2026-12-09T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

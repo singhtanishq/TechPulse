@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1663,
+      "date": "2026-12-11",
+      "kevAdded": 4,
+      "knownExploited": 6,
+      "projects": 18,
+      "releases": 5,
+      "techEntries": 55
+    },
+    {
       "cves": 2802,
       "date": "2026-12-10",
       "kevAdded": 6,
@@ -767,16 +776,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-09",
-    "date": "2026-12-10",
-    "daysObserved": 85,
-    "generatedAt": "2026-12-10T07:51:26.228699+00:00",
-    "snapshots": 85,
+    "coveredDate": "2026-12-10",
+    "date": "2026-12-11",
+    "daysObserved": 86,
+    "generatedAt": "2026-12-11T09:22:42.312009+00:00",
+    "snapshots": 86,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": -83,
+      "daily_growth": 13,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -784,11 +793,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201380,
+      "stars": 201393,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": -3,
+      "daily_growth": 4,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -796,11 +805,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144056,
+      "stars": 144060,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": -64,
+      "daily_growth": 11,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -808,11 +817,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139506,
+      "stars": 139517,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": -76,
+      "daily_growth": 15,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -820,11 +829,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128935,
+      "stars": 128950,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": -43,
+      "daily_growth": 4,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -832,11 +841,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123718,
+      "stars": 123722,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": -40,
+      "daily_growth": 40,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -844,11 +853,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122550,
+      "stars": 122590,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": -77,
+      "daily_growth": 26,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -856,11 +865,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115943,
+      "stars": 115969,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": -80,
+      "daily_growth": 9,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -868,11 +877,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105981,
+      "stars": 105990,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 11,
+      "daily_growth": 2,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -880,11 +889,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99242,
+      "stars": 99244,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": -63,
+      "daily_growth": 17,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -892,279 +901,270 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91293,
+      "stars": 91310,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
       "kind": "minor",
-      "project": "node",
-      "publishedAt": "2026-12-09T08:56:45Z",
-      "repository": "nodejs/node",
+      "project": "anthropic-sdk-python",
+      "publishedAt": "2026-12-10T18:10:09Z",
+      "repository": "anthropics/anthropic-sdk-python",
       "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
-      "version": "v26.15.0"
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+      "version": "v2.20.0"
     },
     {
       "kind": "minor",
+      "project": "framework",
+      "publishedAt": "2026-12-10T17:31:06Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v12.77.0",
+      "version": "v12.77.0"
+    },
+    {
+      "kind": "other",
+      "project": "vite",
+      "publishedAt": "2026-12-10T10:31:33Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5",
+      "version": "plugin-legacy@8.2.5"
+    },
+    {
+      "kind": "major",
       "project": "node",
-      "publishedAt": "2026-12-09T08:56:39Z",
+      "publishedAt": "2026-12-09T23:40:36Z",
       "repository": "nodejs/node",
       "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
-      "version": "v24.24.0"
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "version": "v27.0.0-alpha.0.3.0"
     },
     {
       "kind": "minor",
-      "project": "node",
-      "publishedAt": "2026-12-09T08:56:33Z",
-      "repository": "nodejs/node",
+      "project": "anthropic-sdk-python",
+      "publishedAt": "2026-12-09T18:49:16Z",
+      "repository": "anthropics/anthropic-sdk-python",
       "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
-      "version": "v22.24.0"
-    },
-    {
-      "kind": "patch",
-      "project": "kubernetes",
-      "publishedAt": "2026-12-09T00:35:58Z",
-      "repository": "kubernetes/kubernetes",
-      "source": "GitHub",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
-      "version": "v1.35.12"
-    },
-    {
-      "kind": "patch",
-      "project": "kubernetes",
-      "publishedAt": "2026-12-09T00:35:03Z",
-      "repository": "kubernetes/kubernetes",
-      "source": "GitHub",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8",
-      "version": "v1.36.8"
-    },
-    {
-      "kind": "patch",
-      "project": "kubernetes",
-      "publishedAt": "2026-12-09T00:34:31Z",
-      "repository": "kubernetes/kubernetes",
-      "source": "GitHub",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
-      "version": "v1.37.4"
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "version": "v2.19.0"
     }
   ],
   "security": {
-    "critical": 201,
-    "high": 1400,
-    "kevCatalogTotal": 1821,
+    "critical": 123,
+    "high": 658,
+    "kevCatalogTotal": 1825,
     "latest": [
       {
-        "cvss_score": 5.4,
-        "cvss_version": "3.1",
-        "description": "Adobe Experience Manager is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript within the context of the victim's browser. Exploitation of this issue requires user interaction in that a victim must visit a crafted webpage. Scope is changed.",
-        "id": "CVE-2026-123258",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:28:52.277",
-        "publishedAt": "2026-11-10T22:18:29.120",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Adobe Experience Manager is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123258"
-      },
-      {
-        "cvss_score": 5.4,
-        "cvss_version": "3.1",
-        "description": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed.",
-        "id": "CVE-2026-123259",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:28:16.250",
-        "publishedAt": "2026-11-10T22:18:29.240",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123259"
-      },
-      {
-        "cvss_score": 5.4,
-        "cvss_version": "3.1",
-        "description": "Adobe Experience Manager is affected by a reflected Cross-Site Scripting (XSS) vulnerability. If a low-privileged attacker is able to convince a victim to visit a URL referencing a vulnerable page, malicious JavaScript content may be executed within the context of the victim's browser. Scope is changed.",
-        "id": "CVE-2026-123341",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:27:40.007",
-        "publishedAt": "2026-11-10T22:18:29.953",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Adobe Experience Manager is affected by a reflected Cross-Site Scripting (XSS) vulnerability. If a low-privileged attacker is able to convince a victim to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123341"
-      },
-      {
-        "cvss_score": 3.5,
-        "cvss_version": "3.1",
-        "description": "In Splunk SOAR versions below 8.8.0, an authenticated user could cause Splunk SOAR to store excessive data in the Ingestion Status history through the Representational State Transfer (REST) API. When another user with permission to view system settings retrieves the Ingestion Status history, Splunk SOAR could use additional resources and return a larger response, which could degrade the…",
-        "id": "CVE-2026-131240",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:24:17.083",
-        "publishedAt": "2026-11-19T20:17:38.767",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "In Splunk SOAR versions below 8.8.0, an authenticated user could cause Splunk SOAR to store excessive data in the Ingestion Status history through the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131240"
-      },
-      {
-        "cvss_score": 4.3,
-        "cvss_version": "3.1",
-        "description": "In Splunk SOAR versions below 8.8.0, a user with edit permission for containers on only a subset of container labels could modify container pins outside the container labels that the role permits.\nThe vulnerability is possible because the Container Pin Representational State Transfer (REST) API does not enforce the container label authorization boundary when handling requests.\nFor more…",
-        "id": "CVE-2026-131241",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:20:39.883",
-        "publishedAt": "2026-11-19T20:17:38.897",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "In Splunk SOAR versions below 8.8.0, a user with edit permission for containers on only a subset of container labels could modify container pins outside the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131241"
-      },
-      {
-        "cvss_score": 6.8,
+        "cvss_score": 6.0,
         "cvss_version": "4.0",
-        "description": "The MongoDB C Driver places a submitted connection-string option value into a diagnostic message without redaction when that option fails validation. The message is returned to the calling application and is also written to the process's standard error by the driver's default logging behavior. A party that can influence the connection string given to an application using the driver may cause that…",
-        "id": "CVE-2026-129939",
+        "description": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability that allows authenticated add-only accounts to bypass sports-squad restrictions by supplying another patient's ID to SDOH endpoints. Attackers can request history_sdoh.php, history_sdoh_list.php, and history_sdoh_health_concerns.php to read sensitive assessments and add confirmed health concerns to unauthorized patients' charts.",
+        "id": "CVE-2026-148894",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:18:46.687",
-        "publishedAt": "2026-11-19T20:17:27.807",
+        "lastModifiedAt": "2026-12-10T18:29:17.177",
+        "publishedAt": "2026-12-09T20:24:38.413",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The MongoDB C Driver places a submitted connection-string option value into a diagnostic message without redaction when that option fails validation. The…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129939"
+        "title": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability that allows authenticated add-only accounts to bypass sports-squad restrictions by…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148894"
       },
       {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "In Splunk SOAR versions below 8.8.0, a user that holds a role with the containers:view permission could access automation history for containers outside the label or tenant scope assigned to the user. This could expose action parameters, connector result summaries, and other investigation and response activity.\nThe vulnerability is possible because the Splunk SOAR Representational State Transfer…",
-        "id": "CVE-2026-131242",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:14:51.353",
-        "publishedAt": "2026-11-19T20:17:39.027",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "In Splunk SOAR versions below 8.8.0, a user that holds a role with the containers:view permission could access automation history for containers outside the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131242"
-      },
-      {
-        "cvss_score": 7.6,
-        "cvss_version": "3.1",
-        "description": "In Splunk SOAR versions below 8.8.0, an authenticated user with permission to view an affected container could query the Representational State Transfer (REST) API for approvals to retrieve a live external prompt link belonging to another user. Using this link, the user could read the approval prompt without authentication and submit a response, potentially disrupting or altering the automated…",
-        "id": "CVE-2026-131243",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:13:14.757",
-        "publishedAt": "2026-11-19T20:17:39.153",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "In Splunk SOAR versions below 8.8.0, an authenticated user with permission to view an affected container could query the Representational State Transfer (REST)…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131243"
-      },
-      {
-        "cvss_score": 5.9,
+        "cvss_score": 6.0,
         "cvss_version": "4.0",
-        "description": "The MongoDB Node.js driver does not consistently enforce its permitted-host restriction during OIDC authentication. A bearer token produced by the embedding application's own login callback may therefore be transmitted to a host outside the configured set of permitted hosts, which may result in unintended disclosure of that credential. No database account is required; the party supplying the…",
-        "id": "CVE-2026-126835",
+        "description": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in the CAMOS notegen.php print report that allows staff users to ignore patient squad restrictions. Attackers with patients/med permission can submit pid and encounter parameters or date and name filters to retrieve restricted patients' identity, vital signs, diagnoses, and clinical notes.",
+        "id": "CVE-2026-148895",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:07:31.110",
-        "publishedAt": "2026-11-12T17:17:33.147",
+        "lastModifiedAt": "2026-12-10T18:28:59.723",
+        "publishedAt": "2026-12-09T20:24:38.627",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The MongoDB Node.js driver does not consistently enforce its permitted-host restriction during OIDC authentication. A bearer token produced by the embedding…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126835"
+        "title": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in the CAMOS notegen.php print report that allows staff users to ignore patient squad…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148895"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Use after free in Forms in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-        "id": "CVE-2026-141717",
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains an insecure direct object reference vulnerability in PatientRestController that allows authenticated API users to access patients outside their facility by supplying arbitrary patient UUIDs. Attackers holding generic user/patient.read or user/patient.write scopes can send GET or PUT requests to the patient API endpoint to read or modify other patients' PII and…",
+        "id": "CVE-2026-148898",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:04:57.200",
-        "publishedAt": "2026-12-09T07:21:22.897",
+        "lastModifiedAt": "2026-12-10T18:28:37.490",
+        "publishedAt": "2026-12-09T20:24:39.200",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Use after free in Forms in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141717"
+        "title": "OpenEMR before 8.6.0 contains an insecure direct object reference vulnerability in PatientRestController that allows authenticated API users to access patients…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148898"
       },
       {
-        "cvss_score": 8.3,
-        "cvss_version": "3.1",
-        "description": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-        "id": "CVE-2026-141718",
+        "cvss_score": 6.0,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in print_referral.php that allows staff with patients/med permission to access patients outside their squad by supplying arbitrary IDs. Attackers can request the endpoint with a target transid or patient_id parameter to retrieve demographics, insurance, vital signs, diagnoses, and referral text for restricted patients.",
+        "id": "CVE-2026-148899",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:04:43.897",
-        "publishedAt": "2026-12-09T07:21:23.107",
+        "lastModifiedAt": "2026-12-10T18:26:33.610",
+        "publishedAt": "2026-12-09T20:24:39.590",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in print_referral.php that allows staff with patients/med permission to access patients…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148899"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains an improper authorization vulnerability that allows authenticated staff with read-only ACL grants to modify data by calling POST, PUT, or DELETE API routes that omit required write modes. Attackers holding view-only grants such as patients/demo can send requests to routes like PUT /api/patient/:puuid or PUT /fhir/Patient/:uuid to alter demographics, clinical records…",
+        "id": "CVE-2026-148900",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:26:25.360",
+        "publishedAt": "2026-12-09T20:24:39.787",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141718"
+        "title": "OpenEMR before 8.6.0 contains an improper authorization vulnerability that allows authenticated staff with read-only ACL grants to modify data by calling POST…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148900"
       },
       {
-        "cvss_score": 9.6,
-        "cvss_version": "3.1",
-        "description": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-        "id": "CVE-2026-141719",
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Standard REST Document API that allows authenticated API clients to bypass patient squad restrictions. Attackers holding a bearer token with patients/docs access can list, upload, or download documents via the patient document endpoints to expose clinical files and inject records into restricted charts.",
+        "id": "CVE-2026-148901",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:04:18.570",
-        "publishedAt": "2026-12-09T07:21:23.340",
+        "lastModifiedAt": "2026-12-10T18:26:16.820",
+        "publishedAt": "2026-12-09T20:24:40.080",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Standard REST Document API that allows authenticated API clients to bypass patient…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148901"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Patient List Report that allows authenticated reporting users to view patients outside their authorized squads. Attackers with the patients/pat_rep ACL can POST date and provider criteria to patient_list.php to obtain restricted patients' names, IDs, addresses, and phone numbers.",
+        "id": "CVE-2026-148903",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:25:59.340",
+        "publishedAt": "2026-12-09T20:24:40.553",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Patient List Report that allows authenticated reporting users to view patients…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148903"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Prior Authorization Manager public/index.php that lets authenticated users bypass patient squad restrictions. Attackers with module access can read and alter authorization numbers, dates, CPT codes, and units for restricted patients, disrupting care authorization and claims.",
+        "id": "CVE-2026-148905",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:25:50.690",
+        "publishedAt": "2026-12-09T20:24:40.750",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Prior Authorization Manager public/index.php that lets authenticated users bypass…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148905"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in portal/lib/doc_lib.php that allows any authenticated core user to create documents in arbitrary patient charts. Attackers can submit the chart handler with chosen cpid, catid, docid, and HTML content to store fabricated PDFs in medical records, bypassing portal, document-write, and squad restrictions.",
+        "id": "CVE-2026-148908",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:24:34.463",
+        "publishedAt": "2026-12-09T20:24:41.590",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in portal/lib/doc_lib.php that allows any authenticated core user to create documents in…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148908"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "Access of resource using incompatible type ('type confusion') in Windows DNS allows an authorized attacker to disclose information locally.",
+        "id": "CVE-2026-128279",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:22:22.767",
+        "publishedAt": "2026-12-08T18:21:05.460",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Access of resource using incompatible type ('type confusion') in Windows DNS allows an authorized attacker to disclose information locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128279"
+      },
+      {
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "XWiki Platform is a generic wiki platform. The attachment REST APIs don't properly enforce the Content-Disposition: attachment header, so it's possible to attach a malicious SVG file to a page and put a link to it that uses the REST API, then wait for an administrator to open the link and trigger the attack. All versions since XWiki 1.8M2 are impacted.\n\n\n\nThe vulnerability has been patched in…",
+        "id": "CVE-2026-149700",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:20:35.310",
+        "publishedAt": "2026-12-10T16:17:53.257",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "XWiki Platform is a generic wiki platform. The attachment REST APIs don't properly enforce the Content-Disposition: attachment header, so it's possible to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149700"
+      },
+      {
+        "cvss_score": 9.2,
+        "cvss_version": "4.0",
+        "description": "XWiki Platform is a generic wiki platform. The Extension Repository Application is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected.\n\n\n\nWhen the Extension Repository Application and the Extension Repository Server are installed on the instance, any guest user can perform remote code execution (RCE) with elevated rights…",
+        "id": "CVE-2026-148717",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-10T18:20:35.310",
+        "publishedAt": "2026-12-09T15:19:00.470",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141719"
+        "title": "XWiki Platform is a generic wiki platform. The Extension Repository Application is not bundled with XWiki Standard by default and must be installed manually…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148717"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-        "id": "CVE-2026-141720",
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "XWiki Platform is a generic wiki platform.\n\n\n\nThe  Repository Application https://extensions.xwiki.org/xwiki/bin/view/Extension/Repository%20Application  of XWiki Platform, an extension that is not bundled with XWiki by default and must be installed manually, contains a vulnerability in its ExtensionCode.ExtensionSheet sheet: authenticated users with edit rights can inject arbitrary executable…",
+        "id": "CVE-2026-148592",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:04:02.000",
-        "publishedAt": "2026-12-09T07:21:23.550",
+        "lastModifiedAt": "2026-12-10T18:20:35.310",
+        "publishedAt": "2026-12-09T09:18:19.030",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141720"
+        "title": "XWiki Platform is a generic wiki platform.\n\n\n\nThe  Repository Application https://extensions.xwiki.org/xwiki/bin/view/Extension/Repository%20Application  of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148592"
       },
       {
-        "cvss_score": 8.8,
+        "cvss_score": 7.2,
         "cvss_version": "3.1",
-        "description": "Use after free in Loader in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-        "id": "CVE-2026-141721",
+        "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-128280",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:03:49.083",
-        "publishedAt": "2026-12-09T07:21:23.760",
+        "lastModifiedAt": "2026-12-10T18:13:24.870",
+        "publishedAt": "2026-12-08T18:21:05.667",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Use after free in Loader in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141721"
+        "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128280"
       },
       {
-        "cvss_score": 9.6,
-        "cvss_version": "3.1",
-        "description": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-        "id": "CVE-2026-141722",
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ajax/upload.php that allows authenticated staff users to access other patients' DICOM viewer state by supplying a global doc_id. Attackers with patients/docs access can send fetch or save actions to read and overwrite documents.document_data for patients outside their squad, bypassing squad-based access controls.",
+        "id": "CVE-2026-148909",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-09T18:03:32.927",
-        "publishedAt": "2026-12-09T07:21:24.173",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-10T18:13:01.380",
+        "publishedAt": "2026-12-09T20:24:41.863",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141722"
+        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ajax/upload.php that allows authenticated staff users to access other patients'…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148909"
       }
     ],
-    "low": 87,
-    "medium": 900,
+    "low": 112,
+    "medium": 674,
     "none": 0,
-    "unscored": 214
+    "unscored": 96
   },
   "snapshot": {
-    "cves": 2802,
-    "kevAdded": 6,
-    "knownExploited": 2,
+    "cves": 1663,
+    "kevAdded": 4,
+    "knownExploited": 6,
     "projects": 18,
-    "releases": 6,
-    "techEntries": 52
+    "releases": 5,
+    "techEntries": 55
   },
   "sources": {
     "opensource": {
@@ -1178,7 +1178,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 6,
+        "inWindow": 5,
         "status": "partial",
         "total": 56
       }
@@ -1186,146 +1186,146 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 6,
+        "inWindow": 4,
         "status": "success",
-        "total": 1821
+        "total": 1825
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2802,
+        "inWindow": 1663,
         "status": "success",
-        "total": 2802
+        "total": 1663
       }
     },
     "technology": {
       "rss": {
-        "failures": 0,
-        "inWindow": 52,
-        "status": "success",
-        "total": 230
+        "failures": 1,
+        "inWindow": 55,
+        "status": "partial",
+        "total": 200
       }
     }
   },
   "technology": [
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T18:29:37+00:00",
-      "source": "GitHub Blog",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"
+      "publishedAt": "2026-12-10T18:00:32+00:00",
+      "source": "Meta",
+      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure…",
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-09T17:59:00+00:00",
+      "publishedAt": "2026-12-10T17:10:00+00:00",
       "source": "The Register",
-      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
-      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-      "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+      "summary": "No workaround is available, but a patch is",
+      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+      "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T17:01:50+00:00",
-      "source": "GitHub Blog",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared…",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Applications built on Bigtable rarely maintain the same traffic profile that they launched with. A table built during an initial proof of concept for single-row lookups gradually takes on new work: A checkout service adds bounded prefix scans, a recommendation job fetches key…",
-      "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
-      "url": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/"
+      "summary": "Across government and education, leaders are putting agentic capabilities to work in practical ways: streamlining services, clearing longstanding data backlogs, improving healthcare delivery, supporting better student outcomes, and so much more. As agencies move from…",
+      "title": "Securing the agentic era against complex threats",
+      "url": "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "If you’ve started to use agents to report on business metrics, you know that agents often struggle with metrics that aren’t numerically defined, but simply described with text; when agents have a lot of room for interpretation, things can go sideways, fast. Alongside Open…",
-      "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
-      "url": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/"
+      "summary": "For almost every team, moving AI agents from prototypes to production workloads exposes the same operational headaches: You need repeatable environments with the right repos and tools ready to go. You need a way to run untrusted code without putting sensitive API keys inside the…",
+      "title": "How to choose the right architecture for your AI agents",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse …",
-      "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
-      "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/"
+      "summary": "As agents perform more autonomous tasks, their instructions and skills can create an unmonitored blind spot in software supply chains. These natural language instructions may look clean, but they can still harbor hidden, malicious behaviors. Traditional security tools scan code…",
+      "title": "Securing the agentic supply chain with VirusTotal and Wiz",
+      "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T15:00:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "One year ago, the Department of War’s (DoW) Super Intelligence Office (SIO; formerly the Chief Digital and Artificial Intelligence Office) selected Google Cloud for its inaugural enterprise agentic capability on GenAI.mil. Available to roughly 3 million civilian and military…",
-      "title": "One year of Gemini on GenAI.mil",
-      "url": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/"
+      "summary": "December 7 - December 11 Automating CI/CD and AgentOps for BigQuery data agents : A new AgentOps blueprint shows how to bring DevOps rigor to no-code BigQuery data agents built with Conversational Analytics (GA). Teams can export published agent configurations via the…",
+      "title": "What’s new with Google Data Cloud",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time…",
-      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/"
+      "summary": "Enterprises running core operations on SAP need cross-domain AI agents that can anticipate supply disruptions, optimize working capital, and resolve customer service issues before they escalate. Today, to accelerate this transition, we are announcing Google Cloud Cortex…",
+      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work…",
-      "title": "Scaling the Gemini agent for every business",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/"
+      "summary": "As enterprises scale real-time analytics, AI, and agentic workflows, a serverless platform makes building and operating data pipelines easier and more efficient. Dataflow is a critical component of Google Cloud's data and AI stack, enabling teams to run unified batch and…",
+      "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
+      "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend…",
-      "title": "The latest governance, cost efficiency, and platform updates in Gemini",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/"
+      "summary": "From day one, we built BigQuery to deliver serverless analytics that scales from a single query on a few megabytes of data to multi-petabyte enterprise workloads with thousands of users, without re-architecting your platform, sizing clusters, or managing underlying…",
+      "title": "How to make your agentic workloads in BigQuery cost-effective with fluid scaling",
+      "url": "https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses…",
+      "title": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-10T16:35:34+00:00",
+      "source": "The Register",
+      "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-10T14:02:57+00:00",
       "source": "Cloudflare",
-      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "url": "https://blog.cloudflare.com/freedom-on-the-net/"
+      "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
       "source": "Cloudflare",
-      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/"
+      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-09T13:23:00+00:00",
+      "publishedAt": "2026-12-10T10:01:00+00:00",
       "source": "The Register",
-      "summary": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
-      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
-      "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
+      "summary": "Make sure you don’t have your business accounts ping an individual employee",
+      "title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
+      "url": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752"
     },
     {
-      "category": "security",
-      "publishedAt": "2026-12-09T12:01:23+00:00",
-      "source": "The Register",
-      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
-      "title": "UK plans new powers to keep suspected hackers on a tight leash",
-      "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-09T06:17:35+00:00",
-      "source": "The Register",
-      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
-      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"
+      "category": "tech",
+      "publishedAt": "2026-12-10T10:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long…",
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
     }
   ]
 }
