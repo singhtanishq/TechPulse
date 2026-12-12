@@ -1,0 +1,312 @@
+{
+  "coveredIstDay": "2026-12-11",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T09:52:57.289718+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": -101,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201292,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": -62,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 143998,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": -67,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139450,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": -80,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128870,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": -71,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123651,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": -56,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122534,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": -52,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115917,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": -58,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105932,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": -98,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99146,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 2,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91312,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": []
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-140097",
+        "date_added": "2026-12-11",
+        "product": "Vite",
+        "vendor_project": "Vite",
+        "vulnerability_name": "Vite Improper Encoding or Escaping of Output Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 4.8,
+        "description": "Improper restriction of XML external entity (XXE) references in a configuration file in iManage Work Desktop for Windows versions prior to 10.10.2.62 allows a local attacker who can modify or replace ",
+        "id": "CVE-2026-84433",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84433"
+      },
+      {
+        "cvss": 7.2,
+        "description": "KeyGuard Express provides API key authentication, rate limiting, and abuse prevention as Express.js middleware. Prior to 0.4.0, the requireOrgAccess middleware only checked that an org_admin token had",
+        "id": "CVE-2026-81874",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81874"
+      },
+      {
+        "cvss": 9.2,
+        "description": "Iocharger firmware before 20261027 contains an OS command injection vulnerability that allows a malicious OCPP backend to execute root commands via vendor-specific DataTransfer requests. Attackers who",
+        "id": "CVE-2026-56105",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56105"
+      },
+      {
+        "cvss": 8.6,
+        "description": "Iocharger firmware before 20261027 contains an OS command injection vulnerability in a Bluetooth LE transaction record management command that incorporates a user-supplied filename into a shell comman",
+        "id": "CVE-2026-22669",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22669"
+      },
+      {
+        "cvss": 8.6,
+        "description": "Bruno 3.3.0 before 4.4.0 contains an insufficiently protected credentials vulnerability in the renderer:clone-git-repository IPC handler, which attaches the user's GitHub token to any clone URL. Attac",
+        "id": "CVE-2026-150266",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150266"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Stoatchat before 0.16.6 contains an incorrect authorization vulnerability in the set_role_permissions handler that allows privileged members to bypass channel restrictions by validating overrides agai",
+        "id": "CVE-2026-150262",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150262"
+      },
+      {
+        "cvss": 6.9,
+        "description": "libcaca through 0.99.beta20 contains an integer overflow vulnerability in import_caca() in caca/codec/import.c that allows attackers to trigger an out-of-bounds read via crafted .caca files. Attackers",
+        "id": "CVE-2026-150133",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150133"
+      },
+      {
+        "cvss": 5.9,
+        "description": "A flaw was found in 389 Directory Server. Failed authentication attempts made using Simple Authentication and Security Layer (SASL) PLAIN binds are not recorded in the password failure counter, allowi",
+        "id": "CVE-2026-150108",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150108"
+      },
+      {
+        "cvss": 8.6,
+        "description": "Webmin 2.003 before 2.660 contains an incorrect permission assignment vulnerability in syslog/save_log.cgi that allows System Logs module users to change any file's owner and mode as root. Attackers c",
+        "id": "CVE-2026-150006",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150006"
+      },
+      {
+        "cvss": 7.2,
+        "description": "vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains a cross-site request forgery vulnerability in the Admin CP because core/admincp/global.php checks the adminha",
+        "id": "CVE-2026-150000",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150000"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 214,
+      "HIGH": 934,
+      "LOW": 80,
+      "MEDIUM": 775,
+      "NONE": 0,
+      "UNSCORED": 62
+    }
+  },
+  "snapshot": {
+    "cves": 2065,
+    "kevAdded": 1,
+    "knownExploited": 1,
+    "projects": 18,
+    "releases": 0,
+    "techEntries": 59
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 1,
+      "status": "success",
+      "total": 1826
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 0,
+      "status": "partial",
+      "total": 56
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2065,
+      "status": "success",
+      "total": 2065
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 59,
+      "status": "success",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 20,
+      "tech": 39
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-11T18:20:00+00:00",
+        "source": "Google Cloud",
+        "title": "Practical steps to harden your cloud against machine-speed account takeover",
+        "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/"
+      },
+      {
+        "published_at": "2026-12-11T17:56:49+00:00",
+        "source": "The Register",
+        "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+        "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
+      },
+      {
+        "published_at": "2026-12-11T17:01:03+00:00",
+        "source": "Netflix",
+        "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+        "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+        "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+        "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+        "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/"
+      },
+      {
+        "published_at": "2026-12-11T15:59:41+00:00",
+        "source": "Cloudflare",
+        "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+        "url": "https://blog.cloudflare.com/pq-your-domain/"
+      },
+      {
+        "published_at": "2026-12-11T15:48:14+00:00",
+        "source": "The Register",
+        "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+        "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
+      },
+      {
+        "published_at": "2026-12-11T14:01:00+00:00",
+        "source": "The Register",
+        "title": "VIP passports exposed by Swiss cheese border security",
+        "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 4,
+      "Cloudflare": 9,
+      "GitHub Blog": 5,
+      "Google Cloud": 19,
+      "Meta": 2,
+      "Netflix": 1,
+      "The Register": 19
+    }
+  },
+  "window": {
+    "end": "2026-12-11T18:30:00+00:00",
+    "start": "2026-12-10T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

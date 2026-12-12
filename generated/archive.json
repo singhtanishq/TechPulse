@@ -1,6 +1,210 @@
 {
   "archive": [
     {
+      "date": "2026-12-12",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": -101,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 201292,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": -62,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 143998,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": -67,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 139450,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": -80,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 128870,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": -71,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 123651,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": -56,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122534,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": -52,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 115917,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": -58,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 105932,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": -98,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99146,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 2,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 91312,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 0,
+          "other": 0,
+          "patch": 0
+        },
+        "recent": []
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 214,
+          "HIGH": 934,
+          "LOW": 80,
+          "MEDIUM": 775,
+          "NONE": 0,
+          "UNSCORED": 62
+        }
+      },
+      "snapshot": {
+        "cves": 2065,
+        "kevAdded": 1,
+        "knownExploited": 1,
+        "projects": 18,
+        "releases": 0,
+        "techEntries": 59
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 1,
+          "status": "success",
+          "total": 1826
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 0,
+          "status": "partial",
+          "total": 56
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 2065,
+          "status": "success",
+          "total": 2065
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 59,
+          "status": "success",
+          "total": 231
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 20,
+          "tech": 39
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-11T18:20:00+00:00",
+            "source": "Google Cloud",
+            "title": "Practical steps to harden your cloud against machine-speed account takeover",
+            "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/"
+          },
+          {
+            "published_at": "2026-12-11T17:56:49+00:00",
+            "source": "The Register",
+            "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+            "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
+          },
+          {
+            "published_at": "2026-12-11T17:01:03+00:00",
+            "source": "Netflix",
+            "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+            "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+          },
+          {
+            "published_at": "2026-12-11T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+            "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/"
+          },
+          {
+            "published_at": "2026-12-11T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "What’s new with Google Cloud",
+            "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+          },
+          {
+            "published_at": "2026-12-11T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+            "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/"
+          },
+          {
+            "published_at": "2026-12-11T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+            "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/"
+          },
+          {
+            "published_at": "2026-12-11T15:59:41+00:00",
+            "source": "Cloudflare",
+            "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+            "url": "https://blog.cloudflare.com/pq-your-domain/"
+          },
+          {
+            "published_at": "2026-12-11T15:48:14+00:00",
+            "source": "The Register",
+            "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+            "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
+          },
+          {
+            "published_at": "2026-12-11T14:01:00+00:00",
+            "source": "The Register",
+            "title": "VIP passports exposed by Swiss cheese border security",
+            "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-11",
       "opensource": {
         "topProjects": [
@@ -19029,8 +19233,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T09:22:42.312009+00:00",
-    "totalSnapshots": 86,
+    "generatedAt": "2026-12-12T09:52:57.289718+00:00",
+    "totalSnapshots": 87,
     "warnings": []
   }
 }
