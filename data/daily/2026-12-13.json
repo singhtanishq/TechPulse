@@ -1,0 +1,319 @@
+{
+  "coveredIstDay": "2026-12-12",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:42:06.994217+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 12,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201304,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 13,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144011,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 17,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139467,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 18,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128888,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 4,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123655,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 46,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122580,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 8,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115925,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 19,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105951,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 7,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99153,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": -3,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91309,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 2,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": [
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-12T04:27:21Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+        "version": "v3.68.0"
+      },
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-11T19:46:27Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+        "version": "v3.67.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [],
+    "latest": [
+      {
+        "cvss": 8.7,
+        "description": "WWBN AVideo before 29.1.0 contains an information exposure vulnerability that allows unauthenticated attackers to obtain stream keys and HLS URLs of password-protected live transmissions via plugin/Li",
+        "id": "CVE-2026-88874",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88874"
+      },
+      {
+        "cvss": 8.7,
+        "description": "league/commonmark from 0.6.0 before 2.9.1 contains a denial of service vulnerability that allows unauthenticated attackers to exhaust CPU by triggering quadratic reference label normalization in Close",
+        "id": "CVE-2026-86430",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86430"
+      },
+      {
+        "cvss": 9.3,
+        "description": "openIMIS before 2026-10 (openimis-be-report before 1.8.0) contains an unauthenticated code injection vulnerability in the reportbro/preview endpoint, which lacks authentication and permission checks. ",
+        "id": "CVE-2026-82489",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82489"
+      },
+      {
+        "cvss": 9.3,
+        "description": "Letta through 0.16.8 contains an insecure default configuration that allows unauthenticated attackers to access every REST API route because compose.yaml omits LETTA_SERVER_SECURE, so CheckPasswordMid",
+        "id": "CVE-2026-77936",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77936"
+      },
+      {
+        "cvss": 4.8,
+        "description": "ssldump is a utility for capturing and decrypting SSL/TLS traffic. When it is used to decrypt traffic protected by an encrypted private key, the key's passphrase can be supplied on the command line wi",
+        "id": "CVE-2026-150727",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150727"
+      },
+      {
+        "cvss": 5.1,
+        "description": "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download URLs to anchor href",
+        "id": "CVE-2026-150689",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150689"
+      },
+      {
+        "cvss": 5.1,
+        "description": "Blinko before 1.8.9 contains a stored cross-site scripting vulnerability that allows authenticated users to upload HTML files via POST /api/file/upload that are served inline. Attackers can send the G",
+        "id": "CVE-2026-150688",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150688"
+      },
+      {
+        "cvss": 6.9,
+        "description": "Blinko before 1.8.9 contains an unauthenticated server-side request forgery vulnerability in the public.linkPreview and public.testHttpProxy tRPC procedures that fetch caller-supplied URLs without des",
+        "id": "CVE-2026-150687",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150687"
+      },
+      {
+        "cvss": 7.7,
+        "description": "Incus before 7.7.0 contains an improper certificate revocation vulnerability that allows revoked or removed client and cluster certificates to retain access through flawed CRL, trust store, and token ",
+        "id": "CVE-2026-150685",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150685"
+      },
+      {
+        "cvss": 9.4,
+        "description": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delet",
+        "id": "CVE-2026-150684",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 88,
+      "HIGH": 438,
+      "LOW": 43,
+      "MEDIUM": 388,
+      "NONE": 2,
+      "UNSCORED": 9
+    }
+  },
+  "snapshot": {
+    "cves": 968,
+    "kevAdded": 0,
+    "knownExploited": 7,
+    "projects": 18,
+    "releases": 2,
+    "techEntries": 44
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 0,
+      "status": "empty",
+      "total": 1826
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 2,
+      "status": "partial",
+      "total": 56
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 968,
+      "status": "success",
+      "total": 968
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 44,
+      "status": "success",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 14,
+      "tech": 30
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-11T21:21:37+00:00",
+        "source": "Ars Technica",
+        "title": "VMware now requires “entitlement-verified logins” to access support articles",
+        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+      },
+      {
+        "published_at": "2026-12-11T21:14:28+00:00",
+        "source": "The Register",
+        "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+      },
+      {
+        "published_at": "2026-12-11T21:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/"
+      },
+      {
+        "published_at": "2026-12-11T19:31:02+00:00",
+        "source": "The Register",
+        "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+        "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+      },
+      {
+        "published_at": "2026-12-11T18:20:00+00:00",
+        "source": "Google Cloud",
+        "title": "Practical steps to harden your cloud against machine-speed account takeover",
+        "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/"
+      },
+      {
+        "published_at": "2026-12-11T17:56:49+00:00",
+        "source": "The Register",
+        "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+        "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
+      },
+      {
+        "published_at": "2026-12-11T17:01:03+00:00",
+        "source": "Netflix",
+        "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+        "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+        "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+        "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 4,
+      "Cloudflare": 6,
+      "GitHub Blog": 2,
+      "Google Cloud": 16,
+      "Meta": 2,
+      "Netflix": 1,
+      "The Register": 13
+    }
+  },
+  "window": {
+    "end": "2026-12-12T18:30:00+00:00",
+    "start": "2026-12-11T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

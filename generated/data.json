@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 968,
+      "date": "2026-12-13",
+      "kevAdded": 0,
+      "knownExploited": 7,
+      "projects": 18,
+      "releases": 2,
+      "techEntries": 44
+    },
+    {
       "cves": 2065,
       "date": "2026-12-12",
       "kevAdded": 1,
@@ -785,16 +794,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-11",
-    "date": "2026-12-12",
-    "daysObserved": 87,
-    "generatedAt": "2026-12-12T09:52:57.289718+00:00",
-    "snapshots": 87,
+    "coveredDate": "2026-12-12",
+    "date": "2026-12-13",
+    "daysObserved": 88,
+    "generatedAt": "2026-12-13T07:42:06.994217+00:00",
+    "snapshots": 88,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": -101,
+      "daily_growth": 12,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -802,11 +811,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201292,
+      "stars": 201304,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": -62,
+      "daily_growth": 13,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -814,11 +823,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 143998,
+      "stars": 144011,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": -67,
+      "daily_growth": 17,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -826,11 +835,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139450,
+      "stars": 139467,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": -80,
+      "daily_growth": 18,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -838,11 +847,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128870,
+      "stars": 128888,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": -71,
+      "daily_growth": 4,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -850,11 +859,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123651,
+      "stars": 123655,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": -56,
+      "daily_growth": 46,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -862,11 +871,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122534,
+      "stars": 122580,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": -52,
+      "daily_growth": 8,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -874,11 +883,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115917,
+      "stars": 115925,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": -58,
+      "daily_growth": 19,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -886,11 +895,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105932,
+      "stars": 105951,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": -98,
+      "daily_growth": 7,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -898,11 +907,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99146,
+      "stars": 99153,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 2,
+      "daily_growth": -3,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -910,224 +919,243 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91312,
+      "stars": 91309,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-12T04:27:21Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+      "version": "v3.68.0"
+    },
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-11T19:46:27Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "version": "v3.67.0"
+    }
+  ],
   "security": {
-    "critical": 214,
-    "high": 934,
+    "critical": 88,
+    "high": 438,
     "kevCatalogTotal": 1826,
     "latest": [
       {
-        "cvss_score": 4.8,
+        "cvss_score": 8.7,
         "cvss_version": "4.0",
-        "description": "Improper restriction of XML external entity (XXE) references in a configuration file in iManage Work Desktop for Windows versions prior to 10.10.2.62 allows a local attacker who can modify or replace the affected configuration file to cause the application to resolve external entities and establish out-of-band connections to an server.",
-        "id": "CVE-2026-84433",
+        "description": "WWBN AVideo before 29.1.0 contains an information exposure vulnerability that allows unauthenticated attackers to obtain stream keys and HLS URLs of password-protected live transmissions via plugin/Live/stats.json.php. Attackers can request stats.json.php, which skips the Live::checkIfPasswordIsGood() check, to retrieve RTMP stream keys and m3u8 playlist URLs and watch protected streams without…",
+        "id": "CVE-2026-88874",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:21.013",
-        "publishedAt": "2026-12-08T22:19:39.453",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper restriction of XML external entity (XXE) references in a configuration file in iManage Work Desktop for Windows versions prior to 10.10.2.62 allows a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84433"
-      },
-      {
-        "cvss_score": 7.2,
-        "cvss_version": "4.0",
-        "description": "KeyGuard Express provides API key authentication, rate limiting, and abuse prevention as Express.js middleware. Prior to 0.4.0, the requireOrgAccess middleware only checked that an org_admin token had an organization assigned. It did not check that the organization owned the targeted resource. A holder of any valid org_admin token scoped to one organization could rotate or revoke API keys…",
-        "id": "CVE-2026-81874",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:19.417",
-        "publishedAt": "2026-12-11T18:24:19.417",
+        "lastModifiedAt": "2026-12-12T17:19:32.017",
+        "publishedAt": "2026-09-10T14:17:15.593",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "KeyGuard Express provides API key authentication, rate limiting, and abuse prevention as Express.js middleware. Prior to 0.4.0, the requireOrgAccess middleware…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81874"
+        "title": "WWBN AVideo before 29.1.0 contains an information exposure vulnerability that allows unauthenticated attackers to obtain stream keys and HLS URLs of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88874"
       },
       {
-        "cvss_score": 9.2,
+        "cvss_score": 8.7,
         "cvss_version": "4.0",
-        "description": "Iocharger firmware before 20261027 contains an OS command injection vulnerability that allows a malicious OCPP backend to execute root commands via vendor-specific DataTransfer requests. Attackers who redirect the charger, intercept non-TLS connections, or compromise the Central System can run shell commands as root on every connected charger.",
-        "id": "CVE-2026-56105",
+        "description": "league/commonmark from 0.6.0 before 2.9.1 contains a denial of service vulnerability that allows unauthenticated attackers to exhaust CPU by triggering quadratic reference label normalization in CloseBracketParser::tryParseReference(). Attackers can submit Markdown with a short reference definition and tens of thousands of nested brackets on one line, consuming about 22 seconds of CPU per request.",
+        "id": "CVE-2026-86430",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:14.993",
-        "publishedAt": "2026-12-11T15:19:50.033",
+        "lastModifiedAt": "2026-12-12T17:19:31.800",
+        "publishedAt": "2026-09-07T13:20:42.320",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "league/commonmark from 0.6.0 before 2.9.1 contains a denial of service vulnerability that allows unauthenticated attackers to exhaust CPU by triggering…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86430"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "openIMIS before 2026-10 (openimis-be-report before 1.8.0) contains an unauthenticated code injection vulnerability in the reportbro/preview endpoint, which lacks authentication and permission checks. Attackers can submit report definitions with printIf expressions that reach os through the exposed datetime module to run OS commands as root, exposing database credentials and JWT signing keys.",
+        "id": "CVE-2026-82489",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-12T17:19:31.617",
+        "publishedAt": "2026-11-25T15:17:52.040",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Iocharger firmware before 20261027 contains an OS command injection vulnerability that allows a malicious OCPP backend to execute root commands via…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56105"
+        "title": "openIMIS before 2026-10 (openimis-be-report before 1.8.0) contains an unauthenticated code injection vulnerability in the reportbro/preview endpoint, which…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82489"
       },
       {
-        "cvss_score": 8.6,
+        "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "Iocharger firmware before 20261027 contains an OS command injection vulnerability in a Bluetooth LE transaction record management command that incorporates a user-supplied filename into a shell command. Attackers within Bluetooth range can register as the first administrator on factory-default chargers and inject crafted filenames to execute commands as root.",
-        "id": "CVE-2026-22669",
+        "description": "Letta through 0.16.8 contains an insecure default configuration that allows unauthenticated attackers to access every REST API route because compose.yaml omits LETTA_SERVER_SECURE, so CheckPasswordMiddleware is never added. Remote attackers can call POST /v1/tools/run on port 8283 to execute Python code in the server container, abuse /v1/admin routes, and access all tenants' agents and data.",
+        "id": "CVE-2026-77936",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:14.067",
-        "publishedAt": "2026-12-11T15:19:49.220",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-12T17:19:31.420",
+        "publishedAt": "2026-10-20T01:17:20.107",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Iocharger firmware before 20261027 contains an OS command injection vulnerability in a Bluetooth LE transaction record management command that incorporates a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22669"
+        "title": "Letta through 0.16.8 contains an insecure default configuration that allows unauthenticated attackers to access every REST API route because compose.yaml omits…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77936"
       },
       {
-        "cvss_score": 8.6,
+        "cvss_score": 4.8,
         "cvss_version": "4.0",
-        "description": "Bruno 3.3.0 before 4.4.0 contains an insufficiently protected credentials vulnerability in the renderer:clone-git-repository IPC handler, which attaches the user's GitHub token to any clone URL. Attackers can lure users into opening a bruno git import deep link to an attacker-controlled server and clicking Clone, capturing the token as HTTP Basic credentials to access private repositories.",
-        "id": "CVE-2026-150266",
+        "description": "ssldump is a utility for capturing and decrypting SSL/TLS traffic. When it is used to decrypt traffic protected by an encrypted private key, the key's passphrase can be supplied on the command line with the -p option. Command-line arguments are readable by other local users through ordinary process-inspection interfaces such as ps and /proc/<pid>/cmdline on many systems. Consequently, a local…",
+        "id": "CVE-2026-150727",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:13.830",
-        "publishedAt": "2026-12-11T17:20:52.427",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Bruno 3.3.0 before 4.4.0 contains an insufficiently protected credentials vulnerability in the renderer:clone-git-repository IPC handler, which attaches the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150266"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "4.0",
-        "description": "Stoatchat before 0.16.6 contains an incorrect authorization vulnerability in the set_role_permissions handler that allows privileged members to bypass channel restrictions by validating overrides against server-wide role permissions. Members with ManagePermissions who outrank a role can send PUT requests to /channels/<channel>/permissions/<role> to lift channel-level denies, undoing owner-imposed…",
-        "id": "CVE-2026-150262",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:13.663",
-        "publishedAt": "2026-12-11T17:20:51.637",
+        "lastModifiedAt": "2026-12-12T17:19:31.280",
+        "publishedAt": "2026-12-12T17:19:31.280",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Stoatchat before 0.16.6 contains an incorrect authorization vulnerability in the set_role_permissions handler that allows privileged members to bypass channel…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150262"
+        "title": "ssldump is a utility for capturing and decrypting SSL/TLS traffic. When it is used to decrypt traffic protected by an encrypted private key, the key's…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150727"
+      },
+      {
+        "cvss_score": 5.1,
+        "cvss_version": "4.0",
+        "description": "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download URLs to anchor hrefs without scheme validation. Attackers who control a slide URL can set a javascript: URL that executes in the application's origin in Firefox when victims click Download, exposing DOM, non-HttpOnly…",
+        "id": "CVE-2026-150689",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-12T17:19:31.090",
+        "publishedAt": "2026-12-12T17:19:31.090",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150689"
+      },
+      {
+        "cvss_score": 5.1,
+        "cvss_version": "4.0",
+        "description": "Blinko before 1.8.9 contains a stored cross-site scripting vulnerability that allows authenticated users to upload HTML files via POST /api/file/upload that are served inline. Attackers can send the GET /api/file URL of a script-bearing HTML file to a victim, including a superadmin, to execute script in their Blinko session.",
+        "id": "CVE-2026-150688",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-12T17:19:31.050",
+        "publishedAt": "2026-12-12T17:19:30.890",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Blinko before 1.8.9 contains a stored cross-site scripting vulnerability that allows authenticated users to upload HTML files via POST /api/file/upload that…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150688"
       },
       {
         "cvss_score": 6.9,
         "cvss_version": "4.0",
-        "description": "libcaca through 0.99.beta20 contains an integer overflow vulnerability in import_caca() in caca/codec/import.c that allows attackers to trigger an out-of-bounds read via crafted .caca files. Attackers can supply frame dimensions whose 32-bit width * height * 8 product wraps to zero, crashing applications or disclosing memory through exported canvases.",
-        "id": "CVE-2026-150133",
+        "description": "Blinko before 1.8.9 contains an unauthenticated server-side request forgery vulnerability in the public.linkPreview and public.testHttpProxy tRPC procedures that fetch caller-supplied URLs without destination restrictions. Attackers can supply internal, loopback, or cloud metadata URLs to make the server send requests, read page titles and descriptions, and probe internal services.",
+        "id": "CVE-2026-150687",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:12.983",
-        "publishedAt": "2026-12-11T17:20:48.043",
+        "lastModifiedAt": "2026-12-12T17:19:30.857",
+        "publishedAt": "2026-12-12T17:19:30.690",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "libcaca through 0.99.beta20 contains an integer overflow vulnerability in import_caca() in caca/codec/import.c that allows attackers to trigger an…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150133"
+        "title": "Blinko before 1.8.9 contains an unauthenticated server-side request forgery vulnerability in the public.linkPreview and public.testHttpProxy tRPC procedures…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150687"
       },
       {
-        "cvss_score": 5.9,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in 389 Directory Server. Failed authentication attempts made using Simple Authentication and Security Layer (SASL) PLAIN binds are not recorded in the password failure counter, allowing account lockout limits to be bypassed. A remote attacker with network access to the directory service can perform unlimited password guessing attempts against a known account without triggering…",
-        "id": "CVE-2026-150108",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:12.697",
-        "publishedAt": "2026-12-11T15:19:48.663",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A flaw was found in 389 Directory Server. Failed authentication attempts made using Simple Authentication and Security Layer (SASL) PLAIN binds are not…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150108"
-      },
-      {
-        "cvss_score": 8.6,
+        "cvss_score": 7.7,
         "cvss_version": "4.0",
-        "description": "Webmin 2.003 before 2.660 contains an incorrect permission assignment vulnerability in syslog/save_log.cgi that allows System Logs module users to change any file's owner and mode as root. Attackers can save a log with a file destination pointing to files like /etc/shadow, applying mode 01204 before ACL checks run, exposing or altering system files.",
-        "id": "CVE-2026-150006",
+        "description": "Incus before 7.7.0 contains an improper certificate revocation vulnerability that allows revoked or removed client and cluster certificates to retain access through flawed CRL, trust store, and token handling. Attackers can use revoked certificates against non-bootstrap members or after ACME renewal, redeem expired add tokens, or reuse renamed member keys to regain cluster and instance access.",
+        "id": "CVE-2026-150685",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:12.547",
-        "publishedAt": "2026-12-11T17:20:46.200",
+        "lastModifiedAt": "2026-12-12T17:19:30.643",
+        "publishedAt": "2026-12-12T17:19:30.490",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Webmin 2.003 before 2.660 contains an incorrect permission assignment vulnerability in syslog/save_log.cgi that allows System Logs module users to change any…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150006"
+        "title": "Incus before 7.7.0 contains an improper certificate revocation vulnerability that allows revoked or removed client and cluster certificates to retain access…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150685"
       },
       {
-        "cvss_score": 7.2,
+        "cvss_score": 9.4,
         "cvss_version": "4.0",
-        "description": "vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains a cross-site request forgery vulnerability in the Admin CP because core/admincp/global.php checks the adminhash token only for POST requests. Attackers can lure a logged-in administrator to a page that issues GET requests to cms.php do=kill or attachment.php do=confirmattachmentremove, hard-deleting…",
-        "id": "CVE-2026-150000",
+        "description": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.",
+        "id": "CVE-2026-150684",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:12.247",
-        "publishedAt": "2026-12-11T15:19:48.293",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-12T17:19:30.457",
+        "publishedAt": "2026-12-12T17:19:30.303",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains a cross-site request forgery vulnerability in the Admin CP because…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150000"
+        "title": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684"
       },
       {
-        "cvss_score": null,
-        "cvss_version": null,
-        "description": "The Google provider's BigQueryToMySqlOperator rendered its dataset_id and table_id template fields twice. When a Dag passes a value a user controls (a Dag param, the Dag run conf, or an upstream task's output) into one of these fields, a user who can trigger that Dag can run code on the worker and read the credentials of any connection. Users are advised to upgrade apache-airflow-providers-google…",
-        "id": "CVE-2026-149052",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:12.150",
-        "publishedAt": "2026-12-11T17:20:42.317",
-        "severity": null,
-        "source": "NVD",
-        "title": "The Google provider's BigQueryToMySqlOperator rendered its dataset_id and table_id template fields twice. When a Dag passes a value a user controls (a Dag…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149052"
-      },
-      {
-        "cvss_score": null,
-        "cvss_version": null,
-        "description": "The Amazon provider's AwsToAwsBaseOperator rendered its source connection id a second time as the unset dest_aws_conn_id. When a Dag passes a value a user controls (for example a Dag param) into source_aws_conn_id and leaves dest_aws_conn_id unset, a user who can trigger that Dag can run code on the worker and read the credentials of any connection. Users are advised to upgrade…",
-        "id": "CVE-2026-149051",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:12.060",
-        "publishedAt": "2026-12-11T17:20:42.210",
-        "severity": null,
-        "source": "NVD",
-        "title": "The Amazon provider's AwsToAwsBaseOperator rendered its source connection id a second time as the unset dest_aws_conn_id. When a Dag passes a value a user…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149051"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in AyeCode Ltd GeoDirectory geodirectory allows Code Injection.This issue affects GeoDirectory: from n/a before 2.8.211.",
-        "id": "CVE-2026-148813",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:11.920",
-        "publishedAt": "2026-12-11T09:17:44.010",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in AyeCode Ltd GeoDirectory geodirectory allows Code Injection.This…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148813"
-      },
-      {
-        "cvss_score": 8.6,
+        "cvss_score": 9.4,
         "cvss_version": "4.0",
-        "description": "The HiPKI Local Sign Server of HiCOS PKI Smart Card developed by Chunghwa Telecom has an OS Command Injection vulnerability. Unauthenticated remote attackers can lure victims into visiting a malicious webpage to inject arbitrary OS commands and execute them on the victim's machine with the privileges of the logged-in user.",
-        "id": "CVE-2026-148140",
+        "description": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.",
+        "id": "CVE-2026-150683",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:11.770",
-        "publishedAt": "2026-12-09T07:23:40.783",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-12T17:19:30.267",
+        "publishedAt": "2026-12-12T17:19:30.110",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "The HiPKI Local Sign Server of HiCOS PKI Smart Card developed by Chunghwa Telecom has an OS Command Injection vulnerability. Unauthenticated remote attackers…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148140"
+        "title": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-date-for-woocommerce allows Cross Site Request Forgery.This issue affects Order Delivery Date for WooCommerce: from n/a before 5.0.0.",
-        "id": "CVE-2026-148129",
+        "cvss_score": 9.0,
+        "cvss_version": "4.0",
+        "description": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a restricted TLS certificate can renew it through the trust API while another request is in flight, gaining full access to the server and host root.",
+        "id": "CVE-2026-150682",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-11T18:24:11.737",
-        "publishedAt": "2026-12-11T18:24:11.600",
+        "lastModifiedAt": "2026-12-12T17:19:30.077",
+        "publishedAt": "2026-12-12T17:19:29.920",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150682"
+      },
+      {
+        "cvss_score": 9.0,
+        "cvss_version": "4.0",
+        "description": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race. Attackers can rename a profile away and back around a PUT/PATCH to store raw.lxc keys, running commands as root on the host or crashing the daemon.",
+        "id": "CVE-2026-150681",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-12T17:19:29.883",
+        "publishedAt": "2026-12-12T17:19:29.733",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150681"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comlink Telehealth module's moduleConfig.php that allows any authenticated user to overwrite telehealth configuration. Attackers can post a modified videoApiUri and registrationUri to redirect telehealth video sessions and capture the clinic's Comlink API credentials.",
+        "id": "CVE-2026-150680",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-12T17:19:29.697",
+        "publishedAt": "2026-12-12T17:19:29.547",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-date-for-woocommerce allows Cross Site…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148129"
+        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comlink Telehealth module's moduleConfig.php that allows any authenticated user to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150680"
+      },
+      {
+        "cvss_score": 2.3,
+        "cvss_version": "4.0",
+        "description": "OpenEMR before 8.6.0 contains a path traversal vulnerability in the Dorn lab module ReceiveHl7Results::receiveSingleResults that allows attackers to write arbitrary .hl7 files by injecting ../ sequences into the orderNumber field. Attackers controlling a compromised or impersonated lab API can create or overwrite .hl7 or .hl7.rejected files at writable locations with attacker-controlled HL7…",
+        "id": "CVE-2026-150679",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-12T17:19:29.507",
+        "publishedAt": "2026-12-12T17:19:29.347",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "OpenEMR before 8.6.0 contains a path traversal vulnerability in the Dorn lab module ReceiveHl7Results::receiveSingleResults that allows attackers to write…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150679"
       }
     ],
-    "low": 80,
-    "medium": 775,
-    "none": 0,
-    "unscored": 62
+    "low": 43,
+    "medium": 388,
+    "none": 2,
+    "unscored": 9
   },
   "snapshot": {
-    "cves": 2065,
-    "kevAdded": 1,
-    "knownExploited": 1,
+    "cves": 968,
+    "kevAdded": 0,
+    "knownExploited": 7,
     "projects": 18,
-    "releases": 0,
-    "techEntries": 59
+    "releases": 2,
+    "techEntries": 44
   },
   "sources": {
     "opensource": {
@@ -1141,7 +1169,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 0,
+        "inWindow": 2,
         "status": "partial",
         "total": 56
       }
@@ -1149,27 +1177,59 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 1,
-        "status": "success",
+        "inWindow": 0,
+        "status": "empty",
         "total": 1826
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2065,
+        "inWindow": 968,
         "status": "success",
-        "total": 2065
+        "total": 968
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 59,
+        "inWindow": 44,
         "status": "success",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-11T21:21:37+00:00",
+      "source": "Ars Technica",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-11T21:14:28+00:00",
+      "source": "The Register",
+      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-11T21:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites…",
+      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-11T19:31:02+00:00",
+      "source": "The Register",
+      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-11T18:20:00+00:00",
@@ -1257,38 +1317,6 @@
       "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-11T11:00:59+00:00",
-      "source": "Ars Technica",
-      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-      "title": "The passport data of world leaders was exposed by flaws in border systems",
-      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-11T10:15:00+00:00",
-      "source": "The Register",
-      "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
-      "title": "GAIA-X needs a product, a price, and a support desk. Fast",
-      "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-10T22:01:44+00:00",
-      "source": "GitHub Blog",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-10T21:02:53+00:00",
-      "source": "Ars Technica",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
     }
   ]
 }
