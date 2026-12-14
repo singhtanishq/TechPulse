@@ -1,0 +1,303 @@
+{
+  "coveredIstDay": "2026-12-13",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:09:45.003853+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 21,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 201325,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 10,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144021,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 3,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 139470,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 8,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128896,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 14,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 123669,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 70,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122650,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 31,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115956,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 31,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 105982,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 4,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99157,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 9,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 91318,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": []
+  },
+  "security": {
+    "kevRecent": [],
+    "latest": [
+      {
+        "cvss": 5.5,
+        "description": "A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file src/mcp_tinybird/run_sse.py of the component SSE Transport. Executing a ma",
+        "id": "CVE-2026-150741",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150741"
+      },
+      {
+        "cvss": 8.6,
+        "description": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based",
+        "id": "CVE-2026-150737",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
+      },
+      {
+        "cvss": 2.1,
+        "description": "A vulnerability was detected in pinpoint-apm pinpoint up to 3.1.1/4.0.1. The affected element is an unknown function of the file web-starter/src/main/resources/application.yml of the component pinpoin",
+        "id": "CVE-2026-150736",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150736"
+      },
+      {
+        "cvss": 5.5,
+        "description": "A security vulnerability has been detected in pinpoint-apm pinpoint up to 4.0.1. Impacted is an unknown function of the file web-starter/src/main/resources/application.yml of the component pinpoint-we",
+        "id": "CVE-2026-150735",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150735"
+      },
+      {
+        "cvss": 5.5,
+        "description": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file collector/src/main/resources/application.yml of the component Collector. Thi",
+        "id": "CVE-2026-150734",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150734"
+      },
+      {
+        "cvss": 7.7,
+        "description": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action. Such manipulation leads to null pointer de",
+        "id": "CVE-2026-150725",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150725"
+      },
+      {
+        "cvss": 6.5,
+        "description": "Missing authentication check in RegisterServer2 service of S2OPC Discovery Server allows an unauthenticated or foreign client to set the records of any server",
+        "id": "CVE-2026-144502",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144502"
+      },
+      {
+        "cvss": 5.5,
+        "description": "AMR audio codec crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
+        "id": "CVE-2026-133623",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133623"
+      },
+      {
+        "cvss": 5.5,
+        "description": "Exported PDU protocol dissector crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
+        "id": "CVE-2026-130448",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130448"
+      },
+      {
+        "cvss": 8.2,
+        "description": "An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller allows a remote, authenticated attacker to perform webhook task modification via improper API permis",
+        "id": "CVE-2026-126603",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126603"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 13,
+      "HIGH": 51,
+      "LOW": 42,
+      "MEDIUM": 75,
+      "NONE": 0,
+      "UNSCORED": 0
+    }
+  },
+  "snapshot": {
+    "cves": 181,
+    "kevAdded": 0,
+    "knownExploited": 0,
+    "projects": 18,
+    "releases": 0,
+    "techEntries": 19
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 0,
+      "status": "empty",
+      "total": 1826
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 0,
+      "status": "partial",
+      "total": 56
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 181,
+      "status": "success",
+      "total": 181
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 19,
+      "status": "success",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 8,
+      "tech": 11
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-11T21:21:37+00:00",
+        "source": "Ars Technica",
+        "title": "VMware now requires “entitlement-verified logins” to access support articles",
+        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+      },
+      {
+        "published_at": "2026-12-11T21:14:28+00:00",
+        "source": "The Register",
+        "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+      },
+      {
+        "published_at": "2026-12-11T21:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/"
+      },
+      {
+        "published_at": "2026-12-11T19:31:02+00:00",
+        "source": "The Register",
+        "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+        "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+      },
+      {
+        "published_at": "2026-12-11T18:20:00+00:00",
+        "source": "Google Cloud",
+        "title": "Practical steps to harden your cloud against machine-speed account takeover",
+        "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/"
+      },
+      {
+        "published_at": "2026-12-11T17:56:49+00:00",
+        "source": "The Register",
+        "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+        "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
+      },
+      {
+        "published_at": "2026-12-11T17:01:03+00:00",
+        "source": "Netflix",
+        "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+        "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+        "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+      },
+      {
+        "published_at": "2026-12-11T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+        "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 3,
+      "Cloudflare": 2,
+      "GitHub Blog": 1,
+      "Google Cloud": 6,
+      "Netflix": 1,
+      "The Register": 6
+    }
+  },
+  "window": {
+    "end": "2026-12-13T18:30:00+00:00",
+    "start": "2026-12-12T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

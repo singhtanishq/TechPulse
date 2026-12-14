@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 181,
+      "date": "2026-12-14",
+      "kevAdded": 0,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 19
+    },
+    {
       "cves": 968,
       "date": "2026-12-13",
       "kevAdded": 0,
@@ -794,16 +803,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-12",
-    "date": "2026-12-13",
-    "daysObserved": 88,
-    "generatedAt": "2026-12-13T07:42:06.994217+00:00",
-    "snapshots": 88,
+    "coveredDate": "2026-12-13",
+    "date": "2026-12-14",
+    "daysObserved": 89,
+    "generatedAt": "2026-12-14T08:09:45.003853+00:00",
+    "snapshots": 89,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 12,
+      "daily_growth": 21,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -811,11 +820,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201304,
+      "stars": 201325,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 13,
+      "daily_growth": 10,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -823,11 +832,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144011,
+      "stars": 144021,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 17,
+      "daily_growth": 3,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -835,11 +844,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139467,
+      "stars": 139470,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 18,
+      "daily_growth": 8,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -847,11 +856,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128888,
+      "stars": 128896,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 4,
+      "daily_growth": 14,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -859,11 +868,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123655,
+      "stars": 123669,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 46,
+      "daily_growth": 70,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -871,11 +880,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122580,
+      "stars": 122650,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 8,
+      "daily_growth": 31,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -883,11 +892,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115925,
+      "stars": 115956,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 19,
+      "daily_growth": 31,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -895,11 +904,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105951,
+      "stars": 105982,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 7,
+      "daily_growth": 4,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -907,11 +916,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99153,
+      "stars": 99157,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": -3,
+      "daily_growth": 9,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -919,243 +928,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91309,
+      "stars": 91318,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [
-    {
-      "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-12T04:27:21Z",
-      "repository": "openai/openai-python",
-      "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
-      "version": "v3.68.0"
-    },
-    {
-      "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-11T19:46:27Z",
-      "repository": "openai/openai-python",
-      "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
-      "version": "v3.67.0"
-    }
-  ],
+  "releases": [],
   "security": {
-    "critical": 88,
-    "high": 438,
+    "critical": 13,
+    "high": 51,
     "kevCatalogTotal": 1826,
     "latest": [
       {
-        "cvss_score": 8.7,
+        "cvss_score": 5.5,
         "cvss_version": "4.0",
-        "description": "WWBN AVideo before 29.1.0 contains an information exposure vulnerability that allows unauthenticated attackers to obtain stream keys and HLS URLs of password-protected live transmissions via plugin/Live/stats.json.php. Attackers can request stats.json.php, which skips the Live::checkIfPasswordIsGood() check, to retrieve RTMP stream keys and m3u8 playlist URLs and watch protected streams without…",
-        "id": "CVE-2026-88874",
+        "description": "A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file src/mcp_tinybird/run_sse.py of the component SSE Transport. Executing a manipulation can lead to missing authentication. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. This vulnerability only affects products that are no…",
+        "id": "CVE-2026-150741",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:32.017",
-        "publishedAt": "2026-09-10T14:17:15.593",
+        "lastModifiedAt": "2026-12-13T18:17:36.960",
+        "publishedAt": "2026-12-13T18:17:36.737",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file src/mcp_tinybird/run_sse.py of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150741"
+      },
+      {
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and may be used.",
+        "id": "CVE-2026-150737",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-13T18:17:36.707",
+        "publishedAt": "2026-12-13T18:17:35.610",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "WWBN AVideo before 29.1.0 contains an information exposure vulnerability that allows unauthenticated attackers to obtain stream keys and HLS URLs of…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88874"
+        "title": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
       },
       {
-        "cvss_score": 8.7,
+        "cvss_score": 2.1,
         "cvss_version": "4.0",
-        "description": "league/commonmark from 0.6.0 before 2.9.1 contains a denial of service vulnerability that allows unauthenticated attackers to exhaust CPU by triggering quadratic reference label normalization in CloseBracketParser::tryParseReference(). Attackers can submit Markdown with a short reference definition and tens of thousands of nested brackets on one line, consuming about 22 seconds of CPU per request.",
-        "id": "CVE-2026-86430",
+        "description": "A vulnerability was detected in pinpoint-apm pinpoint up to 3.1.1/4.0.1. The affected element is an unknown function of the file web-starter/src/main/resources/application.yml of the component pinpoint-web. Performing a manipulation results in information disclosure. It is possible to initiate the attack remotely. The exploit is now public and may be used. The pull request to fix this issue…",
+        "id": "CVE-2026-150736",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:31.800",
-        "publishedAt": "2026-09-07T13:20:42.320",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-13T17:18:13.497",
+        "publishedAt": "2026-12-13T17:18:13.277",
+        "severity": "LOW",
         "source": "NVD",
-        "title": "league/commonmark from 0.6.0 before 2.9.1 contains a denial of service vulnerability that allows unauthenticated attackers to exhaust CPU by triggering…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86430"
+        "title": "A vulnerability was detected in pinpoint-apm pinpoint up to 3.1.1/4.0.1. The affected element is an unknown function of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150736"
       },
       {
-        "cvss_score": 9.3,
+        "cvss_score": 5.5,
         "cvss_version": "4.0",
-        "description": "openIMIS before 2026-10 (openimis-be-report before 1.8.0) contains an unauthenticated code injection vulnerability in the reportbro/preview endpoint, which lacks authentication and permission checks. Attackers can submit report definitions with printIf expressions that reach os through the exposed datetime module to run OS commands as root, exposing database credentials and JWT signing keys.",
-        "id": "CVE-2026-82489",
+        "description": "A security vulnerability has been detected in pinpoint-apm pinpoint up to 4.0.1. Impacted is an unknown function of the file web-starter/src/main/resources/application.yml of the component pinpoint-web. Such manipulation leads to information exposure through error message. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
+        "id": "CVE-2026-150735",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:31.617",
-        "publishedAt": "2026-11-25T15:17:52.040",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "openIMIS before 2026-10 (openimis-be-report before 1.8.0) contains an unauthenticated code injection vulnerability in the reportbro/preview endpoint, which…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82489"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "Letta through 0.16.8 contains an insecure default configuration that allows unauthenticated attackers to access every REST API route because compose.yaml omits LETTA_SERVER_SECURE, so CheckPasswordMiddleware is never added. Remote attackers can call POST /v1/tools/run on port 8283 to execute Python code in the server container, abuse /v1/admin routes, and access all tenants' agents and data.",
-        "id": "CVE-2026-77936",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:31.420",
-        "publishedAt": "2026-10-20T01:17:20.107",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "Letta through 0.16.8 contains an insecure default configuration that allows unauthenticated attackers to access every REST API route because compose.yaml omits…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77936"
-      },
-      {
-        "cvss_score": 4.8,
-        "cvss_version": "4.0",
-        "description": "ssldump is a utility for capturing and decrypting SSL/TLS traffic. When it is used to decrypt traffic protected by an encrypted private key, the key's passphrase can be supplied on the command line with the -p option. Command-line arguments are readable by other local users through ordinary process-inspection interfaces such as ps and /proc/<pid>/cmdline on many systems. Consequently, a local…",
-        "id": "CVE-2026-150727",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:31.280",
-        "publishedAt": "2026-12-12T17:19:31.280",
+        "lastModifiedAt": "2026-12-13T17:18:13.237",
+        "publishedAt": "2026-12-13T17:18:13.027",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "ssldump is a utility for capturing and decrypting SSL/TLS traffic. When it is used to decrypt traffic protected by an encrypted private key, the key's…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150727"
+        "title": "A security vulnerability has been detected in pinpoint-apm pinpoint up to 4.0.1. Impacted is an unknown function of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150735"
       },
       {
-        "cvss_score": 5.1,
+        "cvss_score": 5.5,
         "cvss_version": "4.0",
-        "description": "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download URLs to anchor hrefs without scheme validation. Attackers who control a slide URL can set a javascript: URL that executes in the application's origin in Firefox when victims click Download, exposing DOM, non-HttpOnly…",
-        "id": "CVE-2026-150689",
+        "description": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file collector/src/main/resources/application.yml of the component Collector. This manipulation causes missing authentication. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The pull request to…",
+        "id": "CVE-2026-150734",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:31.090",
-        "publishedAt": "2026-12-12T17:19:31.090",
+        "lastModifiedAt": "2026-12-13T17:18:12.993",
+        "publishedAt": "2026-12-13T17:18:12.750",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150689"
-      },
-      {
-        "cvss_score": 5.1,
-        "cvss_version": "4.0",
-        "description": "Blinko before 1.8.9 contains a stored cross-site scripting vulnerability that allows authenticated users to upload HTML files via POST /api/file/upload that are served inline. Attackers can send the GET /api/file URL of a script-bearing HTML file to a victim, including a superadmin, to execute script in their Blinko session.",
-        "id": "CVE-2026-150688",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:31.050",
-        "publishedAt": "2026-12-12T17:19:30.890",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Blinko before 1.8.9 contains a stored cross-site scripting vulnerability that allows authenticated users to upload HTML files via POST /api/file/upload that…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150688"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "Blinko before 1.8.9 contains an unauthenticated server-side request forgery vulnerability in the public.linkPreview and public.testHttpProxy tRPC procedures that fetch caller-supplied URLs without destination restrictions. Attackers can supply internal, loopback, or cloud metadata URLs to make the server send requests, read page titles and descriptions, and probe internal services.",
-        "id": "CVE-2026-150687",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:30.857",
-        "publishedAt": "2026-12-12T17:19:30.690",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Blinko before 1.8.9 contains an unauthenticated server-side request forgery vulnerability in the public.linkPreview and public.testHttpProxy tRPC procedures…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150687"
+        "title": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150734"
       },
       {
         "cvss_score": 7.7,
         "cvss_version": "4.0",
-        "description": "Incus before 7.7.0 contains an improper certificate revocation vulnerability that allows revoked or removed client and cluster certificates to retain access through flawed CRL, trust store, and token handling. Attackers can use revoked certificates against non-bootstrap members or after ACME renewal, redeem expired add tokens, or reuse renamed member keys to regain cluster and instance access.",
-        "id": "CVE-2026-150685",
+        "description": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action. Such manipulation leads to null pointer dereference. The attack can be executed remotely. The exploit is publicly available and might be used.",
+        "id": "CVE-2026-150725",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:30.643",
-        "publishedAt": "2026-12-12T17:19:30.490",
+        "lastModifiedAt": "2026-12-13T17:18:12.720",
+        "publishedAt": "2026-12-13T17:18:12.480",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Incus before 7.7.0 contains an improper certificate revocation vulnerability that allows revoked or removed client and cluster certificates to retain access…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150685"
+        "title": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150725"
       },
       {
-        "cvss_score": 9.4,
-        "cvss_version": "4.0",
-        "description": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.",
-        "id": "CVE-2026-150684",
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "Missing authentication check in RegisterServer2 service of S2OPC Discovery Server allows an unauthenticated or foreign client to set the records of any server",
+        "id": "CVE-2026-144502",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:30.457",
-        "publishedAt": "2026-12-12T17:19:30.303",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-13T17:18:12.273",
+        "publishedAt": "2026-12-13T17:18:12.130",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684"
+        "title": "Missing authentication check in RegisterServer2 service of S2OPC Discovery Server allows an unauthenticated or foreign client to set the records of any server",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144502"
       },
       {
-        "cvss_score": 9.4,
-        "cvss_version": "4.0",
-        "description": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.",
-        "id": "CVE-2026-150683",
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "AMR audio codec crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
+        "id": "CVE-2026-133623",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:30.267",
-        "publishedAt": "2026-12-12T17:19:30.110",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-13T17:18:11.967",
+        "publishedAt": "2026-12-13T17:18:11.967",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683"
+        "title": "AMR audio codec crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133623"
       },
       {
-        "cvss_score": 9.0,
-        "cvss_version": "4.0",
-        "description": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a restricted TLS certificate can renew it through the trust API while another request is in flight, gaining full access to the server and host root.",
-        "id": "CVE-2026-150682",
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "Exported PDU protocol dissector crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
+        "id": "CVE-2026-130448",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:30.077",
-        "publishedAt": "2026-12-12T17:19:29.920",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-13T17:18:11.797",
+        "publishedAt": "2026-12-13T17:18:11.797",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150682"
+        "title": "Exported PDU protocol dissector crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130448"
       },
       {
-        "cvss_score": 9.0,
-        "cvss_version": "4.0",
-        "description": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race. Attackers can rename a profile away and back around a PUT/PATCH to store raw.lxc keys, running commands as root on the host or crashing the daemon.",
-        "id": "CVE-2026-150681",
+        "cvss_score": 8.2,
+        "cvss_version": "3.1",
+        "description": "An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller allows a remote, authenticated attacker to perform webhook task modification via improper API permissions validation.",
+        "id": "CVE-2026-126603",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:29.883",
-        "publishedAt": "2026-12-12T17:19:29.733",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150681"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comlink Telehealth module's moduleConfig.php that allows any authenticated user to overwrite telehealth configuration. Attackers can post a modified videoApiUri and registrationUri to redirect telehealth video sessions and capture the clinic's Comlink API credentials.",
-        "id": "CVE-2026-150680",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:29.697",
-        "publishedAt": "2026-12-12T17:19:29.547",
+        "lastModifiedAt": "2026-12-13T17:18:11.647",
+        "publishedAt": "2026-12-13T17:18:11.647",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comlink Telehealth module's moduleConfig.php that allows any authenticated user to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150680"
+        "title": "An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller allows a remote, authenticated attacker to perform webhook…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126603"
       },
       {
-        "cvss_score": 2.3,
-        "cvss_version": "4.0",
-        "description": "OpenEMR before 8.6.0 contains a path traversal vulnerability in the Dorn lab module ReceiveHl7Results::receiveSingleResults that allows attackers to write arbitrary .hl7 files by injecting ../ sequences into the orderNumber field. Attackers controlling a compromised or impersonated lab API can create or overwrite .hl7 or .hl7.rejected files at writable locations with attacker-controlled HL7…",
-        "id": "CVE-2026-150679",
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "A resource allocation without limits or throttling vulnerability in the API Login component of Crafty Controller allows a remote, unauthenticated attacker to perform denial of service via improper rate-limit enforcement.",
+        "id": "CVE-2026-126602",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-12T17:19:29.507",
-        "publishedAt": "2026-12-12T17:19:29.347",
-        "severity": "LOW",
+        "lastModifiedAt": "2026-12-13T17:18:11.483",
+        "publishedAt": "2026-12-13T17:18:11.483",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "OpenEMR before 8.6.0 contains a path traversal vulnerability in the Dorn lab module ReceiveHl7Results::receiveSingleResults that allows attackers to write…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150679"
+        "title": "A resource allocation without limits or throttling vulnerability in the API Login component of Crafty Controller allows a remote, unauthenticated attacker to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126602"
+      },
+      {
+        "cvss_score": 6.3,
+        "cvss_version": "3.1",
+        "description": "An insecure direct object reference vulnerability in the TOTP Controller component of Crafty Controller allows a remote, authenticated attacker to perform MFA factor removal via improper API permissions validation.",
+        "id": "CVE-2026-126600",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-13T17:18:11.330",
+        "publishedAt": "2026-12-13T17:18:11.330",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "An insecure direct object reference vulnerability in the TOTP Controller component of Crafty Controller allows a remote, authenticated attacker to perform MFA…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126600"
+      },
+      {
+        "cvss_score": 8.2,
+        "cvss_version": "3.1",
+        "description": "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated attacker to perform scheduled server task modification via improper API permissions validation.",
+        "id": "CVE-2026-114465",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-13T17:18:11.170",
+        "publishedAt": "2026-12-13T17:18:11.170",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated attacker to perform…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114465"
+      },
+      {
+        "cvss_score": 7.6,
+        "cvss_version": "3.1",
+        "description": "An insecure direct object reference vulnerability in the API Key Creation API endpoint of Crafty Controller allows a remote, authenticated attacker to perform privilege escalation via improper API permissions validation",
+        "id": "CVE-2026-112367",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-13T17:18:10.257",
+        "publishedAt": "2026-12-13T17:18:10.257",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "An insecure direct object reference vulnerability in the API Key Creation API endpoint of Crafty Controller allows a remote, authenticated attacker to perform…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112367"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as root.",
+        "id": "CVE-2026-151073",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-13T16:17:49.277",
+        "publishedAt": "2026-12-13T16:17:49.277",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
       }
     ],
-    "low": 43,
-    "medium": 388,
-    "none": 2,
-    "unscored": 9
+    "low": 42,
+    "medium": 75,
+    "none": 0,
+    "unscored": 0
   },
   "snapshot": {
-    "cves": 968,
+    "cves": 181,
     "kevAdded": 0,
-    "knownExploited": 7,
+    "knownExploited": 0,
     "projects": 18,
-    "releases": 2,
-    "techEntries": 44
+    "releases": 0,
+    "techEntries": 19
   },
   "sources": {
     "opensource": {
@@ -1169,7 +1159,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 2,
+        "inWindow": 0,
         "status": "partial",
         "total": 56
       }
@@ -1183,15 +1173,15 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 968,
+        "inWindow": 181,
         "status": "success",
-        "total": 968
+        "total": 181
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 44,
+        "inWindow": 19,
         "status": "success",
         "total": 231
       }
