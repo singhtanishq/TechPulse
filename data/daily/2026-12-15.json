@@ -1,0 +1,325 @@
+{
+  "coveredIstDay": "2026-12-14",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T14:19:34.572399+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": -1185,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200140,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 0,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144021,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": -1208,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138262,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": -1199,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 127697,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": -1186,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122483,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": -1158,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 121492,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 33,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 115989,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 21,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106003,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 9,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99166,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": -1189,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90129,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 1,
+      "other": 1,
+      "patch": 1
+    },
+    "recent": [
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-14T15:30:50Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+        "version": "v3.69.0"
+      },
+      {
+        "project": "vite",
+        "published_at": "2026-12-14T09:25:00Z",
+        "repository": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+        "version": "create-vite@9.4.1"
+      },
+      {
+        "project": "vite",
+        "published_at": "2026-12-14T09:20:44Z",
+        "repository": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+        "version": "v8.4.3"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [],
+    "latest": [
+      {
+        "cvss": 7.5,
+        "description": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-122278",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122278"
+      },
+      {
+        "cvss": 6.1,
+        "description": "Dell Inventory Collector Client, versions prior to 15.0.3, contains an XML Injection (aka Blind XPath Injection) vulnerability. An unauthenticated attacker with physical access could potentially explo",
+        "id": "CVE-2026-82173",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82173"
+      },
+      {
+        "cvss": null,
+        "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+        "id": "CVE-2026-77213",
+        "known_exploited": false,
+        "severity": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77213"
+      },
+      {
+        "cvss": 6.0,
+        "description": "Leantime prior to 3.10.2 contains an authorization bypass vulnerability in the file download endpoint that allows authenticated low-privileged users to download attachments belonging to clients they a",
+        "id": "CVE-2026-76643",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76643"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Missing Authorization vulnerability in VideoWhisper.com MicroPayments paid-membership allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects MicroPayments: from n/a",
+        "id": "CVE-2026-62119",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62119"
+      },
+      {
+        "cvss": 6.4,
+        "description": "A heap buffer overflow was found in QEMU's common virtio layer. The virtio_queue_set_num function accepts guest-supplied queue sizes larger than the originally allocated maximum without resizing the u",
+        "id": "CVE-2026-50626",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50626"
+      },
+      {
+        "cvss": 5.3,
+        "description": "A use-after-free was found in QEMU's virtio-rng frontend. When a virtio-rng device is hot-unplugged while a backend request is still pending, the unrealize path does not cancel the outstanding request",
+        "id": "CVE-2026-50624",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50624"
+      },
+      {
+        "cvss": 6.1,
+        "description": "A heap buffer overflow was found in QEMU's UEFI variable JSON import. The parse_hexstr function does not reject odd-length hex strings, causing a one-byte write past the allocated buffer when importin",
+        "id": "CVE-2026-48915",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48915"
+      },
+      {
+        "cvss": 6.4,
+        "description": "A use-after-free was found in QEMU's virtio-9p (VirtFS) implementation. The v9fs_co_readdir_many function dispatches directory reading to a worker thread without holding the rename lock, allowing a co",
+        "id": "CVE-2026-48004",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48004"
+      },
+      {
+        "cvss": 5.3,
+        "description": "An out-of-bounds read was found in QEMU's VNC server. The vnc_update_freq function uses incorrect loop bounds when iterating over the VNC statistics array, causing it to read one element past the end ",
+        "id": "CVE-2026-48003",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48003"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 52,
+      "HIGH": 246,
+      "LOW": 62,
+      "MEDIUM": 270,
+      "NONE": 0,
+      "UNSCORED": 230
+    }
+  },
+  "snapshot": {
+    "cves": 860,
+    "kevAdded": 0,
+    "knownExploited": 4,
+    "projects": 18,
+    "releases": 3,
+    "techEntries": 22
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 0,
+      "status": "empty",
+      "total": 1826
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 3,
+      "status": "partial",
+      "total": 56
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 860,
+      "status": "success",
+      "total": 860
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 22,
+      "status": "success",
+      "total": 230
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 10,
+      "tech": 12
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-14T18:10:00+00:00",
+        "source": "The Register",
+        "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+        "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490"
+      },
+      {
+        "published_at": "2026-12-14T17:16:25+00:00",
+        "source": "Cloudflare",
+        "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+        "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
+      },
+      {
+        "published_at": "2026-12-14T17:10:38+00:00",
+        "source": "The Register",
+        "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494"
+      },
+      {
+        "published_at": "2026-12-14T17:00:41+00:00",
+        "source": "Meta",
+        "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+        "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+      },
+      {
+        "published_at": "2026-12-14T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+        "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/"
+      },
+      {
+        "published_at": "2026-12-14T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+        "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/"
+      },
+      {
+        "published_at": "2026-12-14T16:59:59+00:00",
+        "source": "Meta",
+        "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+        "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/"
+      },
+      {
+        "published_at": "2026-12-14T16:34:00+00:00",
+        "source": "The Register",
+        "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+        "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424"
+      },
+      {
+        "published_at": "2026-12-14T16:30:02+00:00",
+        "source": "AWS",
+        "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+        "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/"
+      },
+      {
+        "published_at": "2026-12-14T14:31:00+00:00",
+        "source": "The Register",
+        "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+      }
+    ],
+    "sources": {
+      "AWS": 1,
+      "Ars Technica": 1,
+      "Cloudflare": 2,
+      "Google Cloud": 5,
+      "Meta": 2,
+      "The Register": 11
+    }
+  },
+  "window": {
+    "end": "2026-12-14T18:30:00+00:00",
+    "start": "2026-12-13T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

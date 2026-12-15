@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 860,
+      "date": "2026-12-15",
+      "kevAdded": 0,
+      "knownExploited": 4,
+      "projects": 18,
+      "releases": 3,
+      "techEntries": 22
+    },
+    {
       "cves": 181,
       "date": "2026-12-14",
       "kevAdded": 0,
@@ -803,16 +812,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-13",
-    "date": "2026-12-14",
-    "daysObserved": 89,
-    "generatedAt": "2026-12-14T08:09:45.003853+00:00",
-    "snapshots": 89,
+    "coveredDate": "2026-12-14",
+    "date": "2026-12-15",
+    "daysObserved": 90,
+    "generatedAt": "2026-12-15T14:19:34.572399+00:00",
+    "snapshots": 90,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 21,
+      "daily_growth": -1185,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -820,11 +829,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 201325,
+      "stars": 200140,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 10,
+      "daily_growth": 0,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -836,7 +845,7 @@
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 3,
+      "daily_growth": -1208,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -844,11 +853,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 139470,
+      "stars": 138262,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 8,
+      "daily_growth": -1199,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -856,11 +865,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128896,
+      "stars": 127697,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 14,
+      "daily_growth": -1186,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -868,11 +877,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 123669,
+      "stars": 122483,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 70,
+      "daily_growth": -1158,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -880,11 +889,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122650,
+      "stars": 121492,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 31,
+      "daily_growth": 33,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -892,11 +901,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 115956,
+      "stars": 115989,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 31,
+      "daily_growth": 21,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -904,11 +913,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 105982,
+      "stars": 106003,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 4,
+      "daily_growth": 9,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -916,11 +925,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99157,
+      "stars": 99166,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 9,
+      "daily_growth": -1189,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -928,224 +937,252 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 91318,
+      "stars": 90129,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-14T15:30:50Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+      "version": "v3.69.0"
+    },
+    {
+      "kind": "other",
+      "project": "vite",
+      "publishedAt": "2026-12-14T09:25:00Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+      "version": "create-vite@9.4.1"
+    },
+    {
+      "kind": "patch",
+      "project": "vite",
+      "publishedAt": "2026-12-14T09:20:44Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+      "version": "v8.4.3"
+    }
+  ],
   "security": {
-    "critical": 13,
-    "high": 51,
+    "critical": 52,
+    "high": 246,
     "kevCatalogTotal": 1826,
     "latest": [
       {
-        "cvss_score": 5.5,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file src/mcp_tinybird/run_sse.py of the component SSE Transport. Executing a manipulation can lead to missing authentication. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. This vulnerability only affects products that are no…",
-        "id": "CVE-2026-150741",
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-122278",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T18:17:36.960",
-        "publishedAt": "2026-12-13T18:17:36.737",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file src/mcp_tinybird/run_sse.py of…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150741"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "4.0",
-        "description": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and may be used.",
-        "id": "CVE-2026-150737",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T18:17:36.707",
-        "publishedAt": "2026-12-13T18:17:35.610",
+        "lastModifiedAt": "2026-12-14T18:27:26.963",
+        "publishedAt": "2026-12-08T18:18:58.573",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
+        "title": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122278"
       },
       {
-        "cvss_score": 2.1,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was detected in pinpoint-apm pinpoint up to 3.1.1/4.0.1. The affected element is an unknown function of the file web-starter/src/main/resources/application.yml of the component pinpoint-web. Performing a manipulation results in information disclosure. It is possible to initiate the attack remotely. The exploit is now public and may be used. The pull request to fix this issue…",
-        "id": "CVE-2026-150736",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:13.497",
-        "publishedAt": "2026-12-13T17:18:13.277",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A vulnerability was detected in pinpoint-apm pinpoint up to 3.1.1/4.0.1. The affected element is an unknown function of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150736"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "4.0",
-        "description": "A security vulnerability has been detected in pinpoint-apm pinpoint up to 4.0.1. Impacted is an unknown function of the file web-starter/src/main/resources/application.yml of the component pinpoint-web. Such manipulation leads to information exposure through error message. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
-        "id": "CVE-2026-150735",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:13.237",
-        "publishedAt": "2026-12-13T17:18:13.027",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A security vulnerability has been detected in pinpoint-apm pinpoint up to 4.0.1. Impacted is an unknown function of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150735"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "4.0",
-        "description": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file collector/src/main/resources/application.yml of the component Collector. This manipulation causes missing authentication. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The pull request to…",
-        "id": "CVE-2026-150734",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:12.993",
-        "publishedAt": "2026-12-13T17:18:12.750",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150734"
-      },
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action. Such manipulation leads to null pointer dereference. The attack can be executed remotely. The exploit is publicly available and might be used.",
-        "id": "CVE-2026-150725",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:12.720",
-        "publishedAt": "2026-12-13T17:18:12.480",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150725"
-      },
-      {
-        "cvss_score": 6.5,
+        "cvss_score": 6.1,
         "cvss_version": "3.1",
-        "description": "Missing authentication check in RegisterServer2 service of S2OPC Discovery Server allows an unauthenticated or foreign client to set the records of any server",
-        "id": "CVE-2026-144502",
+        "description": "Dell Inventory Collector Client, versions prior to 15.0.3, contains an XML Injection (aka Blind XPath Injection) vulnerability. An unauthenticated attacker with physical access could potentially exploit this vulnerability, leading to Information tampering and Information disclosure.",
+        "id": "CVE-2026-82173",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:12.273",
-        "publishedAt": "2026-12-13T17:18:12.130",
+        "lastModifiedAt": "2026-12-14T18:20:17.877",
+        "publishedAt": "2026-12-14T18:20:17.877",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Missing authentication check in RegisterServer2 service of S2OPC Discovery Server allows an unauthenticated or foreign client to set the records of any server",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144502"
+        "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains an XML Injection (aka Blind XPath Injection) vulnerability. An unauthenticated attacker…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82173"
       },
       {
-        "cvss_score": 5.5,
-        "cvss_version": "3.1",
-        "description": "AMR audio codec crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
-        "id": "CVE-2026-133623",
+        "cvss_score": null,
+        "cvss_version": null,
+        "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+        "id": "CVE-2026-77213",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:11.967",
-        "publishedAt": "2026-12-13T17:18:11.967",
+        "lastModifiedAt": "2026-12-14T18:20:17.780",
+        "publishedAt": "2026-12-14T18:20:17.780",
+        "severity": null,
+        "source": "NVD",
+        "title": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77213"
+      },
+      {
+        "cvss_score": 6.0,
+        "cvss_version": "4.0",
+        "description": "Leantime prior to 3.10.2 contains an authorization bypass vulnerability in the file download endpoint that allows authenticated low-privileged users to download attachments belonging to clients they are not permitted to view. Files::getFileForUser() authorizes project-scoped and owner-restricted file modules but applies no check to files stored under the 'client' module, so a request to GET…",
+        "id": "CVE-2026-76643",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:17.747",
+        "publishedAt": "2026-12-14T18:20:17.560",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "AMR audio codec crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133623"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "3.1",
-        "description": "Exported PDU protocol dissector crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
-        "id": "CVE-2026-130448",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:11.797",
-        "publishedAt": "2026-12-13T17:18:11.797",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Exported PDU protocol dissector crash in 4.6.0 to 4.6.9 and 4.4.0 to 4.4.19 allows denial of service",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130448"
-      },
-      {
-        "cvss_score": 8.2,
-        "cvss_version": "3.1",
-        "description": "An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller allows a remote, authenticated attacker to perform webhook task modification via improper API permissions validation.",
-        "id": "CVE-2026-126603",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:11.647",
-        "publishedAt": "2026-12-13T17:18:11.647",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller allows a remote, authenticated attacker to perform webhook…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126603"
+        "title": "Leantime prior to 3.10.2 contains an authorization bypass vulnerability in the file download endpoint that allows authenticated low-privileged users to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76643"
       },
       {
         "cvss_score": 5.3,
         "cvss_version": "3.1",
-        "description": "A resource allocation without limits or throttling vulnerability in the API Login component of Crafty Controller allows a remote, unauthenticated attacker to perform denial of service via improper rate-limit enforcement.",
-        "id": "CVE-2026-126602",
+        "description": "Missing Authorization vulnerability in VideoWhisper.com MicroPayments paid-membership allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects MicroPayments: from n/a before 3.2.14.",
+        "id": "CVE-2026-62119",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:11.483",
-        "publishedAt": "2026-12-13T17:18:11.483",
+        "lastModifiedAt": "2026-12-14T18:20:17.380",
+        "publishedAt": "2026-12-13T02:18:15.420",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A resource allocation without limits or throttling vulnerability in the API Login component of Crafty Controller allows a remote, unauthenticated attacker to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126602"
+        "title": "Missing Authorization vulnerability in VideoWhisper.com MicroPayments paid-membership allows Exploiting Incorrectly Configured Access Control Security…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62119"
       },
       {
-        "cvss_score": 6.3,
+        "cvss_score": 6.4,
         "cvss_version": "3.1",
-        "description": "An insecure direct object reference vulnerability in the TOTP Controller component of Crafty Controller allows a remote, authenticated attacker to perform MFA factor removal via improper API permissions validation.",
-        "id": "CVE-2026-126600",
+        "description": "A heap buffer overflow was found in QEMU's common virtio layer. The virtio_queue_set_num function accepts guest-supplied queue sizes larger than the originally allocated maximum without resizing the used_elems array. With packed virtqueues or VIRTIO_F_IN_ORDER enabled, a guest can trigger out-of-bounds writes past the used_elems allocation. A malicious guest could exploit this flaw to crash the…",
+        "id": "CVE-2026-50626",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:11.330",
-        "publishedAt": "2026-12-13T17:18:11.330",
+        "lastModifiedAt": "2026-12-14T18:20:17.333",
+        "publishedAt": "2026-12-14T18:20:17.173",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "An insecure direct object reference vulnerability in the TOTP Controller component of Crafty Controller allows a remote, authenticated attacker to perform MFA…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126600"
+        "title": "A heap buffer overflow was found in QEMU's common virtio layer. The virtio_queue_set_num function accepts guest-supplied queue sizes larger than the originally…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50626"
       },
       {
-        "cvss_score": 8.2,
+        "cvss_score": 5.3,
         "cvss_version": "3.1",
-        "description": "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated attacker to perform scheduled server task modification via improper API permissions validation.",
-        "id": "CVE-2026-114465",
+        "description": "A use-after-free was found in QEMU's virtio-rng frontend. When a virtio-rng device is hot-unplugged while a backend request is still pending, the unrealize path does not cancel the outstanding request. When the backend later completes, it invokes the saved callback with a pointer to the already-freed frontend object. A management action (device hot-unplug) while a pending entropy request exists…",
+        "id": "CVE-2026-50624",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:11.170",
-        "publishedAt": "2026-12-13T17:18:11.170",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-14T18:20:16.913",
+        "publishedAt": "2026-12-14T18:20:16.720",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated attacker to perform…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114465"
+        "title": "A use-after-free was found in QEMU's virtio-rng frontend. When a virtio-rng device is hot-unplugged while a backend request is still pending, the unrealize…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50624"
+      },
+      {
+        "cvss_score": 6.1,
+        "cvss_version": "3.1",
+        "description": "A heap buffer overflow was found in QEMU's UEFI variable JSON import. The parse_hexstr function does not reject odd-length hex strings, causing a one-byte write past the allocated buffer when importing a crafted varstore JSON file. An attacker who can supply a crafted JSON varstore file to QEMU could exploit this flaw to cause a denial of service or limited heap corruption.",
+        "id": "CVE-2026-48915",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:16.667",
+        "publishedAt": "2026-12-14T18:20:16.500",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A heap buffer overflow was found in QEMU's UEFI variable JSON import. The parse_hexstr function does not reject odd-length hex strings, causing a one-byte…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48915"
+      },
+      {
+        "cvss_score": 6.4,
+        "cvss_version": "3.1",
+        "description": "A use-after-free was found in QEMU's virtio-9p (VirtFS) implementation. The v9fs_co_readdir_many function dispatches directory reading to a worker thread without holding the rename lock, allowing a concurrent rename operation to free and reassign the path buffer while the worker is still using it. A malicious guest could exploit this flaw to cause a denial of service or potentially disclose host…",
+        "id": "CVE-2026-48004",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:16.453",
+        "publishedAt": "2026-12-14T18:20:16.180",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A use-after-free was found in QEMU's virtio-9p (VirtFS) implementation. The v9fs_co_readdir_many function dispatches directory reading to a worker thread…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48004"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "An out-of-bounds read was found in QEMU's VNC server. The vnc_update_freq function uses incorrect loop bounds when iterating over the VNC statistics array, causing it to read one element past the end of the array when processing a full-width framebuffer update with Tight/JPEG encoding. A remote VNC client could exploit this flaw to cause a denial of service.",
+        "id": "CVE-2026-48003",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:16.090",
+        "publishedAt": "2026-12-14T18:20:15.870",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "An out-of-bounds read was found in QEMU's VNC server. The vnc_update_freq function uses incorrect loop bounds when iterating over the VNC statistics array…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48003"
+      },
+      {
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "A heap out-of-bounds write vulnerability was found in QEMU. When the VNC server's lossy adaptive refresh is enabled and the display height is not a multiple of 64 pixels, the vnc_refresh_lossy_rect() function writes past the end of the VncState dirty bitmap array, leading to a denial of service (QEMU process crash).",
+        "id": "CVE-2026-48002",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:15.680",
+        "publishedAt": "2026-12-14T13:17:55.613",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A heap out-of-bounds write vulnerability was found in QEMU. When the VNC server's lossy adaptive refresh is enabled and the display height is not a multiple of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48002"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Input Validation, Authorization Bypass Through User-Controlled Key vulnerability in Apache Camel ElasticSearch Rest Client.\n\nThe camel-elasticsearch-rest-client component reads several Exchange headers to control its behaviour - SEARCH_QUERY (an advanced query body), OPERATION (which Elasticsearch operation to run), INDEX_NAME, INDEX_SETTINGS and ID. The string values of these header…",
+        "id": "CVE-2026-46453",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:15.420",
+        "publishedAt": "2026-07-06T09:16:36.317",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Input Validation, Authorization Bypass Through User-Controlled Key vulnerability in Apache Camel ElasticSearch Rest Client.\n\nThe…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46453"
+      },
+      {
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Apache ActiveMQ, Apache ActiveMQ Web.\n\nAn authenticated attacker can show malicious content when browsing queues in the web console by overriding the content type to be HTML (instead of XML) and by injecting HTML into a JMS selector field.\n\n\n\n\n\nThis issue affects Apache ActiveMQ: before 5.19.6, from…",
+        "id": "CVE-2026-41043",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-14T18:20:15.097",
+        "publishedAt": "2026-04-24T11:16:22.670",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Apache ActiveMQ, Apache ActiveMQ Web.\n\nAn authenticated attacker…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
       },
       {
         "cvss_score": 7.6,
         "cvss_version": "3.1",
-        "description": "An insecure direct object reference vulnerability in the API Key Creation API endpoint of Crafty Controller allows a remote, authenticated attacker to perform privilege escalation via improper API permissions validation",
-        "id": "CVE-2026-112367",
+        "description": "Type confusion between a scalar string and an array in S2OPC index range write service allows an authorized client to corrupt the memory of the server",
+        "id": "CVE-2026-151688",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T17:18:10.257",
-        "publishedAt": "2026-12-13T17:18:10.257",
+        "lastModifiedAt": "2026-12-14T18:20:14.840",
+        "publishedAt": "2026-12-14T18:20:14.680",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "An insecure direct object reference vulnerability in the API Key Creation API endpoint of Crafty Controller allows a remote, authenticated attacker to perform…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112367"
+        "title": "Type confusion between a scalar string and an array in S2OPC index range write service allows an authorized client to corrupt the memory of the server",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151688"
       },
       {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as root.",
-        "id": "CVE-2026-151073",
+        "cvss_score": 9.1,
+        "cvss_version": "3.1",
+        "description": "Source review identified potential custom-host authorization bypass in Automation Orchestrator Operator. A tenant-controlled ingress hostname is copied into a Route created with the operator's broader custom-host authority. A separate status field publishes digests derived from Secret data, which may provide limited information about low-entropy values.",
+        "id": "CVE-2026-151682",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-13T16:17:49.277",
-        "publishedAt": "2026-12-13T16:17:49.277",
+        "lastModifiedAt": "2026-12-14T18:20:14.647",
+        "publishedAt": "2026-12-14T18:20:14.503",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
+        "title": "Source review identified potential custom-host authorization bypass in Automation Orchestrator Operator. A tenant-controlled ingress hostname is copied into a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151682"
       }
     ],
-    "low": 42,
-    "medium": 75,
+    "low": 62,
+    "medium": 270,
     "none": 0,
-    "unscored": 0
+    "unscored": 230
   },
   "snapshot": {
-    "cves": 181,
+    "cves": 860,
     "kevAdded": 0,
-    "knownExploited": 0,
+    "knownExploited": 4,
     "projects": 18,
-    "releases": 0,
-    "techEntries": 19
+    "releases": 3,
+    "techEntries": 22
   },
   "sources": {
     "opensource": {
@@ -1159,7 +1196,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 0,
+        "inWindow": 3,
         "status": "partial",
         "total": 56
       }
@@ -1173,140 +1210,140 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 181,
+        "inWindow": 860,
         "status": "success",
-        "total": 181
+        "total": 860
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 19,
+        "inWindow": 22,
         "status": "success",
-        "total": 231
+        "total": 230
       }
     }
   },
   "technology": [
     {
       "category": "tech",
-      "publishedAt": "2026-12-11T21:21:37+00:00",
-      "source": "Ars Technica",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-11T21:14:28+00:00",
+      "publishedAt": "2026-12-14T18:10:00+00:00",
       "source": "The Register",
-      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
+      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-11T21:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites…",
-      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-11T19:31:02+00:00",
-      "source": "The Register",
-      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T18:20:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise…",
-      "title": "Practical steps to harden your cloud against machine-speed account takeover",
-      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-11T17:56:49+00:00",
-      "source": "The Register",
-      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
-      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T17:01:03+00:00",
-      "source": "Netflix",
-      "summary": "",
-      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage. Closing that visibility…",
-      "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
-      "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a…",
-      "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
-      "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different…",
-      "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
-      "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-11T15:59:41+00:00",
+      "publishedAt": "2026-12-14T17:16:25+00:00",
       "source": "Cloudflare",
-      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "url": "https://blog.cloudflare.com/pq-your-domain/"
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-11T15:48:14+00:00",
+      "publishedAt": "2026-12-14T17:10:38+00:00",
       "source": "The Register",
-      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-11T14:01:00+00:00",
-      "source": "The Register",
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
+      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
+      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-11T14:00:00+00:00",
+      "publishedAt": "2026-12-14T17:00:41+00:00",
+      "source": "Meta",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input…",
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist. Currently, Cloud NAT handles…",
+      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they commit state. Both changes are on by default for Streaming Engine pipelines, so…",
+      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T16:59:59+00:00",
+      "source": "Meta",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration…",
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-14T16:34:00+00:00",
+      "source": "The Register",
+      "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
+      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T16:30:02+00:00",
+      "source": "AWS",
+      "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-14T14:31:00+00:00",
+      "source": "The Register",
+      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T14:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation…",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T14:00:00+00:00",
       "source": "Cloudflare",
-      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-14T13:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "When a human analyst opens a dashboard that’s running with a 30-second cache and spots a stale number, it can be a minor annoyance. But experience or intuition usually clocks the mismatch, and they just hit refresh and move on with their work. When an autonomous enterprise agent…",
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-14T12:34:00+00:00",
+      "source": "The Register",
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-14T11:33:00+00:00",
+      "source": "The Register",
+      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
+      "title": "Remember Gumtree? Time to change that password",
+      "url": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351"
     }
   ]
 }
