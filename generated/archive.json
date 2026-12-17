@@ -1,6 +1,253 @@
 {
   "archive": [
     {
+      "date": "2026-12-17",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 17,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 200184,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 9,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 144051,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 14,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 138304,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": 14,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 127733,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 10,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 122517,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 29,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 121587,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 22,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 116048,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 22,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 106051,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 15,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99200,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 12,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 90153,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 5,
+          "other": 0,
+          "patch": 1
+        },
+        "recent": [
+          {
+            "project": "anthropic-sdk-python",
+            "published_at": "2026-12-16T16:42:17Z",
+            "repository": "anthropics/anthropic-sdk-python",
+            "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+            "version": "v2.22.0"
+          },
+          {
+            "project": "kubernetes",
+            "published_at": "2026-12-16T16:26:03Z",
+            "repository": "kubernetes/kubernetes",
+            "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+            "version": "v1.38.0"
+          },
+          {
+            "project": "framework",
+            "published_at": "2026-12-16T15:04:11Z",
+            "repository": "laravel/framework",
+            "url": "https://github.com/laravel/framework/releases/tag/v13.48.0",
+            "version": "v13.48.0"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-16T06:52:09Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+            "version": "v3.71.0"
+          },
+          {
+            "project": "openai-python",
+            "published_at": "2026-12-16T01:52:35Z",
+            "repository": "openai/openai-python",
+            "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+            "version": "v3.70.0"
+          },
+          {
+            "project": "next.js",
+            "published_at": "2026-12-15T21:23:41Z",
+            "repository": "vercel/next.js",
+            "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+            "version": "v16.5.2"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 183,
+          "HIGH": 712,
+          "LOW": 114,
+          "MEDIUM": 599,
+          "NONE": 0,
+          "UNSCORED": 393
+        }
+      },
+      "snapshot": {
+        "cves": 2001,
+        "kevAdded": 22,
+        "knownExploited": 3,
+        "projects": 18,
+        "releases": 6,
+        "techEntries": 59
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 22,
+          "status": "success",
+          "total": 1850
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 6,
+          "status": "partial",
+          "total": 58
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 2001,
+          "status": "success",
+          "total": 2001
+        },
+        "rss": {
+          "failures": 0,
+          "inWindow": 59,
+          "status": "success",
+          "total": 230
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 27,
+          "tech": 32
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-16T18:26:52+00:00",
+            "source": "The Register",
+            "title": "Critical Fortinet authentication bypass flaw under attack",
+            "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+          },
+          {
+            "published_at": "2026-12-16T17:31:44+00:00",
+            "source": "GitHub Blog",
+            "title": "How to use evals to make GitHub Copilot more effective",
+            "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+          },
+          {
+            "published_at": "2026-12-16T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Which ADK runtime control to choose and when",
+            "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/"
+          },
+          {
+            "published_at": "2026-12-16T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+            "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/"
+          },
+          {
+            "published_at": "2026-12-16T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+            "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/"
+          },
+          {
+            "published_at": "2026-12-16T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "The best of Cyber Defense Summit 2026, now on demand",
+            "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/"
+          },
+          {
+            "published_at": "2026-12-16T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+            "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/"
+          },
+          {
+            "published_at": "2026-12-16T17:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+            "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/"
+          },
+          {
+            "published_at": "2026-12-16T15:00:00+00:00",
+            "source": "Google Cloud",
+            "title": "Accelerating research and scientific discovery in the agentic era",
+            "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/"
+          },
+          {
+            "published_at": "2026-12-16T14:01:07+00:00",
+            "source": "Cloudflare",
+            "title": "A year in milliseconds: 2026 Radar Year in Review",
+            "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-16",
       "opensource": {
         "topProjects": [
@@ -20115,8 +20362,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T08:46:54.493523+00:00",
-    "totalSnapshots": 91,
+    "generatedAt": "2026-12-17T00:31:13.015164+00:00",
+    "totalSnapshots": 92,
     "warnings": []
   }
 }

@@ -1,0 +1,384 @@
+{
+  "coveredIstDay": "2026-12-16",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T00:31:13.015164+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 17,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200184,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 9,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144051,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 14,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138304,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 14,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 127733,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 10,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122517,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 29,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 121587,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 22,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116048,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 22,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106051,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 15,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99200,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 12,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90153,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 5,
+      "other": 0,
+      "patch": 1
+    },
+    "recent": [
+      {
+        "project": "anthropic-sdk-python",
+        "published_at": "2026-12-16T16:42:17Z",
+        "repository": "anthropics/anthropic-sdk-python",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+        "version": "v2.22.0"
+      },
+      {
+        "project": "kubernetes",
+        "published_at": "2026-12-16T16:26:03Z",
+        "repository": "kubernetes/kubernetes",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+        "version": "v1.38.0"
+      },
+      {
+        "project": "framework",
+        "published_at": "2026-12-16T15:04:11Z",
+        "repository": "laravel/framework",
+        "url": "https://github.com/laravel/framework/releases/tag/v13.48.0",
+        "version": "v13.48.0"
+      },
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-16T06:52:09Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+        "version": "v3.71.0"
+      },
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-16T01:52:35Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+        "version": "v3.70.0"
+      },
+      {
+        "project": "next.js",
+        "published_at": "2026-12-15T21:23:41Z",
+        "repository": "vercel/next.js",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+        "version": "v16.5.2"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-86934",
+        "date_added": "2026-12-16",
+        "product": "FileMaker Server",
+        "vendor_project": "Claris",
+        "vulnerability_name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-58073",
+        "date_added": "2026-12-16",
+        "product": "Service Provider Console",
+        "vendor_project": "Veeam",
+        "vulnerability_name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-58072",
+        "date_added": "2026-12-16",
+        "product": "Service Provider Console",
+        "vendor_project": "Veeam",
+        "vulnerability_name": "Veeam Service Provider Console Path Traversal Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-41225",
+        "date_added": "2026-12-16",
+        "product": "BIG-IP",
+        "vendor_project": "F5",
+        "vulnerability_name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-145705",
+        "date_added": "2026-12-16",
+        "product": "Windows",
+        "vendor_project": "Microsoft",
+        "vulnerability_name": "Microsoft Windows Out-of-bounds Read Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 8.8,
+        "description": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User intera",
+        "id": "CVE-2026-79062",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79062"
+      },
+      {
+        "cvss": 8.2,
+        "description": "A flaw was found in libgnutls. A remote attacker, by sending an extremely short premaster secret during an RSA key exchange to a server using an RSA key backed by a PKCS#11 token, could trigger a shor",
+        "id": "CVE-2026-5260",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5260"
+      },
+      {
+        "cvss": 8.2,
+        "description": "A flaw was found in gnutls. When validating certificates, an oversized Subject Alternative Name (SAN) could cause the validation process to incorrectly fall back to checking the Common Name (CN) field",
+        "id": "CVE-2026-42013",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42013"
+      },
+      {
+        "cvss": 7.1,
+        "description": "A flaw was found in gnutls. A remote attacker could exploit this vulnerability by presenting a specially crafted certificate that contains Uniform Resource Identifier (URI) or Service (SRV) Subject Al",
+        "id": "CVE-2026-42012",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42012"
+      },
+      {
+        "cvss": 7.4,
+        "description": "A flaw was found in gnutls. This vulnerability occurs because permitted name constraints were incorrectly ignored when previous Certificate Authorities (CAs) only had excluded name constraints. A remo",
+        "id": "CVE-2026-42011",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42011"
+      },
+      {
+        "cvss": 7.5,
+        "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and inclu",
+        "id": "CVE-2026-16795",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16795"
+      },
+      {
+        "cvss": 9.4,
+        "description": "A flaw was found in the Konnectivity proxy-server configuration for hosted control planes. The agent-facing listener was started without --cluster-ca-cert (and without token-based agent authentication",
+        "id": "CVE-2026-16242",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16242"
+      },
+      {
+        "cvss": 8.6,
+        "description": "nopCommerce 4.70.0 through 5.00.2 contains an incorrect authorization vulnerability in ImportManager.ImportCustomersFromXlsxAsync that allows staff users with customer import rights to modify administ",
+        "id": "CVE-2026-154389",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154389"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Veniqa through 2.0 contains an authorization bypass vulnerability in the deleteAddress function of userService.js that allows authenticated shoppers to delete other users' addresses by supplying arbit",
+        "id": "CVE-2026-154386",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154386"
+      },
+      {
+        "cvss": 8.7,
+        "description": "Buildbot through 4.4.0rc1 contains an improper removal of sensitive information vulnerability that allows users with build read access to retrieve plaintext secrets from build properties. Attackers, i",
+        "id": "CVE-2026-154385",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154385"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 183,
+      "HIGH": 712,
+      "LOW": 114,
+      "MEDIUM": 599,
+      "NONE": 0,
+      "UNSCORED": 393
+    }
+  },
+  "snapshot": {
+    "cves": 2001,
+    "kevAdded": 22,
+    "knownExploited": 3,
+    "projects": 18,
+    "releases": 6,
+    "techEntries": 59
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 22,
+      "status": "success",
+      "total": 1850
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 6,
+      "status": "partial",
+      "total": 58
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2001,
+      "status": "success",
+      "total": 2001
+    },
+    "rss": {
+      "failures": 0,
+      "inWindow": 59,
+      "status": "success",
+      "total": 230
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 27,
+      "tech": 32
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-16T18:26:52+00:00",
+        "source": "The Register",
+        "title": "Critical Fortinet authentication bypass flaw under attack",
+        "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+      },
+      {
+        "published_at": "2026-12-16T17:31:44+00:00",
+        "source": "GitHub Blog",
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      },
+      {
+        "published_at": "2026-12-16T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Which ADK runtime control to choose and when",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/"
+      },
+      {
+        "published_at": "2026-12-16T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/"
+      },
+      {
+        "published_at": "2026-12-16T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/"
+      },
+      {
+        "published_at": "2026-12-16T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "The best of Cyber Defense Summit 2026, now on demand",
+        "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/"
+      },
+      {
+        "published_at": "2026-12-16T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+        "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/"
+      },
+      {
+        "published_at": "2026-12-16T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+        "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/"
+      },
+      {
+        "published_at": "2026-12-16T15:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Accelerating research and scientific discovery in the agentic era",
+        "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/"
+      },
+      {
+        "published_at": "2026-12-16T14:01:07+00:00",
+        "source": "Cloudflare",
+        "title": "A year in milliseconds: 2026 Radar Year in Review",
+        "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+      }
+    ],
+    "sources": {
+      "AWS": 1,
+      "Ars Technica": 1,
+      "Cloudflare": 5,
+      "GitHub Blog": 2,
+      "Google Cloud": 19,
+      "Meta": 2,
+      "Netflix": 2,
+      "The Register": 27
+    }
+  },
+  "window": {
+    "end": "2026-12-16T18:30:00+00:00",
+    "start": "2026-12-15T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

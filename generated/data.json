@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 2001,
+      "date": "2026-12-17",
+      "kevAdded": 22,
+      "knownExploited": 3,
+      "projects": 18,
+      "releases": 6,
+      "techEntries": 59
+    },
+    {
       "cves": 2038,
       "date": "2026-12-16",
       "kevAdded": 2,
@@ -821,16 +830,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-15",
-    "date": "2026-12-16",
-    "daysObserved": 91,
-    "generatedAt": "2026-12-16T08:46:54.493523+00:00",
-    "snapshots": 91,
+    "coveredDate": "2026-12-16",
+    "date": "2026-12-17",
+    "daysObserved": 92,
+    "generatedAt": "2026-12-17T00:31:13.015164+00:00",
+    "snapshots": 92,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 27,
+      "daily_growth": 17,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -838,11 +847,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200167,
+      "stars": 200184,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 21,
+      "daily_growth": 9,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -850,11 +859,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144042,
+      "stars": 144051,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 28,
+      "daily_growth": 14,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -862,11 +871,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138290,
+      "stars": 138304,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 22,
+      "daily_growth": 14,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -874,11 +883,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127719,
+      "stars": 127733,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 24,
+      "daily_growth": 10,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -886,11 +895,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122507,
+      "stars": 122517,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 66,
+      "daily_growth": 29,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -898,11 +907,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 121558,
+      "stars": 121587,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 37,
+      "daily_growth": 22,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -910,11 +919,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116026,
+      "stars": 116048,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 26,
+      "daily_growth": 22,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -922,11 +931,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106029,
+      "stars": 106051,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 19,
+      "daily_growth": 15,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -934,7 +943,7 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99185,
+      "stars": 99200,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
@@ -946,261 +955,279 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90141,
+      "stars": 90153,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
       "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-15T14:00:24Z",
-      "repository": "laravel/framework",
+      "project": "anthropic-sdk-python",
+      "publishedAt": "2026-12-16T16:42:17Z",
+      "repository": "anthropics/anthropic-sdk-python",
       "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v13.47.0",
-      "version": "v13.47.0"
-    },
-    {
-      "kind": "patch",
-      "project": "vite",
-      "publishedAt": "2026-12-15T11:26:29Z",
-      "repository": "vitejs/vite",
-      "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-      "version": "v8.4.4"
-    },
-    {
-      "kind": "patch",
-      "project": "openai-python",
-      "publishedAt": "2026-12-14T22:08:00Z",
-      "repository": "openai/openai-python",
-      "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
-      "version": "v3.69.1"
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "version": "v2.22.0"
     },
     {
       "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-14T20:12:18Z",
-      "repository": "anthropics/anthropic-sdk-python",
+      "project": "kubernetes",
+      "publishedAt": "2026-12-16T16:26:03Z",
+      "repository": "kubernetes/kubernetes",
       "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-      "version": "v2.21.0"
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+      "version": "v1.38.0"
+    },
+    {
+      "kind": "minor",
+      "project": "framework",
+      "publishedAt": "2026-12-16T15:04:11Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.48.0",
+      "version": "v13.48.0"
+    },
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-16T06:52:09Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+      "version": "v3.71.0"
+    },
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-16T01:52:35Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+      "version": "v3.70.0"
+    },
+    {
+      "kind": "patch",
+      "project": "next.js",
+      "publishedAt": "2026-12-15T21:23:41Z",
+      "repository": "vercel/next.js",
+      "source": "GitHub",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "version": "v16.5.2"
     }
   ],
   "security": {
-    "critical": 163,
-    "high": 704,
-    "kevCatalogTotal": 1828,
+    "critical": 183,
+    "high": 712,
+    "kevCatalogTotal": 1850,
     "latest": [
       {
         "cvss_score": 8.8,
-        "cvss_version": "4.0",
-        "description": "Out-of-bounds Read, Integer Overflow or Wraparound vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers, Forced Integer Overflow. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.x before 5.1.*.",
-        "id": "CVE-2026-92902",
+        "cvss_version": "3.1",
+        "description": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00549997; Issue ID: MSV-12098.",
+        "id": "CVE-2026-79062",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:21.797",
-        "publishedAt": "2026-12-15T16:19:16.047",
+        "lastModifiedAt": "2026-12-16T18:19:34.987",
+        "publishedAt": "2026-12-14T20:18:48.747",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Out-of-bounds Read, Integer Overflow or Wraparound vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers, Forced Integer Overflow…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92902"
+        "title": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) code execution with no additional…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79062"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "4.0",
-        "description": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.5e before 5.1.*.",
-        "id": "CVE-2026-92901",
+        "cvss_score": 8.2,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in libgnutls. A remote attacker, by sending an extremely short premaster secret during an RSA key exchange to a server using an RSA key backed by a PKCS#11 token, could trigger a short heap overread. This memory corruption vulnerability could lead to information disclosure.",
+        "id": "CVE-2026-5260",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:21.690",
-        "publishedAt": "2026-12-15T16:19:15.933",
+        "lastModifiedAt": "2026-12-16T18:19:34.503",
+        "publishedAt": "2026-05-26T22:16:44.170",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92901"
+        "title": "A flaw was found in libgnutls. A remote attacker, by sending an extremely short premaster secret during an RSA key exchange to a server using an RSA key backed…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5260"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "4.0",
-        "description": "Out-of-bounds Read, Off-by-one Error vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.2 before 5.2.*.",
-        "id": "CVE-2026-92900",
+        "cvss_score": 8.2,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in gnutls. When validating certificates, an oversized Subject Alternative Name (SAN) could cause the validation process to incorrectly fall back to checking the Common Name (CN) field. This could allow a remote attacker to bypass proper certificate validation, potentially leading to spoofing or man-in-the-middle attacks.",
+        "id": "CVE-2026-42013",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:21.580",
-        "publishedAt": "2026-12-15T16:19:15.813",
+        "lastModifiedAt": "2026-12-16T18:19:33.940",
+        "publishedAt": "2026-05-26T22:16:42.050",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Out-of-bounds Read, Off-by-one Error vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92900"
+        "title": "A flaw was found in gnutls. When validating certificates, an oversized Subject Alternative Name (SAN) could cause the validation process to incorrectly fall…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42013"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "4.0",
-        "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.2x before 5.1.*.",
-        "id": "CVE-2026-92898",
+        "cvss_score": 7.1,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in gnutls. A remote attacker could exploit this vulnerability by presenting a specially crafted certificate that contains Uniform Resource Identifier (URI) or Service (SRV) Subject Alternative Names (SANs). This could cause the certificate validation process to incorrectly fall back to checking DNS hostnames against the Common Name (CN), potentially allowing the attacker to spoof…",
+        "id": "CVE-2026-42012",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:21.470",
-        "publishedAt": "2026-12-15T16:19:15.697",
+        "lastModifiedAt": "2026-12-16T18:19:33.480",
+        "publishedAt": "2026-05-26T22:16:41.913",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92898"
+        "title": "A flaw was found in gnutls. A remote attacker could exploit this vulnerability by presenting a specially crafted certificate that contains Uniform Resource…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42012"
+      },
+      {
+        "cvss_score": 7.4,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in gnutls. This vulnerability occurs because permitted name constraints were incorrectly ignored when previous Certificate Authorities (CAs) only had excluded name constraints. A remote attacker could exploit this to bypass critical name constraint checks during certificate validation. This bypass could lead to the acceptance of invalid certificates, potentially enabling spoofing…",
+        "id": "CVE-2026-42011",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:32.867",
+        "publishedAt": "2026-05-07T15:16:09.760",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A flaw was found in gnutls. This vulnerability occurs because permitted name constraints were incorrectly ignored when previous Certificate Authorities (CAs)…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42011"
       },
       {
         "cvss_score": 7.5,
         "cvss_version": "3.1",
-        "description": "A flaw was found in Quarkus HTTP security. An unauthenticated attacker can exploit a discrepancy in how paths are normalized between the security matcher and HTTP request dispatchers. This allows the attacker to craft a URL that the security matcher considers public, but which is then routed to a protected endpoint, leading to an authorization bypass and potential unauthorized access to sensitive…",
-        "id": "CVE-2026-87743",
+        "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This…",
+        "id": "CVE-2026-16795",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:21.227",
-        "publishedAt": "2026-09-18T10:17:07.520",
+        "lastModifiedAt": "2026-12-16T18:19:32.560",
+        "publishedAt": "2026-12-11T06:18:12.300",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A flaw was found in Quarkus HTTP security. An unauthenticated attacker can exploit a discrepancy in how paths are normalized between the security matcher and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87743"
+        "title": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16795"
       },
       {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.x before 5.1.*.",
-        "id": "CVE-2026-86599",
+        "cvss_score": 9.4,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in the Konnectivity proxy-server configuration for hosted control planes. The agent-facing listener was started without --cluster-ca-cert (and without token-based agent authentication), so client certificates were not validated. A remote attacker who can reach the Konnectivity cluster endpoint could connect as an unauthenticated agent, join the routing pool, and potentially…",
+        "id": "CVE-2026-16242",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:21.117",
-        "publishedAt": "2026-12-15T16:19:15.423",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality. This issue affects Connext Professional…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86599"
-      },
-      {
-        "cvss_score": 8.8,
-        "cvss_version": "4.0",
-        "description": "Heap-based Buffer Overflow, Integer Underflow (Wrap or Wraparound) vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.4a before 5.1.*.",
-        "id": "CVE-2026-86598",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.990",
-        "publishedAt": "2026-12-15T16:19:15.290",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Heap-based Buffer Overflow, Integer Underflow (Wrap or Wraparound) vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86598"
-      },
-      {
-        "cvss_score": 8.2,
-        "cvss_version": "4.0",
-        "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
-        "id": "CVE-2026-84265",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.867",
-        "publishedAt": "2026-12-15T16:19:15.160",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84265"
-      },
-      {
-        "cvss_score": 8.2,
-        "cvss_version": "4.0",
-        "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.1.2 before 6.1.*.",
-        "id": "CVE-2026-84264",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.753",
-        "publishedAt": "2026-12-15T16:19:15.037",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84264"
-      },
-      {
-        "cvss_score": 8.2,
-        "cvss_version": "4.0",
-        "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
-        "id": "CVE-2026-84263",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.647",
-        "publishedAt": "2026-12-15T16:19:14.923",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84263"
-      },
-      {
-        "cvss_score": 8.3,
-        "cvss_version": "4.0",
-        "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.1.30 before 6.0.*.",
-        "id": "CVE-2026-84262",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.540",
-        "publishedAt": "2026-12-15T16:19:14.813",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84262"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "4.0",
-        "description": "Missing Release of Memory after Effective Lifetime vulnerability in RTI Connext Professional (Security Plugins) allows Excessive Allocation. This issue affects Connext Professional: from 7.5.0 before 7.7.0.2.",
-        "id": "CVE-2026-84257",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.437",
-        "publishedAt": "2026-12-15T16:19:14.680",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Missing Release of Memory after Effective Lifetime vulnerability in RTI Connext Professional (Security Plugins) allows Excessive Allocation. This issue affects…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84257"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Multi-Key is a Rust implementation of the multiformats multikey specification and nonce specification. When authenticated decryption fails, multi-key silently retries with legacy unauthenticated ChaCha20. An attacker who can alter ciphertext can cause the library to return unauthenticated plaintext as a successful result, defeating integrity checks in callers that trust decryption success.",
-        "id": "CVE-2026-77629",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.320",
-        "publishedAt": "2026-12-15T16:19:12.897",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Multi-Key is a Rust implementation of the multiformats multikey specification and nonce specification. When authenticated decryption fails, multi-key silently…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77629"
-      },
-      {
-        "cvss_score": 10.0,
-        "cvss_version": "4.0",
-        "description": "Use of Externally-Controlled Format String vulnerability in RTI Connext Professional (Web Integration Service) allows Format String Injection. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.3.0 before 7.3.1.8, from 6.1.2.16 before 6.1.*.",
-        "id": "CVE-2026-77126",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:20.210",
-        "publishedAt": "2026-12-15T16:19:12.640",
+        "lastModifiedAt": "2026-12-16T18:19:32.087",
+        "publishedAt": "2026-07-20T08:16:29.833",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Use of Externally-Controlled Format String vulnerability in RTI Connext Professional (Web Integration Service) allows Format String Injection. This issue…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77126"
+        "title": "A flaw was found in the Konnectivity proxy-server configuration for hosted control planes. The agent-facing listener was started without --cluster-ca-cert (and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16242"
       },
       {
-        "cvss_score": 5.0,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in binutils, specifically within the `readelf` utility. This vulnerability allows a local attacker to cause a Denial of Service (DoS) by tricking a user into processing a specially crafted Executable and Linkable Format (ELF) file. The exploitation of this flaw can lead to the system becoming unresponsive due to excessive resource consumption or a program crash.",
-        "id": "CVE-2026-6845",
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "nopCommerce 4.70.0 through 5.00.2 contains an incorrect authorization vulnerability in ImportManager.ImportCustomersFromXlsxAsync that allows staff users with customer import rights to modify administrator accounts and roles. Attackers can upload a crafted .xlsx file to POST /Admin/Customer/ImportExcel to change administrator e-mails or assign the Administrators role, gaining full store control.",
+        "id": "CVE-2026-154389",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-15T18:18:19.933",
-        "publishedAt": "2026-04-22T09:16:27.373",
+        "lastModifiedAt": "2026-12-16T18:19:31.897",
+        "publishedAt": "2026-12-16T18:19:31.897",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "nopCommerce 4.70.0 through 5.00.2 contains an incorrect authorization vulnerability in ImportManager.ImportCustomersFromXlsxAsync that allows staff users with…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154389"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "Veniqa through 2.0 contains an authorization bypass vulnerability in the deleteAddress function of userService.js that allows authenticated shoppers to delete other users' addresses by supplying arbitrary addressId values. Attackers can send DELETE requests to /user/address with a victim's address id to remove saved shipping addresses and view the victim's remaining addresses.",
+        "id": "CVE-2026-154386",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:31.273",
+        "publishedAt": "2026-12-16T18:19:31.273",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A flaw was found in binutils, specifically within the `readelf` utility. This vulnerability allows a local attacker to cause a Denial of Service (DoS) by…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6845"
+        "title": "Veniqa through 2.0 contains an authorization bypass vulnerability in the deleteAddress function of userService.js that allows authenticated shoppers to delete…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154386"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "Buildbot through 4.4.0rc1 contains an improper removal of sensitive information vulnerability that allows users with build read access to retrieve plaintext secrets from build properties. Attackers, including anonymous users under the default www configuration, can query the builds properties REST API endpoints to obtain util.Secret values persisted unredacted by Properties.setBuildProperties().",
+        "id": "CVE-2026-154385",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:31.087",
+        "publishedAt": "2026-12-16T18:19:31.087",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Buildbot through 4.4.0rc1 contains an improper removal of sensitive information vulnerability that allows users with build read access to retrieve plaintext…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154385"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "FamilyWell before 1.3.1 contains an incorrect authorization vulnerability in ShoppingController and TasksController that allows read-only viewers to perform write operations because roleFor() !== null is checked instead of ShareAccess::canEdit. Authenticated family members with a viewer share can add, modify and delete items, rename lists, and change private lists to family-wide visibility via…",
+        "id": "CVE-2026-154381",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:30.310",
+        "publishedAt": "2026-12-16T18:19:30.310",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "FamilyWell before 1.3.1 contains an incorrect authorization vulnerability in ShoppingController and TasksController that allows read-only viewers to perform…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154381"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "Bitpoll through 0.11.0 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by submitting unrestricted CalDAV calendar URLs. Attackers, including self-registered accounts, can add calendars targeting loopback, private or link-local addresses and read responses through calendar error messages and parsed events.",
+        "id": "CVE-2026-154380",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:30.273",
+        "publishedAt": "2026-12-16T18:19:30.107",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Bitpoll through 0.11.0 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by submitting…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154380"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "AxonHub before 1.0.0-rc.6 contains a missing authorization vulnerability that allows authenticated users to read other projects' RequestExecution data by querying the GraphQL node resolver. Attackers with any account or service account API key can enumerate sequential RequestExecution IDs on /admin/graphql to read stored LLM request and response bodies and headers.",
+        "id": "CVE-2026-154377",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:29.553",
+        "publishedAt": "2026-12-16T18:19:29.553",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "AxonHub before 1.0.0-rc.6 contains a missing authorization vulnerability that allows authenticated users to read other projects' RequestExecution data by…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154377"
+      },
+      {
+        "cvss_score": 5.1,
+        "cvss_version": "4.0",
+        "description": "Worklenz 3.0.0 before 3.4.3 contains an unrestricted file upload vulnerability in client-portal-attachment-controller.ts that allows authenticated client portal users to bypass Content-Type validation. Attackers can omit fileType or craft the data URI MIME prefix to store text/html or SVG files containing script, which are served from storage URLs shared with other users.",
+        "id": "CVE-2026-154376",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:29.517",
+        "publishedAt": "2026-12-16T18:19:29.357",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Worklenz 3.0.0 before 3.4.3 contains an unrestricted file upload vulnerability in client-portal-attachment-controller.ts that allows authenticated client…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154376"
+      },
+      {
+        "cvss_score": 5.1,
+        "cvss_version": "4.0",
+        "description": "Signal18 replication-manager before 4.0.1 contains a server-side request forgery vulnerability in the Slack and Mattermost alert webhook delivery path, which bypasses the isSSRFTarget and safeDialContext checks. Authenticated users with the cluster settings grant can set the webhook URL to loopback, private or cloud metadata addresses and read responses through the hook error path.",
+        "id": "CVE-2026-154372",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-16T18:19:28.550",
+        "publishedAt": "2026-12-16T18:19:28.550",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Signal18 replication-manager before 4.0.1 contains a server-side request forgery vulnerability in the Slack and Mattermost alert webhook delivery path, which…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154372"
       }
     ],
-    "low": 149,
-    "medium": 835,
-    "none": 1,
-    "unscored": 186
+    "low": 114,
+    "medium": 599,
+    "none": 0,
+    "unscored": 393
   },
   "snapshot": {
-    "cves": 2038,
-    "kevAdded": 2,
-    "knownExploited": 1,
+    "cves": 2001,
+    "kevAdded": 22,
+    "knownExploited": 3,
     "projects": 18,
-    "releases": 4,
-    "techEntries": 36
+    "releases": 6,
+    "techEntries": 59
   },
   "sources": {
     "opensource": {
@@ -1214,7 +1241,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 4,
+        "inWindow": 6,
         "status": "partial",
         "total": 58
       }
@@ -1222,21 +1249,21 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 2,
+        "inWindow": 22,
         "status": "success",
-        "total": 1828
+        "total": 1850
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2038,
+        "inWindow": 2001,
         "status": "success",
-        "total": 2038
+        "total": 2001
       }
     },
     "technology": {
       "rss": {
         "failures": 0,
-        "inWindow": 36,
+        "inWindow": 59,
         "status": "success",
         "total": 230
       }
@@ -1244,124 +1271,124 @@
   },
   "technology": [
     {
-      "category": "tech",
-      "publishedAt": "2026-12-15T18:05:53+00:00",
-      "source": "Netflix",
-      "summary": "",
-      "title": "Isolating, observing and controlling AI agents",
-      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T18:05:43+00:00",
-      "source": "Netflix",
-      "summary": "",
-      "title": "How Netflix Sees Inside GenAI Requests",
-      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
-    },
-    {
       "category": "security",
-      "publishedAt": "2026-12-15T17:59:00+00:00",
+      "publishedAt": "2026-12-16T18:26:52+00:00",
       "source": "The Register",
-      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
-      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-      "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-15T17:33:00+00:00",
-      "source": "The Register",
-      "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
-      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
+      "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+      "title": "Critical Fortinet authentication bypass flaw under attack",
+      "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an…",
-      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search…",
-      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
-      "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can…",
-      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
-      "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video…",
-      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering…",
-      "title": "Optimizing token usage with semantic caching",
-      "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings…",
-      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
-      "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-15T16:00:00+00:00",
+      "publishedAt": "2026-12-16T17:31:44+00:00",
       "source": "GitHub Blog",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-15T15:46:00+00:00",
-      "source": "The Register",
-      "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
-      "title": "Apple delays Watch features that overheard more than wearers bargained for",
-      "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-15T14:51:57+00:00",
-      "source": "The Register",
-      "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-      "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-15T14:00:00+00:00",
+      "publishedAt": "2026-12-16T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair…",
-      "title": "From Lean to everyday QA: Formal methods for technical docs",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/"
+      "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses…",
+      "title": "Which ADK runtime control to choose and when",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to…",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database , Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud…",
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and…",
+      "title": "The best of Cyber Defense Summit 2026, now on demand",
+      "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often…",
+      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+      "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every…",
+      "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+      "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T15:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "In the high-stakes world of research, the most precious resource isn't funding or lab space – it’s time. For decades, the public sector and higher education institutions have operated as the primary engine for global innovation. Yet today, researchers confront a troubling…",
+      "title": "Accelerating research and scientific discovery in the agentic era",
+      "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T14:01:07+00:00",
+      "source": "Cloudflare",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "source": "Cloudflare",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "source": "Cloudflare",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-15T09:28:00+00:00",
+      "publishedAt": "2026-12-16T11:45:00+00:00",
       "source": "The Register",
-      "summary": "Another British investment platform falls victim to a security breach in less than a week",
-      "title": "AJ Bell admits intruder accessed customer account information",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
+      "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-16T11:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google…",
+      "title": "Advancing sovereign hyperscaler innovation in Germany",
+      "url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-16T10:14:00+00:00",
+      "source": "The Register",
+      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656"
     }
   ]
 }
