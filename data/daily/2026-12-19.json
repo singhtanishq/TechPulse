@@ -1,0 +1,361 @@
+{
+  "coveredIstDay": "2026-12-18",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T22:19:38.043317+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 34,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200253,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 22,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144093,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 46,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138377,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 24,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 127796,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 47,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122607,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 98,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 121741,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 49,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116151,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 56,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106154,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 16,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99230,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 32,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90217,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 2,
+      "other": 0,
+      "patch": 1
+    },
+    "recent": [
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-18T17:09:18Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+        "version": "v3.74.0"
+      },
+      {
+        "project": "core",
+        "published_at": "2026-12-18T06:44:31Z",
+        "repository": "vuejs/core",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.5.48",
+        "version": "v3.5.48"
+      },
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-18T03:37:56Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+        "version": "v3.73.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-155117",
+        "date_added": "2026-12-18",
+        "product": "MiCollab",
+        "vendor_project": "Mitel",
+        "vulnerability_name": "Mitel MiCollab Untrusted Search Path Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-155112",
+        "date_added": "2026-12-18",
+        "product": "MiCollab",
+        "vendor_project": "Mitel",
+        "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-155111",
+        "date_added": "2026-12-18",
+        "product": "MiCollab",
+        "vendor_project": "Mitel",
+        "vulnerability_name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-152079",
+        "date_added": "2026-12-18",
+        "product": "Acronis Backup",
+        "vendor_project": "Acronis",
+        "vulnerability_name": "Acronis Backup OS Command Injection Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-152070",
+        "date_added": "2026-12-18",
+        "product": "Acronis Backup",
+        "vendor_project": "Acronis",
+        "vulnerability_name": "Acronis Backup Improper Authorization Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 8.8,
+        "description": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
+        "id": "CVE-2026-130130",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130130"
+      },
+      {
+        "cvss": 8.1,
+        "description": "A heap-based buffer overflow vulnerability in HPE NonStop SQL Compiler Agent on Windows may cause a man-in-the-middle attack.",
+        "id": "CVE-2026-95803",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95803"
+      },
+      {
+        "cvss": 8.1,
+        "description": "A buffer overflow vulnerability in HPE NonStop SQL/MP Comp Agent T0246 could cause a man-in-the-middle attack.",
+        "id": "CVE-2026-95802",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95802"
+      },
+      {
+        "cvss": 4.2,
+        "description": "In Revive Adserver through 6.1.0, the access checks of a single request can be performed against different accounts, because the active account is automatically switched to the one owning each checked",
+        "id": "CVE-2026-93706",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93706"
+      },
+      {
+        "cvss": 4.3,
+        "description": "In Revive Adserver through 6.1.0, the API does not enforce some of the permissions that managers can grant or deny to advertiser and website users. A website user can delete zones of their website whi",
+        "id": "CVE-2026-93705",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93705"
+      },
+      {
+        "cvss": 4.3,
+        "description": "In Revive Adserver through 6.1.0, the website list of the report scope field is not filtered for advertiser users whose banners are not linked to any zone. Such users can see the names and identifiers",
+        "id": "CVE-2026-93704",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93704"
+      },
+      {
+        "cvss": 3.1,
+        "description": "In Revive Adserver through 6.1.0, the channels referenced in a banner's delivery rules are not validated when saved. An authenticated manager can reference a channel belonging to another agency in the",
+        "id": "CVE-2026-93703",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93703"
+      },
+      {
+        "cvss": 4.7,
+        "description": "In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer invocation settings. An attacker can craft a lin",
+        "id": "CVE-2026-93702",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93702"
+      },
+      {
+        "cvss": 9.3,
+        "description": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application data",
+        "id": "CVE-2026-73689",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689"
+      },
+      {
+        "cvss": 5.1,
+        "description": "Hi.Events before 1.11.1-beta contains a formula injection vulnerability in its organizer spreadsheet exports that allows unauthenticated attackers to inject spreadsheet formulas into exported files. A",
+        "id": "CVE-2026-73525",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73525"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 256,
+      "HIGH": 1063,
+      "LOW": 170,
+      "MEDIUM": 941,
+      "NONE": 1,
+      "UNSCORED": 31
+    }
+  },
+  "snapshot": {
+    "cves": 2462,
+    "kevAdded": 10,
+    "knownExploited": 8,
+    "projects": 18,
+    "releases": 3,
+    "techEntries": 55
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 10,
+      "status": "success",
+      "total": 1861
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 3,
+      "status": "partial",
+      "total": 59
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2462,
+      "status": "success",
+      "total": 2462
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 55,
+      "status": "partial",
+      "total": 230
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 31,
+      "tech": 24
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-18T18:06:04+00:00",
+        "source": "The Register",
+        "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+        "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
+      },
+      {
+        "published_at": "2026-12-18T17:23:52+00:00",
+        "source": "Ars Technica",
+        "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+        "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+      },
+      {
+        "published_at": "2026-12-18T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Interoperability and choice in the agentic era",
+        "url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/"
+      },
+      {
+        "published_at": "2026-12-18T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+      },
+      {
+        "published_at": "2026-12-18T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "The year in Google Cloud - 2026",
+        "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/"
+      },
+      {
+        "published_at": "2026-12-18T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+        "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+      },
+      {
+        "published_at": "2026-12-18T17:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "88+ top gen AI how-to guides for enterprise",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+      },
+      {
+        "published_at": "2026-12-18T16:45:08+00:00",
+        "source": "Cloudflare",
+        "title": "Observing BGP during an RPKI outage",
+        "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+      },
+      {
+        "published_at": "2026-12-18T16:30:00+00:00",
+        "source": "Google Cloud",
+        "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/"
+      },
+      {
+        "published_at": "2026-12-18T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 1,
+      "Cloudflare": 4,
+      "GitHub Blog": 3,
+      "Google Cloud": 15,
+      "Meta": 1,
+      "The Register": 31
+    }
+  },
+  "window": {
+    "end": "2026-12-18T18:30:00+00:00",
+    "start": "2026-12-17T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

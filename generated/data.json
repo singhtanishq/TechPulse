@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 2462,
+      "date": "2026-12-19",
+      "kevAdded": 10,
+      "knownExploited": 8,
+      "projects": 18,
+      "releases": 3,
+      "techEntries": 55
+    },
+    {
       "cves": 2401,
       "date": "2026-12-18",
       "kevAdded": 3,
@@ -839,16 +848,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-17",
-    "date": "2026-12-18",
-    "daysObserved": 93,
-    "generatedAt": "2026-12-17T22:24:07.594827+00:00",
-    "snapshots": 93,
+    "coveredDate": "2026-12-18",
+    "date": "2026-12-19",
+    "daysObserved": 94,
+    "generatedAt": "2026-12-18T22:19:38.043317+00:00",
+    "snapshots": 94,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 35,
+      "daily_growth": 34,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -856,11 +865,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200219,
+      "stars": 200253,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 20,
+      "daily_growth": 22,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -868,11 +877,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144071,
+      "stars": 144093,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 27,
+      "daily_growth": 46,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -880,11 +889,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138331,
+      "stars": 138377,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 39,
+      "daily_growth": 24,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -892,11 +901,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127772,
+      "stars": 127796,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 43,
+      "daily_growth": 47,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -904,11 +913,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122560,
+      "stars": 122607,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 56,
+      "daily_growth": 98,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -916,11 +925,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 121643,
+      "stars": 121741,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 54,
+      "daily_growth": 49,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -928,11 +937,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116102,
+      "stars": 116151,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 47,
+      "daily_growth": 56,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -940,11 +949,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106098,
+      "stars": 106154,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 14,
+      "daily_growth": 16,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -952,7 +961,7 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99214,
+      "stars": 99230,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
@@ -964,270 +973,252 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90185,
+      "stars": 90217,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "major",
-      "project": "node",
-      "publishedAt": "2026-12-17T17:28:51Z",
-      "repository": "nodejs/node",
-      "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
-      "version": "v27.0.0-alpha.0.4.0"
-    },
-    {
       "kind": "minor",
-      "project": "pytorch",
-      "publishedAt": "2026-12-17T17:10:21Z",
-      "repository": "pytorch/pytorch",
+      "project": "openai-python",
+      "publishedAt": "2026-12-18T17:09:18Z",
+      "repository": "openai/openai-python",
       "source": "GitHub",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
-      "version": "v2.16.0"
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+      "version": "v3.74.0"
     },
     {
       "kind": "patch",
-      "project": "node",
-      "publishedAt": "2026-12-17T15:17:57Z",
-      "repository": "nodejs/node",
+      "project": "core",
+      "publishedAt": "2026-12-18T06:44:31Z",
+      "repository": "vuejs/core",
       "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
-      "version": "v26.15.1"
-    },
-    {
-      "kind": "patch",
-      "project": "next.js",
-      "publishedAt": "2026-12-17T14:03:24Z",
-      "repository": "vercel/next.js",
-      "source": "GitHub",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
-      "version": "v16.5.3"
+      "url": "https://github.com/vuejs/core/releases/tag/v3.5.48",
+      "version": "v3.5.48"
     },
     {
       "kind": "minor",
       "project": "openai-python",
-      "publishedAt": "2026-12-16T22:29:46Z",
+      "publishedAt": "2026-12-18T03:37:56Z",
       "repository": "openai/openai-python",
       "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
-      "version": "v3.72.0"
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+      "version": "v3.73.0"
     }
   ],
   "security": {
-    "critical": 261,
-    "high": 959,
-    "kevCatalogTotal": 1853,
+    "critical": 256,
+    "high": 1063,
+    "kevCatalogTotal": 1861,
     "latest": [
+      {
+        "cvss_score": 8.8,
+        "cvss_version": "3.1",
+        "description": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
+        "id": "CVE-2026-130130",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:25:36.700",
+        "publishedAt": "2026-12-08T18:21:22.220",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130130"
+      },
+      {
+        "cvss_score": 8.1,
+        "cvss_version": "3.1",
+        "description": "A heap-based buffer overflow vulnerability in HPE NonStop SQL Compiler Agent on Windows may cause a man-in-the-middle attack.",
+        "id": "CVE-2026-95803",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:22.013",
+        "publishedAt": "2026-12-18T07:17:50.020",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A heap-based buffer overflow vulnerability in HPE NonStop SQL Compiler Agent on Windows may cause a man-in-the-middle attack.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95803"
+      },
+      {
+        "cvss_score": 8.1,
+        "cvss_version": "3.1",
+        "description": "A buffer overflow vulnerability in HPE NonStop SQL/MP Comp Agent T0246 could cause a man-in-the-middle attack.",
+        "id": "CVE-2026-95802",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:21.853",
+        "publishedAt": "2026-12-18T07:17:49.717",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A buffer overflow vulnerability in HPE NonStop SQL/MP Comp Agent T0246 could cause a man-in-the-middle attack.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95802"
+      },
+      {
+        "cvss_score": 4.2,
+        "cvss_version": "3.0",
+        "description": "In Revive Adserver through 6.1.0, the access checks of a single request can be performed against different accounts, because the active account is automatically switched to the one owning each checked object. An authenticated manager also linked to an advertiser or website account of another agency can move banners, campaigns and zones between agencies, and copy the delivery rules of a banner…",
+        "id": "CVE-2026-93706",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:21.463",
+        "publishedAt": "2026-12-18T00:17:49.063",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "In Revive Adserver through 6.1.0, the access checks of a single request can be performed against different accounts, because the active account is…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93706"
+      },
+      {
+        "cvss_score": 4.3,
+        "cvss_version": "3.0",
+        "description": "In Revive Adserver through 6.1.0, the API does not enforce some of the permissions that managers can grant or deny to advertiser and website users. A website user can delete zones of their website while the zone deletion permission is denied, and an advertiser user allowed to modify banners can activate or deactivate them while the corresponding permissions are denied. Only objects belonging to…",
+        "id": "CVE-2026-93705",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:21.327",
+        "publishedAt": "2026-12-18T00:17:48.900",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "In Revive Adserver through 6.1.0, the API does not enforce some of the permissions that managers can grant or deny to advertiser and website users. A website…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93705"
+      },
+      {
+        "cvss_score": 4.3,
+        "cvss_version": "3.0",
+        "description": "In Revive Adserver through 6.1.0, the website list of the report scope field is not filtered for advertiser users whose banners are not linked to any zone. Such users can see the names and identifiers of the websites of all agencies, and use them as report scope. The disclosure is limited to website names and identifiers. This issue exists because of an incomplete fix for CVE-2026-133205.",
+        "id": "CVE-2026-93704",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:21.187",
+        "publishedAt": "2026-12-18T00:17:48.730",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "In Revive Adserver through 6.1.0, the website list of the report scope field is not filtered for advertiser users whose banners are not linked to any zone…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93704"
+      },
+      {
+        "cvss_score": 3.1,
+        "cvss_version": "3.0",
+        "description": "In Revive Adserver through 6.1.0, the channels referenced in a banner's delivery rules are not validated when saved. An authenticated manager can reference a channel belonging to another agency in the delivery rules of their own banner, and then use anonymous delivery requests to infer, one condition at a time, the targeting rules of that channel. Modification of other agencies' data is not…",
+        "id": "CVE-2026-93703",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:21.047",
+        "publishedAt": "2026-12-18T00:17:48.560",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "In Revive Adserver through 6.1.0, the channels referenced in a banner's delivery rules are not validated when saved. An authenticated manager can reference a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93703"
+      },
+      {
+        "cvss_score": 4.7,
+        "cvss_version": "3.0",
+        "description": "In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer invocation settings. An attacker can craft a link to the invocation page of an interstitial zone that executes JavaScript in the administration interface when a logged-in user opens it. An existing interstitial zone is required; such zones can no…",
+        "id": "CVE-2026-93702",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:20.897",
+        "publishedAt": "2026-12-18T00:17:48.390",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93702"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then…",
+        "id": "CVE-2026-73689",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:20.733",
+        "publishedAt": "2026-12-16T15:18:10.960",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689"
+      },
       {
         "cvss_score": 5.1,
         "cvss_version": "4.0",
-        "description": "A DaemonManager API-handling flaw may let a NGFW administrator affect data or disrupt services on other systems.",
-        "id": "CVE-2026-136816",
+        "description": "Hi.Events before 1.11.1-beta contains a formula injection vulnerability in its organizer spreadsheet exports that allows unauthenticated attackers to inject spreadsheet formulas into exported files. An attacker can complete a ticket order on any public event with an order first name, last name, or free-text question answer beginning with a formula character such as =, and these values are written…",
+        "id": "CVE-2026-73525",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:24.593",
+        "lastModifiedAt": "2026-12-18T18:19:20.583",
+        "publishedAt": "2026-12-15T22:20:18.827",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A DaemonManager API-handling flaw may let a NGFW administrator affect data or disrupt services on other systems.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136816"
+        "title": "Hi.Events before 1.11.1-beta contains a formula injection vulnerability in its organizer spreadsheet exports that allows unauthenticated attackers to inject…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73525"
       },
       {
-        "cvss_score": 6.9,
+        "cvss_score": 8.5,
         "cvss_version": "4.0",
-        "description": "A Captive Portal custom-handler flaw may let an unauthenticated remote attacker access or alter information or disrupt the service.",
-        "id": "CVE-2026-136815",
+        "description": "minizip-ng 4.2.2 contains a heap-based buffer overflow in mz_path_is_symlink_target_safe() in mz_os.c that allows an attacker who supplies a crafted ZIP archive to write attacker-controlled data past the end of a heap allocation during extraction. The function copies the parent directory portion of the symbolic link output path into a fixed 1024-byte buffer with strncpy() without checking its…",
+        "id": "CVE-2026-71516",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:24.410",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A Captive Portal custom-handler flaw may let an unauthenticated remote attacker access or alter information or disrupt the service.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136815"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "4.0",
-        "description": "Improper Reports restore handling may let a NGFW administrator potentially expose or alter report data or disrupt the Reports service.",
-        "id": "CVE-2026-136814",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:24.197",
+        "lastModifiedAt": "2026-12-18T18:19:20.417",
+        "publishedAt": "2026-12-15T22:20:18.407",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Improper Reports restore handling may let a NGFW administrator potentially expose or alter report data or disrupt the Reports service.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136814"
+        "title": "minizip-ng 4.2.2 contains a heap-based buffer overflow in mz_path_is_symlink_target_safe() in mz_os.c that allows an attacker who supplies a crafted ZIP…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71516"
+      },
+      {
+        "cvss_score": 6.4,
+        "cvss_version": "3.1",
+        "description": "A heap out-of-bounds write vulnerability was found in QEMU's contributed vhost-user-gpu backend. The mem_alloc_bo() function uses uint32_t arithmetic for the resource allocation size (width * height * 4), which silently wraps with large guest-controlled dimensions, causing subsequent transfers to write past the undersized heap buffer.",
+        "id": "CVE-2026-15264",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:19.980",
+        "publishedAt": "2026-12-16T10:17:51.880",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A heap out-of-bounds write vulnerability was found in QEMU's contributed vhost-user-gpu backend. The mem_alloc_bo() function uses uint32_t arithmetic for the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15264"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in Edinburgh Speech Tools (speech-tools). Waveform loaders in EST_wave_io.cc use unchecked header sample counts to size heap buffers, allowing a crafted audio file to trigger a heap out-of-bounds write when processed by ch_wave or linked applications.",
+        "id": "CVE-2026-155765",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-18T18:19:19.950",
+        "publishedAt": "2026-12-18T18:19:19.803",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A flaw was found in Edinburgh Speech Tools (speech-tools). Waveform loaders in EST_wave_io.cc use unchecked header sample counts to size heap buffers, allowing…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155765"
       },
       {
         "cvss_score": 8.6,
         "cvss_version": "4.0",
-        "description": "Improper input validation in the NGFW DaemonManager interface may allow a network-reachable, highly privileged authenticated user to execute unauthorized operating system commands, potentially exposing sensitive information, modifying system data, or disrupting system operation.",
-        "id": "CVE-2026-136813",
+        "description": "XWiki Platform is a generic wiki platform. The BlockNote integration is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected.\n\n\n\nAn attacker who has edit right on an XWiki instance with the BlockNote integration (currently still experimental) installed can create a malicious page that contains dangerous script macros that are…",
+        "id": "CVE-2026-155760",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:24.000",
+        "lastModifiedAt": "2026-12-18T18:19:19.513",
+        "publishedAt": "2026-12-18T17:18:23.367",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Improper input validation in the NGFW DaemonManager interface may allow a network-reachable, highly privileged authenticated user to execute unauthorized…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136813"
+        "title": "XWiki Platform is a generic wiki platform. The BlockNote integration is not bundled with XWiki Standard by default and must be installed manually; only…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155760"
       },
       {
         "cvss_score": 8.7,
         "cvss_version": "4.0",
-        "description": "A missing access-control check on the NGFW Reports RPC interface may allow a network-reachable, low-privileged authenticated user with access to Reports to escalate its privilege to potentially expose or alter report data or disrupt the reporting services.",
-        "id": "CVE-2026-136812",
+        "description": "XWiki Platform is a generic wiki platform.\n\n\n\nThe LESS CSS module is bundled with XWiki Standard, so every XWiki Standard instance is affected.\n\n\n\nUsers with edit rights are able to execute scripts by creating XWiki.StyleSheetExtension.\n\n\n\nA patch has been provided in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1.\n\n\n\nThere's no direct workaround in XWiki Standard itself except upgrading.",
+        "id": "CVE-2026-155749",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:23.790",
+        "lastModifiedAt": "2026-12-18T18:19:19.400",
+        "publishedAt": "2026-12-18T17:18:23.217",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A missing access-control check on the NGFW Reports RPC interface may allow a network-reachable, low-privileged authenticated user with access to Reports to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136812"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "4.0",
-        "description": "The sFlow module on the SN may not necessarily perform proper sFlow header verification for all fields. If an attacker is able to forward a specially crafted packet, unintended data may be exposed.",
-        "id": "CVE-2026-136808",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:23.180",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "The sFlow module on the SN may not necessarily perform proper sFlow header verification for all fields. If an attacker is able to forward a specially crafted…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136808"
-      },
-      {
-        "cvss_score": 7.2,
-        "cvss_version": "4.0",
-        "description": "The filter string input in the Floodlight (FL) RPCs for querying recorded packets directly on a recording device is not handled correctly by FL before the request is submitted to the query server. An attacker who is able to craft a specific filter string through the FL RPC may cause the query server to mistake the request as a packet deletion request and delete recorded traffic.",
-        "id": "CVE-2026-136807",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:22.983",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "The filter string input in the Floodlight (FL) RPCs for querying recorded packets directly on a recording device is not handled correctly by FL before the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136807"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "On affected versions of the DMF Recorder Node, the packet recording process does not properly validate certain fields in received packets. An unauthenticated attacker able to send specially crafted packets that are recorded by the RN may cause the recording process to crash, resulting in an interruption of packet recording.",
-        "id": "CVE-2026-136806",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:21:52.983",
-        "publishedAt": "2026-12-08T21:21:22.797",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "On affected versions of the DMF Recorder Node, the packet recording process does not properly validate certain fields in received packets. An unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136806"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "4.0",
-        "description": "This High severity OS Command Injection vulnerability was introduced in version 4.9.0 of Crucible Server.\r\n\r\nThis OS Command Injection vulnerability, with a CVSS Score of 7.5 and a CVSS Vector of\r\n{code:java}\r\nCVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N{code}\r\nallows an authenticated attacker to expose assets in your environment susceptible to exploitation, which has high…",
-        "id": "CVE-2026-21613",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:59.947",
-        "publishedAt": "2026-12-09T20:25:07.590",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This High severity OS Command Injection vulnerability was introduced in version 4.9.0 of Crucible Server.\r\n\r\nThis OS Command Injection vulnerability, with a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21613"
-      },
-      {
-        "cvss_score": 7.2,
-        "cvss_version": "4.0",
-        "description": "This High severity Path Traversal (Arbitrary Read/Write) vulnerability was introduced in version 4.9.0 of Crucible Server.\r\n\r\nThis Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 7.2 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N allows an authenticated attacker to expose assets in your environment susceptible to exploitation, which…",
-        "id": "CVE-2026-21612",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:59.947",
-        "publishedAt": "2026-12-09T20:25:07.317",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This High severity Path Traversal (Arbitrary Read/Write) vulnerability was introduced in version 4.9.0 of Crucible Server.\r\n\r\nThis Path Traversal (Arbitrary…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21612"
-      },
-      {
-        "cvss_score": 6.6,
-        "cvss_version": "3.1",
-        "description": "A local process running as the same user as Revit can impersonate a Revit instance to the Autodesk Revit MCP Server connector by publishing a named pipe that reports a self-declared process ID. A malicious actor may leverage this vulnerability to receive requests intended for a genuine Revit instance, return attacker-controlled content to the requesting AI agent, or cause the genuine instance to…",
-        "id": "CVE-2026-135466",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:59.947",
-        "publishedAt": "2026-12-09T20:23:46.290",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A local process running as the same user as Revit can impersonate a Revit instance to the Autodesk Revit MCP Server connector by publishing a named pipe that…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135466"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. \n\t\n\tThis Improper Authorization vulnerability, with a CVSS Score of 8.7, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information or even execute arbitrary…",
-        "id": "CVE-2026-21614",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:05.267",
-        "publishedAt": "2026-12-09T20:25:08.013",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. \n\t\n\tThis Improper Authorization…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21614"
-      },
-      {
-        "cvss_score": 7.6,
-        "cvss_version": "4.0",
-        "description": "This High severity Improper Authorization vulnerability was introduced in versions 10.2.0, 11.0.0, 12.0.0, 12.1.0, and 13.0.1 of Bamboo Data Center. \r\n\t\r\n\tThis Improper Authorization vulnerability, with a CVSS Score of 7.6, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information…",
-        "id": "CVE-2026-21611",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:05.267",
-        "publishedAt": "2026-12-09T20:25:07.047",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This High severity Improper Authorization vulnerability was introduced in versions 10.2.0, 11.0.0, 12.0.0, 12.1.0, and 13.0.1 of Bamboo Data Center. \r\n\t\r\n\tThis…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21611"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "This High severity BASM (Broken Authentication & Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of Confluence Data Center. \r\n\t\r\n\tThis BASM (Broken Authentication & Session Management) vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to perform actions as another user. \r\n\t\r\n\tAtlassian recommends that Confluence Data Center customers upgrade…",
-        "id": "CVE-2026-21610",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:05.267",
-        "publishedAt": "2026-12-09T20:25:06.827",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This High severity BASM (Broken Authentication & Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of Confluence Data Center…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21610"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "This High severity Reflected XSS vulnerability was introduced in version 11.3.12 of Jira Software Data Center. \n\t\n\tThis Reflected XSS vulnerability, with a CVSS Score of 7.1, allows an unauthenticated attacker to execute arbitrary HTML or JavaScript code on a victims browser. \n\t\n\tAtlassian recommends that Jira Software Data Center customers upgrade to latest version, if you are unable to do so…",
-        "id": "CVE-2026-21608",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-17T18:20:05.267",
-        "publishedAt": "2026-12-08T19:18:52.907",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This High severity Reflected XSS vulnerability was introduced in version 11.3.12 of Jira Software Data Center. \n\t\n\tThis Reflected XSS vulnerability, with a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21608"
+        "title": "XWiki Platform is a generic wiki platform.\n\n\n\nThe LESS CSS module is bundled with XWiki Standard, so every XWiki Standard instance is affected.\n\n\n\nUsers with…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155749"
       }
     ],
-    "low": 201,
-    "medium": 904,
-    "none": 0,
-    "unscored": 76
+    "low": 170,
+    "medium": 941,
+    "none": 1,
+    "unscored": 31
   },
   "snapshot": {
-    "cves": 2401,
-    "kevAdded": 3,
-    "knownExploited": 20,
+    "cves": 2462,
+    "kevAdded": 10,
+    "knownExploited": 8,
     "projects": 18,
-    "releases": 5,
-    "techEntries": 53
+    "releases": 3,
+    "techEntries": 55
   },
   "sources": {
     "opensource": {
@@ -1241,30 +1232,30 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 5,
+        "inWindow": 3,
         "status": "partial",
-        "total": 58
+        "total": 59
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 3,
+        "inWindow": 10,
         "status": "success",
-        "total": 1853
+        "total": 1861
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2401,
+        "inWindow": 2462,
         "status": "success",
-        "total": 2401
+        "total": 2462
       }
     },
     "technology": {
       "rss": {
-        "failures": 0,
-        "inWindow": 53,
-        "status": "success",
+        "failures": 2,
+        "inWindow": 55,
+        "status": "partial",
         "total": 230
       }
     }
@@ -1272,123 +1263,123 @@
   "technology": [
     {
       "category": "security",
-      "publishedAt": "2026-12-17T17:35:00+00:00",
+      "publishedAt": "2026-12-18T18:06:04+00:00",
       "source": "The Register",
-      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-      "title": "Oracle squashes critical database bug that's been lurking since 2002",
-      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "You can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python. Try out the step-by-step guide and explore the GitHub sample . During major…",
-      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "In agentic reinforcement learning (RL), a model doesn’t just predict the next token, it learns by doing. At every training step, the model runs thousands of parallel trial-and-error attempts (rollouts), and each rollout needs its own isolated sandbox to write code, call tools…",
-      "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven…",
-      "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
-      "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Following the open-source community's general availability release of PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud SQL. This preview allows you to immediately test and explore the latest features across five key areas: Performance Observability…",
-      "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
-      "url": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/"
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-17T15:34:00+00:00",
-      "source": "The Register",
-      "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
-      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-17T14:20:00+00:00",
-      "source": "The Register",
-      "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
-      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-      "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-17T12:27:00+00:00",
-      "source": "The Register",
-      "summary": "Don't put your .sql backups in the public web root",
-      "title": "MySQL database dump left online for anyone to download",
-      "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-17T11:43:00+00:00",
-      "source": "The Register",
-      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-17T09:30:00+00:00",
-      "source": "The Register",
-      "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
-      "title": "Kids' card details caught up in HyperJar payment processor breach",
-      "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+      "publishedAt": "2026-12-18T17:23:52+00:00",
+      "source": "Ars Technica",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "publishedAt": "2026-12-18T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "December 14 - December 18 Unified Pipelines & Connections in BigQuery Studio is now GA: The BigQuery pipelines & connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service…",
-      "title": "What’s new with Google Data Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/"
+      "summary": "Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles. For state, local, education, and federal agencies bound by rigid procurement cycles, looming renewals bring rising costs, inflexible licensing, and the challenge of…",
+      "title": "Interoperability and choice in the agentic era",
+      "url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-17T07:00:00+00:00",
+      "publishedAt": "2026-12-18T17:00:00+00:00",
       "source": "Google Cloud",
-      "summary": "At our recent Google Public Sector Summit , leaders gathered to address one of the most pressing questions facing agencies today: How do we transform vast data trapped in silos into real-time insights that support mission? Building on the morning keynote, our breakout session…",
-      "title": "From fragmented to fluid: Connecting data to build the agentic future",
-      "url": "https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future/"
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-18T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers…",
+      "title": "The year in Google Cloud - 2026",
+      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-18T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise…",
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-18T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+…",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-18T16:45:08+00:00",
+      "source": "Cloudflare",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-18T16:30:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways…",
+      "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
     },
     {
       "category": "security",
-      "publishedAt": "2026-12-17T03:56:04+00:00",
+      "publishedAt": "2026-12-18T14:27:00+00:00",
       "source": "The Register",
-      "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
-      "title": "Redis recovering after attackers creamed creds, boosted backups",
-      "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
     },
     {
       "category": "tech",
-      "publishedAt": "2026-12-17T00:30:37+00:00",
-      "source": "Meta",
-      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder…",
-      "title": "A Framework for Anonymizing Unstructured Data",
-      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+      "publishedAt": "2026-12-18T12:29:00+00:00",
+      "source": "The Register",
+      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
+      "title": "'Techflation' will swallow much of next year's IT budget increases",
+      "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619"
     },
     {
-      "category": "tech",
-      "publishedAt": "2026-12-16T18:30:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Many enterprises are ready to move beyond having AI answer questions to actually helping run the business. Yet the hardest part is still unsolved: taking an insight from an AI agent and using it to safely change live business systems. If you ask an AI agent today why deliveries…",
-      "title": "Closing the loop from AI insights to action with one semantic model",
-      "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/"
+      "category": "security",
+      "publishedAt": "2026-12-18T11:45:00+00:00",
+      "source": "The Register",
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-18T09:30:00+00:00",
+      "source": "The Register",
+      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-18T06:11:16+00:00",
+      "source": "The Register",
+      "summary": "One’s a VM escape made possible by a virtual SVGA device",
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
     }
   ]
 }
