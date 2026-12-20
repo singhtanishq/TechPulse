@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 0,
+      "date": "2026-12-21",
+      "kevAdded": 0,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 31
+    },
+    {
       "cves": 1505,
       "date": "2026-12-20",
       "kevAdded": 0,
@@ -857,16 +866,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-19",
-    "date": "2026-12-20",
-    "daysObserved": 95,
-    "generatedAt": "2026-12-19T21:36:44.290275+00:00",
-    "snapshots": 95,
+    "coveredDate": "2026-12-20",
+    "date": "2026-12-21",
+    "daysObserved": 96,
+    "generatedAt": "2026-12-20T21:52:08.793926+00:00",
+    "snapshots": 96,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 16,
+      "daily_growth": 9,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -874,11 +883,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200269,
+      "stars": 200278,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": -25,
+      "daily_growth": 17,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -886,11 +895,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144068,
+      "stars": 144085,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 2,
+      "daily_growth": 14,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -898,11 +907,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138379,
+      "stars": 138393,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 29,
+      "daily_growth": 20,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -910,11 +919,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127825,
+      "stars": 127845,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 14,
+      "daily_growth": 19,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -922,11 +931,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122621,
+      "stars": 122640,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 57,
+      "daily_growth": 69,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -934,11 +943,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 121798,
+      "stars": 121867,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 45,
+      "daily_growth": 41,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -946,11 +955,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116196,
+      "stars": 116237,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 30,
+      "daily_growth": 17,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -958,11 +967,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106184,
+      "stars": 106201,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": -22,
+      "daily_growth": 17,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -970,11 +979,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99208,
+      "stars": 99225,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 20,
+      "daily_growth": 25,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -982,243 +991,28 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90237,
+      "stars": 90262,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [
-    {
-      "kind": "patch",
-      "project": "openai-python",
-      "publishedAt": "2026-12-18T21:48:54Z",
-      "repository": "openai/openai-python",
-      "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
-      "version": "v3.74.1"
-    },
-    {
-      "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-18T18:43:12Z",
-      "repository": "anthropics/anthropic-sdk-python",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
-      "version": "v2.23.0"
-    }
-  ],
+  "releases": [],
   "security": {
-    "critical": 187,
-    "high": 669,
+    "critical": 0,
+    "high": 0,
     "kevCatalogTotal": 1861,
-    "latest": [
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "TarsWeb enforces its per-application roles by calling AuthService from individual controller methods, and four methods in app/controller/patch/PatchController.js make no such call. uploadAndPublish accepts a package upload and then builds and dispatches a deployment task to every server matching the supplied application and module name, while its sibling uploadPatchPackage, which only stores the…",
-        "id": "CVE-2026-80348",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:36.990",
-        "publishedAt": "2026-08-26T10:16:42.947",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "TarsWeb enforces its per-application roles by calling AuthService from individual controller methods, and four methods in…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80348"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "EFence developed by Thinking Software Technology has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
-        "id": "CVE-2026-80235",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:29.477",
-        "publishedAt": "2026-08-26T09:16:49.027",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "EFence developed by Thinking Software Technology has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80235"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "CAYIN CMS-WS and CMS-SE developed by CAYIN Technology have a Missing Authentication vulnerability. Unauthenticated remote attackers can obtain media file lists via specific functionality, resulting in partial information disclosure.",
-        "id": "CVE-2026-80234",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:29.310",
-        "publishedAt": "2026-08-26T09:16:48.880",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "CAYIN CMS-WS and CMS-SE developed by CAYIN Technology have a Missing Authentication vulnerability. Unauthenticated remote attackers can obtain media file lists…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80234"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "4.0",
-        "description": "LibreNMS’s Virtualization Discovery module is vulnerable to command line injection. An authenticated admin user can execute arbitrary code on the host server.",
-        "id": "CVE-2026-80214",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:28.007",
-        "publishedAt": "2026-08-26T05:18:28.127",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "LibreNMS’s Virtualization Discovery module is vulnerable to command line injection. An authenticated admin user can execute arbitrary code on the host server.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80214"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "NLTK versions before 3.10.0 contain a regular expression denial of service vulnerability in Text.findall() and TokenSearcher.findall() methods that accept user-supplied regular expressions without validation or timeout. Attackers can supply crafted regex patterns that cause catastrophic backtracking, resulting in indefinite CPU saturation and denial of service to all users of the Python process.",
-        "id": "CVE-2026-80205",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:26.873",
-        "publishedAt": "2026-08-26T11:16:39.950",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "NLTK versions before 3.10.0 contain a regular expression denial of service vulnerability in Text.findall() and TokenSearcher.findall() methods that accept…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80205"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "The Grav API plugin (getgrav/grav-plugin-api) before 1.0.18 does not apply the API-key scope cap in the injectSecurityTab() function of BlueprintController when deciding whether a page's security/permissions blueprint section is editable. Because the function performs raw isSuperAdmin()/hasPermission() checks without a request parameter, it cannot enforce scopeAllows(). A caller holding a scoped…",
-        "id": "CVE-2026-80204",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:26.613",
-        "publishedAt": "2026-08-26T11:16:39.797",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "The Grav API plugin (getgrav/grav-plugin-api) before 1.0.18 does not apply the API-key scope cap in the injectSecurityTab() function of BlueprintController…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80204"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "The getgrav/grav-plugin-api plugin before 1.0.18 does not enforce API-key scope in the requireNotSuperTarget() function in UsersController.php across seven sensitive user-management endpoints. The check uses isSuperAdmin() on the acting account rather than verifying whether the specific API key carries super authority (via isSuperWithinScope()). As a result, an API key scoped below full super…",
-        "id": "CVE-2026-80203",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:26.433",
-        "publishedAt": "2026-08-26T11:16:39.647",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "The getgrav/grav-plugin-api plugin before 1.0.18 does not enforce API-key scope in the requireNotSuperTarget() function in UsersController.php across seven…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80203"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Kimai before 2.63.0 contains a business logic / improper authorization vulnerability in the team update API endpoint (PATCH /api/teams/{id}), which removes all existing team members before validating the submitted replacement member list. An authenticated teamlead (or other user) with permission to edit a team can submit a malformed members payload; although Kimai returns a validation error, the…",
-        "id": "CVE-2026-80195",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:25.540",
-        "publishedAt": "2026-08-26T05:18:26.937",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Kimai before 2.63.0 contains a business logic / improper authorization vulnerability in the team update API endpoint (PATCH /api/teams/{id}), which removes all…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80195"
-      },
-      {
-        "cvss_score": 7.6,
-        "cvss_version": "4.0",
-        "description": "In OpenStack Keystone before 29.0.3, tokens obtained via delegated authentication mechanisms (OAuth1 access tokens, application credentials, trusts) could be submitted to the token-method authentication path for reauthentication to escape their intended project scope. When an application credential token was presented with no explicit scope, Keystone would issue a new token scoped to the…",
-        "id": "CVE-2026-80184",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:24.403",
-        "publishedAt": "2026-08-25T22:17:07.250",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "In OpenStack Keystone before 29.0.3, tokens obtained via delegated authentication mechanisms (OAuth1 access tokens, application credentials, trusts) could be…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80184"
-      },
-      {
-        "cvss_score": 9.2,
-        "cvss_version": "4.0",
-        "description": "ClipBucket V5's web installer fails to properly validate or escape the php_cli_filepath parameter before passing it to shell execution. Unauthenticated attackers can submit a crafted POST request to the installer with a malicious php_cli_filepath value to execute arbitrary commands as the web server user.",
-        "id": "CVE-2026-80138",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T08:38:20.600",
-        "publishedAt": "2026-08-25T23:17:59.860",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "ClipBucket V5's web installer fails to properly validate or escape the php_cli_filepath parameter before passing it to shell execution. Unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80138"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in libcap. A local unprivileged user can exploit a Time-of-check-to-time-of-use (TOCTOU) race condition in the `cap_set_file()` function. This allows an attacker with write access to a parent directory to redirect file capability updates to an attacker-controlled file. By doing so, capabilities can be injected into or stripped from unintended executables, leading to privilege…",
-        "id": "CVE-2026-4878",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T07:51:04.850",
-        "publishedAt": "2026-04-09T16:16:31.987",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A flaw was found in libcap. A local unprivileged user can exploit a Time-of-check-to-time-of-use (TOCTOU) race condition in the `cap_set_file()` function. This…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4878"
-      },
-      {
-        "cvss_score": 6.3,
-        "cvss_version": "4.0",
-        "description": "Users were able to upload files with arbitrary MIME types to forms using FileUpload or ImageUpload elements with allowedMimeTypes configured. The restriction was not enforced server-side because the MimeTypeValidator was registered during form building before concrete form definition properties were applied, resulting in the validator never being added to the processing pipeline. This issue…",
-        "id": "CVE-2026-15305",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T06:42:15.467",
-        "publishedAt": "2026-07-14T13:18:16.270",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Users were able to upload files with arbitrary MIME types to forms using FileUpload or ImageUpload elements with allowedMimeTypes configured. The restriction…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15305"
-      },
-      {
-        "cvss_score": 1.9,
-        "cvss_version": "4.0",
-        "description": "A flaw has been found in pdeljanov Symphonia up to 0.6.0. This vulnerability affects unknown code of the component Metadata Handler. This manipulation causes denial of service. The attack needs to be launched locally. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
-        "id": "CVE-2026-15276",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T06:42:11.417",
-        "publishedAt": "2026-07-09T22:17:03.450",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A flaw has been found in pdeljanov Symphonia up to 0.6.0. This vulnerability affects unknown code of the component Metadata Handler. This manipulation causes…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15276"
-      },
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "4.0",
-        "description": "A security vulnerability has been detected in TOTOLINK A3000RU, A3100R, A950RG, AC1200T10, CP450, CS185R_T10 and EX200 up to 20260906. Affected by this issue is some unknown functionality of the file /etc/boa/boa.conf of the component Web Interface. The manipulation leads to least privilege violation. The attack may be initiated remotely. The attack's complexity is rated as high. The exploitation…",
-        "id": "CVE-2026-15271",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T06:42:09.937",
-        "publishedAt": "2026-07-09T22:17:02.210",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A security vulnerability has been detected in TOTOLINK A3000RU, A3100R, A950RG, AC1200T10, CP450, CS185R_T10 and EX200 up to 20260906. Affected by this issue…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15271"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "4.0",
-        "description": "A weakness has been identified in D-link DIR-823G 1.0.2B05_20181207. Affected by this vulnerability is an unknown functionality of the file /etc/boa/boa.conf of the component Web Interface. Executing a manipulation can lead to least privilege violation. The attack can be launched remotely. The attack requires a high level of complexity. The exploitation appears to be difficult. The exploit has…",
-        "id": "CVE-2026-15270",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-19T06:42:09.360",
-        "publishedAt": "2026-07-09T20:16:28.887",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "A weakness has been identified in D-link DIR-823G 1.0.2B05_20181207. Affected by this vulnerability is an unknown functionality of the file /etc/boa/boa.conf…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15270"
-      }
-    ],
-    "low": 100,
-    "medium": 544,
-    "none": 2,
-    "unscored": 3
+    "latest": [],
+    "low": 0,
+    "medium": 0,
+    "none": 0,
+    "unscored": 0
   },
   "snapshot": {
-    "cves": 1505,
+    "cves": 0,
     "kevAdded": 0,
-    "knownExploited": 11,
+    "knownExploited": 0,
     "projects": 18,
-    "releases": 2,
-    "techEntries": 46
+    "releases": 0,
+    "techEntries": 31
   },
   "sources": {
     "opensource": {
@@ -1232,7 +1026,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 2,
+        "inWindow": 0,
         "status": "partial",
         "total": 58
       }
@@ -1246,15 +1040,15 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1505,
-        "status": "success",
-        "total": 1505
+        "inWindow": 0,
+        "status": "empty",
+        "total": 0
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 46,
+        "inWindow": 31,
         "status": "partial",
         "total": 231
       }

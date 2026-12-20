@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "collectedAt": "2026-12-20T21:51:01.616153+00:00",
+    "count": 0,
+    "reportingDate": "2026-12-21",
+    "source": "NVD",
+    "window": {
+      "end": "2026-12-20T18:29:59.999Z",
+      "start": "2026-12-19T18:30:00.000Z"
+    }
+  },
+  "vulnerabilities": []
+}
