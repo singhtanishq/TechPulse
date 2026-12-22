@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 2465,
+      "date": "2026-12-23",
+      "kevAdded": 2,
+      "knownExploited": 7,
+      "projects": 18,
+      "releases": 7,
+      "techEntries": 15
+    },
+    {
       "cves": 1305,
       "date": "2026-12-22",
       "kevAdded": 0,
@@ -875,16 +884,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-21",
-    "date": "2026-12-22",
-    "daysObserved": 97,
-    "generatedAt": "2026-12-22T00:58:01.999630+00:00",
-    "snapshots": 97,
+    "coveredDate": "2026-12-22",
+    "date": "2026-12-23",
+    "daysObserved": 98,
+    "generatedAt": "2026-12-22T23:28:21.138958+00:00",
+    "snapshots": 98,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 4,
+      "daily_growth": 40,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -892,11 +901,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200282,
+      "stars": 200322,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 17,
+      "daily_growth": 38,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -904,11 +913,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144102,
+      "stars": 144140,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 14,
+      "daily_growth": 40,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -916,11 +925,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138407,
+      "stars": 138447,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 6,
+      "daily_growth": 35,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -928,11 +937,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127851,
+      "stars": 127886,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 6,
+      "daily_growth": 35,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -940,11 +949,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122646,
+      "stars": 122681,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 72,
+      "daily_growth": 82,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -952,11 +961,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 121939,
+      "stars": 122021,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 36,
+      "daily_growth": 51,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -964,11 +973,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116273,
+      "stars": 116324,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 26,
+      "daily_growth": 39,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -976,11 +985,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106227,
+      "stars": 106266,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 18,
+      "daily_growth": 37,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -988,11 +997,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99243,
+      "stars": 99280,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 11,
+      "daily_growth": 42,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1000,252 +1009,288 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90273,
+      "stars": 90315,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "other",
-      "project": "vite",
-      "publishedAt": "2026-12-21T08:39:02Z",
-      "repository": "vitejs/vite",
+      "kind": "minor",
+      "project": "framework",
+      "publishedAt": "2026-12-22T15:29:53Z",
+      "repository": "laravel/framework",
       "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
-      "version": "create-vite@9.4.2"
+      "url": "https://github.com/laravel/framework/releases/tag/v12.78.0",
+      "version": "v12.78.0"
+    },
+    {
+      "kind": "minor",
+      "project": "framework",
+      "publishedAt": "2026-12-22T15:25:24Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.49.0",
+      "version": "v13.49.0"
     },
     {
       "kind": "other",
       "project": "vite",
-      "publishedAt": "2026-12-21T08:25:13Z",
+      "publishedAt": "2026-12-22T10:41:38Z",
       "repository": "vitejs/vite",
       "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
-      "version": "plugin-legacy@8.2.6"
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
+      "version": "plugin-legacy@6.1.2"
+    },
+    {
+      "kind": "other",
+      "project": "vite",
+      "publishedAt": "2026-12-22T10:39:51Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
+      "version": "plugin-legacy@8.2.7"
+    },
+    {
+      "kind": "other",
+      "project": "vite",
+      "publishedAt": "2026-12-22T10:38:08Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
+      "version": "plugin-legacy@7.2.2"
     },
     {
       "kind": "patch",
-      "project": "vite",
-      "publishedAt": "2026-12-21T08:22:18Z",
-      "repository": "vitejs/vite",
+      "project": "tensorflow",
+      "publishedAt": "2026-12-22T05:22:48Z",
+      "repository": "tensorflow/tensorflow",
       "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
-      "version": "v8.4.5"
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1",
+      "version": "v2.22.1"
+    },
+    {
+      "kind": "minor",
+      "project": "anthropic-sdk-python",
+      "publishedAt": "2026-12-21T19:31:37Z",
+      "repository": "anthropics/anthropic-sdk-python",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "version": "v2.24.0"
     }
   ],
   "security": {
-    "critical": 118,
-    "high": 502,
-    "kevCatalogTotal": 1861,
+    "critical": 234,
+    "high": 708,
+    "kevCatalogTotal": 1863,
     "latest": [
       {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "Use after free in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
-        "id": "CVE-2026-124083",
+        "cvss_score": 6.3,
+        "cvss_version": "4.0",
+        "description": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 write request parameters into the response without neutralising them, and the main panel loader accepts a content address on another origin. A remote attacker can execute script in the browser of an authenticated user who opens a crafted link, and act in N-central with that user's permissions.",
+        "id": "CVE-2026-148709",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:29:31.977",
-        "publishedAt": "2026-12-08T18:20:03.433",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Use after free in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124083"
-      },
-      {
-        "cvss_score": 5.6,
-        "cvss_version": "3.1",
-        "description": "Improper access control in Windows Named Pipe File System allows an authorized attacker to disclose information locally.",
-        "id": "CVE-2026-124084",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:29:02.700",
-        "publishedAt": "2026-12-08T18:20:03.663",
+        "lastModifiedAt": "2026-12-22T18:29:46.063",
+        "publishedAt": "2026-12-09T15:18:59.967",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Improper access control in Windows Named Pipe File System allows an authorized attacker to disclose information locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124084"
+        "title": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 write request parameters into the response without neutralising them, and the main…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148709"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
-        "id": "CVE-2026-124085",
+        "cvss_score": 6.3,
+        "cvss_version": "4.0",
+        "description": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 display stored text as HTML without neutralising it, including names and values entered by users, data reported by monitored devices and agents, and data returned by PSA integrations. An attacker who can supply such data can execute script in the browser of an authenticated user who views the affected page, and act in…",
+        "id": "CVE-2026-148710",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:28:25.030",
-        "publishedAt": "2026-12-08T18:20:03.907",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124085"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "Untrusted pointer dereference in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
-        "id": "CVE-2026-124086",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:27:49.670",
-        "publishedAt": "2026-12-08T18:20:04.157",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Untrusted pointer dereference in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124086"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
-        "id": "CVE-2026-124088",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:26:54.923",
-        "publishedAt": "2026-12-08T18:20:04.650",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124088"
-      },
-      {
-        "cvss_score": 10.0,
-        "cvss_version": "3.1",
-        "description": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
-        "id": "CVE-2026-137296",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:26:29.687",
-        "publishedAt": "2026-12-01T20:18:51.590",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137296"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "3.1",
-        "description": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
-        "id": "CVE-2026-124089",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:26:06.247",
-        "publishedAt": "2026-12-08T18:20:04.890",
+        "lastModifiedAt": "2026-12-22T18:26:55.180",
+        "publishedAt": "2026-12-09T15:19:00.120",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124089"
+        "title": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 display stored text as HTML without neutralising it, including names and values…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148710"
       },
       {
-        "cvss_score": 9.1,
+        "cvss_score": 8.1,
         "cvss_version": "3.1",
-        "description": "Broken authentication controls in the affected interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to gain unauthorized access to the affected system, impacting both confidentiality and integrity. Successful exploitation could allow an attacker to modify the configuration of managed devices.",
-        "id": "CVE-2026-137295",
+        "description": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
+        "id": "CVE-2026-125602",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:25:57.277",
-        "publishedAt": "2026-12-01T20:18:51.450",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-22T18:21:22.740",
+        "publishedAt": "2026-12-08T18:20:40.747",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "Broken authentication controls in the affected interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to gain…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137295"
+        "title": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125602"
       },
       {
-        "cvss_score": 9.1,
+        "cvss_score": 6.1,
         "cvss_version": "3.1",
-        "description": "Hard-coded credentials exist in On-Premises deployments of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
-        "id": "CVE-2026-137294",
+        "description": "Unauthenticated Reflected Cross-Site Scripting (XSS) vulnerability in Mati Skiba @ Rav Messer's Ravpage plugin <= 2.16 at WordPress.",
+        "id": "CVE-2022-29415",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:24:58.223",
-        "publishedAt": "2026-12-01T20:18:51.320",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-22T18:21:09.473",
+        "publishedAt": "2022-04-28T16:15:08.440",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Hard-coded credentials exist in On-Premises deployments of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137294"
+        "title": "Unauthenticated Reflected Cross-Site Scripting (XSS) vulnerability in Mati Skiba @ Rav Messer's Ravpage plugin <= 2.16 at WordPress.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-29415"
       },
       {
-        "cvss_score": 9.3,
+        "cvss_score": 7.8,
         "cvss_version": "3.1",
-        "description": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to send arbitrary email messages on behalf of the affected system.",
-        "id": "CVE-2026-137293",
+        "description": "A command injection flaw was found in rpm. Installing or rebuilding a source RPM whose source or spec file basenames contain a %() macro construct causes rpm to execute an attacker-controlled shell command via popen() while relocating the source file list. This allows arbitrary command execution as the invoking (typically non-root) user, simply by installing, rebuilding, or otherwise processing…",
+        "id": "CVE-2026-95521",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:24:43.290",
-        "publishedAt": "2026-12-01T20:18:51.200",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-22T18:19:50.550",
+        "publishedAt": "2026-09-24T14:18:20.290",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137293"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "3.1",
-        "description": "A cross-site request forgery (CSRF) vulnerability in the web-based management interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to perform actions on behalf of an authenticated user, when certain preconditions are met.",
-        "id": "CVE-2026-137292",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:24:12.313",
-        "publishedAt": "2026-12-01T20:18:51.083",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "A cross-site request forgery (CSRF) vulnerability in the web-based management interface of HPE Networking Central On-Premises (COP) could allow an…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137292"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "3.1",
-        "description": "An authentication bypass in the API of HPE Networking Central On-Premises (COP) allows an unauthenticated remote attacker to circumvent existing authentication controls. Successful exploitation could allow an attacker to gain unauthorized read-write access to the sensitive system information.",
-        "id": "CVE-2026-137291",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:23:06.607",
-        "publishedAt": "2026-12-01T20:18:50.963",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "An authentication bypass in the API of HPE Networking Central On-Premises (COP) allows an unauthenticated remote attacker to circumvent existing authentication…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137291"
-      },
-      {
-        "cvss_score": 9.6,
-        "cvss_version": "3.1",
-        "description": "A server-side request forgery (SSRF) vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote attacker authenticated with low privileges to obtain and/or modify sensitive information from the affected system.",
-        "id": "CVE-2026-137290",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:22:23.190",
-        "publishedAt": "2026-12-01T20:18:50.813",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "A server-side request forgery (SSRF) vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137290"
+        "title": "A command injection flaw was found in rpm. Installing or rebuilding a source RPM whose source or spec file basenames contain a %() macro construct causes rpm…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95521"
       },
       {
         "cvss_score": 7.1,
         "cvss_version": "3.1",
-        "description": "A cross-site request forgery (CSRF) vulnerability exists in the web-based management interface of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to perform unauthorized configuration changes for certain managed devices on behalf of an authenticated user.",
-        "id": "CVE-2026-137304",
+        "description": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is 0xFFFFFFFFFFFFFFFF causes an integer overflow in iterReadArchiveNext() that shrinks a buffer allocation to one byte, after which the payload's independently-controlled cpio filesize field is used to write attacker-controlled data past the end of that…",
+        "id": "CVE-2026-95520",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:21:35.620",
-        "publishedAt": "2026-12-01T20:18:52.517",
+        "lastModifiedAt": "2026-12-22T18:19:49.993",
+        "publishedAt": "2026-09-29T12:17:12.650",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A cross-site request forgery (CSRF) vulnerability exists in the web-based management interface of HPE Networking Central On-Premises (COP). Successful…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137304"
+        "title": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95520"
       },
       {
-        "cvss_score": 8.5,
+        "cvss_score": 7.8,
         "cvss_version": "3.1",
-        "description": "A path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to overwrite certain files on the affected system, possibly leading to a denial-of-service condition.",
-        "id": "CVE-2026-137303",
+        "description": "A flaw was found in rpm. An attacker can supply a crafted manifest file that, when processed by a user or automation using `rpm -q -p` or similar manifest-processing flows, leads to arbitrary code execution. This occurs because manifest entries are unexpectedly macro-expanded before being opened, allowing embedded shell commands to run with the privileges of the `rpm` process. Successful…",
+        "id": "CVE-2026-95519",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-21T18:21:32.483",
-        "publishedAt": "2026-12-01T20:18:52.400",
+        "lastModifiedAt": "2026-12-22T18:19:49.373",
+        "publishedAt": "2026-09-24T14:18:20.153",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137303"
+        "title": "A flaw was found in rpm. An attacker can supply a crafted manifest file that, when processed by a user or automation using `rpm -q -p` or similar…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95519"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+        "id": "CVE-2026-86572",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:49.227",
+        "publishedAt": "2026-12-22T06:19:40.950",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86572"
+      },
+      {
+        "cvss_score": 7.3,
+        "cvss_version": "3.1",
+        "description": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+        "id": "CVE-2026-86571",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:49.083",
+        "publishedAt": "2026-12-22T06:19:40.787",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86571"
+      },
+      {
+        "cvss_score": 7.3,
+        "cvss_version": "3.1",
+        "description": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+        "id": "CVE-2026-86570",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:47.953",
+        "publishedAt": "2026-12-22T06:19:40.617",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86570"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in GLib2. When g_file_replace() is used with G_FILE_CREATE_REPLACE_DESTINATION and creating the .goutputstream-XXXXXX temporary file fails, the library unlinks the destination and recreates it without exclusive creation or symlink protection. A local attacker who can write to the destination directory can win that race and redirect the write to another file.",
+        "id": "CVE-2026-86469",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:47.523",
+        "publishedAt": "2026-09-07T16:17:30.713",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A flaw was found in GLib2. When g_file_replace() is used with G_FILE_CREATE_REPLACE_DESTINATION and creating the .goutputstream-XXXXXX temporary file fails…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86469"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "A Deserialization of Untrusted Data vulnerability in the Thrift metastore expression processing component in Google Cloud Dataproc Metastore (2.3.6 and 3.1.2) prior to 2026-11-26 and Cloud Dataproc (2.3) image versions prior to 2.3.42 on Google Cloud Platform allows an unauthenticated attacker with network access to the Thrift endpoint to execute arbitrary code using a crafted serialized…",
+        "id": "CVE-2026-85269",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:47.400",
+        "publishedAt": "2026-12-21T19:19:11.063",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "A Deserialization of Untrusted Data vulnerability in the Thrift metastore expression processing component in Google Cloud Dataproc Metastore (2.3.6 and 3.1.2)…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85269"
+      },
+      {
+        "cvss_score": 3.7,
+        "cvss_version": "3.1",
+        "description": "NVIDIA Dynamo for Linux contains a vulnerability where an attacker could cause a server-side request forgery. A successful exploit of this vulnerability might lead to information disclosure.",
+        "id": "CVE-2026-67461",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:47.060",
+        "publishedAt": "2026-12-22T14:21:18.510",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "NVIDIA Dynamo for Linux contains a vulnerability where an attacker could cause a server-side request forgery. A successful exploit of this vulnerability might…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67461"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, positions every nested inline box twice when the root element of the document is right-to-left, once to measure it and once to place it. Each nesting level doubles the work, so layout time grows exponentially with the nesting depth. An attacker who can supply HTML that an application renders in a right-to-left document can…",
+        "id": "CVE-2026-157881",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:46.537",
+        "publishedAt": "2026-12-22T15:18:49.497",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, positions every nested inline box twice when the root element of the document is…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157881"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, repeats the value of the CSS leader() function as many times as the line width divided by the width of the value, without checking that width. A leader in a tiny font asks for gigabytes of text and makes the render fail with an OutOfMemoryError. An empty leader divides by zero and repeats about two billion times, which…",
+        "id": "CVE-2026-157880",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-22T18:19:46.370",
+        "publishedAt": "2026-12-22T15:18:49.317",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, repeats the value of the CSS leader() function as many times as the line width…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157880"
       }
     ],
-    "low": 88,
-    "medium": 481,
-    "none": 1,
-    "unscored": 115
+    "low": 152,
+    "medium": 806,
+    "none": 0,
+    "unscored": 565
   },
   "snapshot": {
-    "cves": 1305,
-    "kevAdded": 0,
-    "knownExploited": 29,
+    "cves": 2465,
+    "kevAdded": 2,
+    "knownExploited": 7,
     "projects": 18,
-    "releases": 3,
-    "techEntries": 14
+    "releases": 7,
+    "techEntries": 15
   },
   "sources": {
     "opensource": {
@@ -1259,35 +1304,99 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 3,
+        "inWindow": 7,
         "status": "partial",
-        "total": 58
+        "total": 59
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 1861
+        "inWindow": 2,
+        "status": "success",
+        "total": 1863
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1305,
+        "inWindow": 2465,
         "status": "success",
-        "total": 1305
+        "total": 2465
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 14,
+        "inWindow": 15,
         "status": "partial",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-22T18:28:16+00:00",
+      "source": "Cloudflare",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-22T17:10:18+00:00",
+      "source": "Cloudflare",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-22T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-22T12:18:08+00:00",
+      "source": "The Register",
+      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-22T11:26:00+00:00",
+      "source": "The Register",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-22T00:02:45+00:00",
+      "source": "The Register",
+      "summary": "All of those 'we don't hurt people' claims seem a little suspect",
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+      "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-21T21:18:51+00:00",
+      "source": "The Register",
+      "summary": "The model is the problem and the solution",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T20:00:00+00:00",
+      "source": "Microsoft",
+      "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+      "title": "Azure Functions Hosted Skills, Meet The Squish",
+      "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-21T18:20:37+00:00",
@@ -1343,62 +1452,6 @@
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
       "title": "Introducing global rate limiting",
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-19T11:16:31+00:00",
-      "source": "Netflix",
-      "summary": "",
-      "title": "Generative Recommendation at Netflix with Semantic IDs",
-      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-19T10:39:00+00:00",
-      "source": "The Register",
-      "summary": "Turntag is the tenth known strain of ICS malware",
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T22:55:08+00:00",
-      "source": "Ars Technica",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T21:30:00+00:00",
-      "source": "Google Cloud",
-      "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning…",
-      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-18T20:48:59+00:00",
-      "source": "Ars Technica",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T20:30:00+00:00",
-      "source": "Google Cloud",
-      "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational…",
-      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-      "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T20:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without…",
-      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-      "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/"
     }
   ]
 }

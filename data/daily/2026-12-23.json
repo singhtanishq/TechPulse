@@ -1,0 +1,369 @@
+{
+  "coveredIstDay": "2026-12-22",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T23:28:21.138958+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 40,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200322,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 38,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144140,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 40,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138447,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 35,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 127886,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 35,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122681,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 82,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122021,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 51,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116324,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 39,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106266,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 37,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99280,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 42,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90315,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 3,
+      "other": 3,
+      "patch": 1
+    },
+    "recent": [
+      {
+        "project": "framework",
+        "published_at": "2026-12-22T15:29:53Z",
+        "repository": "laravel/framework",
+        "url": "https://github.com/laravel/framework/releases/tag/v12.78.0",
+        "version": "v12.78.0"
+      },
+      {
+        "project": "framework",
+        "published_at": "2026-12-22T15:25:24Z",
+        "repository": "laravel/framework",
+        "url": "https://github.com/laravel/framework/releases/tag/v13.49.0",
+        "version": "v13.49.0"
+      },
+      {
+        "project": "vite",
+        "published_at": "2026-12-22T10:41:38Z",
+        "repository": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
+        "version": "plugin-legacy@6.1.2"
+      },
+      {
+        "project": "vite",
+        "published_at": "2026-12-22T10:39:51Z",
+        "repository": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
+        "version": "plugin-legacy@8.2.7"
+      },
+      {
+        "project": "vite",
+        "published_at": "2026-12-22T10:38:08Z",
+        "repository": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
+        "version": "plugin-legacy@7.2.2"
+      },
+      {
+        "project": "tensorflow",
+        "published_at": "2026-12-22T05:22:48Z",
+        "repository": "tensorflow/tensorflow",
+        "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1",
+        "version": "v2.22.1"
+      },
+      {
+        "project": "anthropic-sdk-python",
+        "published_at": "2026-12-21T19:31:37Z",
+        "repository": "anthropics/anthropic-sdk-python",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+        "version": "v2.24.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-145459",
+        "date_added": "2026-12-22",
+        "product": "iOS and iPadOS",
+        "vendor_project": "Apple",
+        "vulnerability_name": "Apple iOS and iPadOS SQL Injection Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-138442",
+        "date_added": "2026-12-22",
+        "product": "ServiceNow AI Platform",
+        "vendor_project": "ServiceNow",
+        "vulnerability_name": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 6.3,
+        "description": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 write request parameters into the response without neutralising them, and the main panel loader accepts a content address on an",
+        "id": "CVE-2026-148709",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148709"
+      },
+      {
+        "cvss": 6.3,
+        "description": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 display stored text as HTML without neutralising it, including names and values entered by users, data reported by monitored de",
+        "id": "CVE-2026-148710",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148710"
+      },
+      {
+        "cvss": 8.1,
+        "description": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
+        "id": "CVE-2026-125602",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125602"
+      },
+      {
+        "cvss": 6.1,
+        "description": "Unauthenticated Reflected Cross-Site Scripting (XSS) vulnerability in Mati Skiba @ Rav Messer's Ravpage plugin <= 2.16 at WordPress.",
+        "id": "CVE-2022-29415",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-29415"
+      },
+      {
+        "cvss": 7.8,
+        "description": "A command injection flaw was found in rpm. Installing or rebuilding a source RPM whose source or spec file basenames contain a %() macro construct causes rpm to execute an attacker-controlled shell co",
+        "id": "CVE-2026-95521",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95521"
+      },
+      {
+        "cvss": 7.1,
+        "description": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is 0xFFFFFFFFFFFFFFFF causes an integer overflow in it",
+        "id": "CVE-2026-95520",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95520"
+      },
+      {
+        "cvss": 7.8,
+        "description": "A flaw was found in rpm. An attacker can supply a crafted manifest file that, when processed by a user or automation using `rpm -q -p` or similar manifest-processing flows, leads to arbitrary code exe",
+        "id": "CVE-2026-95519",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95519"
+      },
+      {
+        "cvss": 7.0,
+        "description": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+        "id": "CVE-2026-86572",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86572"
+      },
+      {
+        "cvss": 7.3,
+        "description": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+        "id": "CVE-2026-86571",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86571"
+      },
+      {
+        "cvss": 7.3,
+        "description": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+        "id": "CVE-2026-86570",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86570"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 234,
+      "HIGH": 708,
+      "LOW": 152,
+      "MEDIUM": 806,
+      "NONE": 0,
+      "UNSCORED": 565
+    }
+  },
+  "snapshot": {
+    "cves": 2465,
+    "kevAdded": 2,
+    "knownExploited": 7,
+    "projects": 18,
+    "releases": 7,
+    "techEntries": 15
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 2,
+      "status": "success",
+      "total": 1863
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 7,
+      "status": "partial",
+      "total": 59
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 2465,
+      "status": "success",
+      "total": 2465
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 15,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 4,
+      "tech": 11
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-22T18:28:16+00:00",
+        "source": "Cloudflare",
+        "title": "How we built UDP flood protection for Cloudflare Realtime",
+        "url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+      },
+      {
+        "published_at": "2026-12-22T17:10:18+00:00",
+        "source": "Cloudflare",
+        "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+      },
+      {
+        "published_at": "2026-12-22T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+      },
+      {
+        "published_at": "2026-12-22T12:18:08+00:00",
+        "source": "The Register",
+        "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+        "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+      },
+      {
+        "published_at": "2026-12-22T11:26:00+00:00",
+        "source": "The Register",
+        "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+        "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+      },
+      {
+        "published_at": "2026-12-22T00:02:45+00:00",
+        "source": "The Register",
+        "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+        "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
+      },
+      {
+        "published_at": "2026-12-21T21:18:51+00:00",
+        "source": "The Register",
+        "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+        "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+      },
+      {
+        "published_at": "2026-12-21T20:00:00+00:00",
+        "source": "Microsoft",
+        "title": "Azure Functions Hosted Skills, Meet The Squish",
+        "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"
+      },
+      {
+        "published_at": "2026-12-21T18:20:37+00:00",
+        "source": "Netflix",
+        "title": "Building a Real-Time Ads Entity Graph",
+        "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-21T17:30:16+00:00",
+        "source": "GitHub Blog",
+        "title": "Highlights from Git 2.98",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      }
+    ],
+    "sources": {
+      "Cloudflare": 3,
+      "GitHub Blog": 3,
+      "Google Cloud": 2,
+      "Meta": 1,
+      "Microsoft": 1,
+      "Netflix": 1,
+      "The Register": 4
+    }
+  },
+  "window": {
+    "end": "2026-12-22T18:30:00+00:00",
+    "start": "2026-12-21T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}
