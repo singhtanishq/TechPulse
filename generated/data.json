@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1305,
+      "date": "2026-12-22",
+      "kevAdded": 0,
+      "knownExploited": 29,
+      "projects": 18,
+      "releases": 3,
+      "techEntries": 14
+    },
+    {
       "cves": 0,
       "date": "2026-12-21",
       "kevAdded": 0,
@@ -866,16 +875,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-20",
-    "date": "2026-12-21",
-    "daysObserved": 96,
-    "generatedAt": "2026-12-20T21:52:08.793926+00:00",
-    "snapshots": 96,
+    "coveredDate": "2026-12-21",
+    "date": "2026-12-22",
+    "daysObserved": 97,
+    "generatedAt": "2026-12-22T00:58:01.999630+00:00",
+    "snapshots": 97,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 9,
+      "daily_growth": 4,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -883,7 +892,7 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200278,
+      "stars": 200282,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
@@ -895,7 +904,7 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144085,
+      "stars": 144102,
       "url": "https://github.com/vercel/next.js"
     },
     {
@@ -907,11 +916,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138393,
+      "stars": 138407,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 20,
+      "daily_growth": 6,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -919,11 +928,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127845,
+      "stars": 127851,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 19,
+      "daily_growth": 6,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -931,11 +940,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122640,
+      "stars": 122646,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 69,
+      "daily_growth": 72,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -943,11 +952,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 121867,
+      "stars": 121939,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 41,
+      "daily_growth": 36,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -955,11 +964,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116237,
+      "stars": 116273,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 17,
+      "daily_growth": 26,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -967,11 +976,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106201,
+      "stars": 106227,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 17,
+      "daily_growth": 18,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -979,11 +988,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99225,
+      "stars": 99243,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 25,
+      "daily_growth": 11,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -991,28 +1000,252 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90262,
+      "stars": 90273,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "kind": "other",
+      "project": "vite",
+      "publishedAt": "2026-12-21T08:39:02Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+      "version": "create-vite@9.4.2"
+    },
+    {
+      "kind": "other",
+      "project": "vite",
+      "publishedAt": "2026-12-21T08:25:13Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
+      "version": "plugin-legacy@8.2.6"
+    },
+    {
+      "kind": "patch",
+      "project": "vite",
+      "publishedAt": "2026-12-21T08:22:18Z",
+      "repository": "vitejs/vite",
+      "source": "GitHub",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+      "version": "v8.4.5"
+    }
+  ],
   "security": {
-    "critical": 0,
-    "high": 0,
+    "critical": 118,
+    "high": 502,
     "kevCatalogTotal": 1861,
-    "latest": [],
-    "low": 0,
-    "medium": 0,
-    "none": 0,
-    "unscored": 0
+    "latest": [
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "Use after free in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-124083",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:29:31.977",
+        "publishedAt": "2026-12-08T18:20:03.433",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Use after free in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124083"
+      },
+      {
+        "cvss_score": 5.6,
+        "cvss_version": "3.1",
+        "description": "Improper access control in Windows Named Pipe File System allows an authorized attacker to disclose information locally.",
+        "id": "CVE-2026-124084",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:29:02.700",
+        "publishedAt": "2026-12-08T18:20:03.663",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper access control in Windows Named Pipe File System allows an authorized attacker to disclose information locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124084"
+      },
+      {
+        "cvss_score": 8.8,
+        "cvss_version": "3.1",
+        "description": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
+        "id": "CVE-2026-124085",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:28:25.030",
+        "publishedAt": "2026-12-08T18:20:03.907",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124085"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "Untrusted pointer dereference in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-124086",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:27:49.670",
+        "publishedAt": "2026-12-08T18:20:04.157",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Untrusted pointer dereference in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124086"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-124088",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:26:54.923",
+        "publishedAt": "2026-12-08T18:20:04.650",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124088"
+      },
+      {
+        "cvss_score": 10.0,
+        "cvss_version": "3.1",
+        "description": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
+        "id": "CVE-2026-137296",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:26:29.687",
+        "publishedAt": "2026-12-01T20:18:51.590",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137296"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
+        "id": "CVE-2026-124089",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:26:06.247",
+        "publishedAt": "2026-12-08T18:20:04.890",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124089"
+      },
+      {
+        "cvss_score": 9.1,
+        "cvss_version": "3.1",
+        "description": "Broken authentication controls in the affected interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to gain unauthorized access to the affected system, impacting both confidentiality and integrity. Successful exploitation could allow an attacker to modify the configuration of managed devices.",
+        "id": "CVE-2026-137295",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:25:57.277",
+        "publishedAt": "2026-12-01T20:18:51.450",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Broken authentication controls in the affected interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to gain…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137295"
+      },
+      {
+        "cvss_score": 9.1,
+        "cvss_version": "3.1",
+        "description": "Hard-coded credentials exist in On-Premises deployments of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
+        "id": "CVE-2026-137294",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:24:58.223",
+        "publishedAt": "2026-12-01T20:18:51.320",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Hard-coded credentials exist in On-Premises deployments of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137294"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "3.1",
+        "description": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to send arbitrary email messages on behalf of the affected system.",
+        "id": "CVE-2026-137293",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:24:43.290",
+        "publishedAt": "2026-12-01T20:18:51.200",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137293"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "3.1",
+        "description": "A cross-site request forgery (CSRF) vulnerability in the web-based management interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to perform actions on behalf of an authenticated user, when certain preconditions are met.",
+        "id": "CVE-2026-137292",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:24:12.313",
+        "publishedAt": "2026-12-01T20:18:51.083",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "A cross-site request forgery (CSRF) vulnerability in the web-based management interface of HPE Networking Central On-Premises (COP) could allow an…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137292"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "3.1",
+        "description": "An authentication bypass in the API of HPE Networking Central On-Premises (COP) allows an unauthenticated remote attacker to circumvent existing authentication controls. Successful exploitation could allow an attacker to gain unauthorized read-write access to the sensitive system information.",
+        "id": "CVE-2026-137291",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:23:06.607",
+        "publishedAt": "2026-12-01T20:18:50.963",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "An authentication bypass in the API of HPE Networking Central On-Premises (COP) allows an unauthenticated remote attacker to circumvent existing authentication…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137291"
+      },
+      {
+        "cvss_score": 9.6,
+        "cvss_version": "3.1",
+        "description": "A server-side request forgery (SSRF) vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote attacker authenticated with low privileges to obtain and/or modify sensitive information from the affected system.",
+        "id": "CVE-2026-137290",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:22:23.190",
+        "publishedAt": "2026-12-01T20:18:50.813",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "A server-side request forgery (SSRF) vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137290"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "3.1",
+        "description": "A cross-site request forgery (CSRF) vulnerability exists in the web-based management interface of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to perform unauthorized configuration changes for certain managed devices on behalf of an authenticated user.",
+        "id": "CVE-2026-137304",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:21:35.620",
+        "publishedAt": "2026-12-01T20:18:52.517",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A cross-site request forgery (CSRF) vulnerability exists in the web-based management interface of HPE Networking Central On-Premises (COP). Successful…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137304"
+      },
+      {
+        "cvss_score": 8.5,
+        "cvss_version": "3.1",
+        "description": "A path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to overwrite certain files on the affected system, possibly leading to a denial-of-service condition.",
+        "id": "CVE-2026-137303",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-21T18:21:32.483",
+        "publishedAt": "2026-12-01T20:18:52.400",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137303"
+      }
+    ],
+    "low": 88,
+    "medium": 481,
+    "none": 1,
+    "unscored": 115
   },
   "snapshot": {
-    "cves": 0,
+    "cves": 1305,
     "kevAdded": 0,
-    "knownExploited": 0,
+    "knownExploited": 29,
     "projects": 18,
-    "releases": 0,
-    "techEntries": 31
+    "releases": 3,
+    "techEntries": 14
   },
   "sources": {
     "opensource": {
@@ -1026,7 +1259,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 0,
+        "inWindow": 3,
         "status": "partial",
         "total": 58
       }
@@ -1040,21 +1273,77 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 0
+        "inWindow": 1305,
+        "status": "success",
+        "total": 1305
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 31,
+        "inWindow": 14,
         "status": "partial",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T18:20:37+00:00",
+      "source": "Netflix",
+      "summary": "",
+      "title": "Building a Real-Time Ads Entity Graph",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T17:30:16+00:00",
+      "source": "GitHub Blog",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T17:00:08+00:00",
+      "source": "Meta",
+      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our…",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If…",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "source": "Cloudflare",
+      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-19T11:16:31+00:00",
@@ -1110,70 +1399,6 @@
       "summary": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without…",
       "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
       "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-18T18:06:04+00:00",
-      "source": "The Register",
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-18T17:23:52+00:00",
-      "source": "Ars Technica",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles. For state, local, education, and federal agencies bound by rigid procurement cycles, looming renewals bring rising costs, inflexible licensing, and the challenge of…",
-      "title": "Interoperability and choice in the agentic era",
-      "url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers…",
-      "title": "The year in Google Cloud - 2026",
-      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise…",
-      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+…",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-18T16:45:08+00:00",
-      "source": "Cloudflare",
-      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-      "title": "Observing BGP during an RPKI outage",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
     }
   ]
 }
