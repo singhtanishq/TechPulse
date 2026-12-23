@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1375,
+      "date": "2026-12-24",
+      "kevAdded": 4,
+      "knownExploited": 5,
+      "projects": 18,
+      "releases": 5,
+      "techEntries": 17
+    },
+    {
       "cves": 2465,
       "date": "2026-12-23",
       "kevAdded": 2,
@@ -884,16 +893,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-22",
-    "date": "2026-12-23",
-    "daysObserved": 98,
-    "generatedAt": "2026-12-22T23:28:21.138958+00:00",
-    "snapshots": 98,
+    "coveredDate": "2026-12-23",
+    "date": "2026-12-24",
+    "daysObserved": 99,
+    "generatedAt": "2026-12-23T23:24:48.476598+00:00",
+    "snapshots": 99,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 40,
+      "daily_growth": -90,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -901,11 +910,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200322,
+      "stars": 200232,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 38,
+      "daily_growth": -106,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -913,11 +922,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144140,
+      "stars": 144034,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 40,
+      "daily_growth": -39,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -925,11 +934,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138447,
+      "stars": 138408,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 35,
+      "daily_growth": -64,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -937,11 +946,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127886,
+      "stars": 127822,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 35,
+      "daily_growth": -94,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -949,11 +958,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122681,
+      "stars": 122587,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 82,
+      "daily_growth": -45,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -961,11 +970,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122021,
+      "stars": 121976,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 51,
+      "daily_growth": -79,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -973,11 +982,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116324,
+      "stars": 116245,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 39,
+      "daily_growth": 40,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -985,11 +994,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106266,
+      "stars": 106306,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 37,
+      "daily_growth": -96,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -997,11 +1006,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99280,
+      "stars": 99184,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 42,
+      "daily_growth": -69,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1009,288 +1018,270 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90315,
+      "stars": 90246,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-22T15:29:53Z",
-      "repository": "laravel/framework",
+      "kind": "major",
+      "project": "node",
+      "publishedAt": "2026-12-23T15:34:14Z",
+      "repository": "nodejs/node",
       "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v12.78.0",
-      "version": "v12.78.0"
-    },
-    {
-      "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-22T15:25:24Z",
-      "repository": "laravel/framework",
-      "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v13.49.0",
-      "version": "v13.49.0"
-    },
-    {
-      "kind": "other",
-      "project": "vite",
-      "publishedAt": "2026-12-22T10:41:38Z",
-      "repository": "vitejs/vite",
-      "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
-      "version": "plugin-legacy@6.1.2"
-    },
-    {
-      "kind": "other",
-      "project": "vite",
-      "publishedAt": "2026-12-22T10:39:51Z",
-      "repository": "vitejs/vite",
-      "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
-      "version": "plugin-legacy@8.2.7"
-    },
-    {
-      "kind": "other",
-      "project": "vite",
-      "publishedAt": "2026-12-22T10:38:08Z",
-      "repository": "vitejs/vite",
-      "source": "GitHub",
-      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
-      "version": "plugin-legacy@7.2.2"
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "version": "v27.0.0-alpha.0.5.0"
     },
     {
       "kind": "patch",
-      "project": "tensorflow",
-      "publishedAt": "2026-12-22T05:22:48Z",
-      "repository": "tensorflow/tensorflow",
+      "project": "openai-python",
+      "publishedAt": "2026-12-23T03:12:19Z",
+      "repository": "openai/openai-python",
       "source": "GitHub",
-      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1",
-      "version": "v2.22.1"
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+      "version": "v3.76.1"
+    },
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-23T00:37:11Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "version": "v3.76.0"
+    },
+    {
+      "kind": "minor",
+      "project": "openai-python",
+      "publishedAt": "2026-12-22T19:29:29Z",
+      "repository": "openai/openai-python",
+      "source": "GitHub",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "version": "v3.75.0"
     },
     {
       "kind": "minor",
       "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-21T19:31:37Z",
+      "publishedAt": "2026-12-22T18:33:11Z",
       "repository": "anthropics/anthropic-sdk-python",
       "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
-      "version": "v2.24.0"
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "version": "v2.25.0"
     }
   ],
   "security": {
-    "critical": 234,
-    "high": 708,
-    "kevCatalogTotal": 1863,
+    "critical": 123,
+    "high": 553,
+    "kevCatalogTotal": 1867,
     "latest": [
       {
-        "cvss_score": 6.3,
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in Foreman. The Red Hat Satellite /unattended/provision API endpoint is vulnerable to an authentication bypass due to a semantic logic flaw in host_verifier.rb. The application verifies the database state of a provisioning token rather than its actual presence in the incoming HTTP request. Because a host actively undergoing provisioning has an unexpired token in the database, the…",
+        "id": "CVE-2026-12423",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:26:39.160",
+        "publishedAt": "2026-10-01T17:17:19.887",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A flaw was found in Foreman. The Red Hat Satellite /unattended/provision API endpoint is vulnerable to an authentication bypass due to a semantic logic flaw in…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12423"
+      },
+      {
+        "cvss_score": 5.2,
         "cvss_version": "4.0",
-        "description": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 write request parameters into the response without neutralising them, and the main panel loader accepts a content address on another origin. A remote attacker can execute script in the browser of an authenticated user who opens a crafted link, and act in N-central with that user's permissions.",
-        "id": "CVE-2026-148709",
+        "description": "U-Boot 2020.10 through 2027.01-rc5 contains an invalid pointer free vulnerability in sqfs_clean_base_path() in fs/squashfs/sqfs.c caused by a missing negative index check. Attackers supplying a crafted squashfs image with excessive '..' symlink components can make U-Boot free out-of-bounds pointers, corrupting bootloader heap state.",
+        "id": "CVE-2026-158996",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:29:46.063",
-        "publishedAt": "2026-12-09T15:18:59.967",
+        "lastModifiedAt": "2026-12-23T18:19:28.430",
+        "publishedAt": "2026-12-23T18:19:28.430",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 write request parameters into the response without neutralising them, and the main…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148709"
+        "title": "U-Boot 2020.10 through 2027.01-rc5 contains an invalid pointer free vulnerability in sqfs_clean_base_path() in fs/squashfs/sqfs.c caused by a missing negative…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158996"
       },
       {
-        "cvss_score": 6.3,
+        "cvss_score": 5.2,
         "cvss_version": "4.0",
-        "description": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 display stored text as HTML without neutralising it, including names and values entered by users, data reported by monitored devices and agents, and data returned by PSA integrations. An attacker who can supply such data can execute script in the browser of an authenticated user who views the affected page, and act in…",
-        "id": "CVE-2026-148710",
+        "description": "U-Boot through 2027.01-rc5 contains a heap-based buffer overflow in cramfs_uncompress_block() that allows attackers to write past heap allocations by supplying crafted cramfs images. Attackers can embed a symlink whose compressed block inflates beyond its declared inode size, corrupting bootloader heap memory when cramfsls or cramfsload resolves it.",
+        "id": "CVE-2026-158995",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:26:55.180",
-        "publishedAt": "2026-12-09T15:19:00.120",
+        "lastModifiedAt": "2026-12-23T18:19:28.240",
+        "publishedAt": "2026-12-23T18:19:28.240",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Multiple pages in the N-able N-central web interface before 2026.4.1 HF5 display stored text as HTML without neutralising it, including names and values…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148710"
+        "title": "U-Boot through 2027.01-rc5 contains a heap-based buffer overflow in cramfs_uncompress_block() that allows attackers to write past heap allocations by supplying…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158995"
       },
       {
-        "cvss_score": 8.1,
-        "cvss_version": "3.1",
-        "description": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
-        "id": "CVE-2026-125602",
+        "cvss_score": 6.8,
+        "cvss_version": "4.0",
+        "description": "KMC through 3.2.4 contains an out-of-bounds write vulnerability in CFastqReader::PreparePartForSplitter() in kmc_core/fastq_reader.cpp that uses unchecked BAM header and record lengths as offsets. Attackers can supply a crafted BAM file with oversized l_text, n_ref, l_name or block_size values to corrupt memory and crash kmc -fbam processing.",
+        "id": "CVE-2026-158993",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:21:22.740",
-        "publishedAt": "2026-12-08T18:20:40.747",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125602"
-      },
-      {
-        "cvss_score": 6.1,
-        "cvss_version": "3.1",
-        "description": "Unauthenticated Reflected Cross-Site Scripting (XSS) vulnerability in Mati Skiba @ Rav Messer's Ravpage plugin <= 2.16 at WordPress.",
-        "id": "CVE-2022-29415",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:21:09.473",
-        "publishedAt": "2022-04-28T16:15:08.440",
+        "lastModifiedAt": "2026-12-23T18:19:27.883",
+        "publishedAt": "2026-12-23T18:19:27.883",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Unauthenticated Reflected Cross-Site Scripting (XSS) vulnerability in Mati Skiba @ Rav Messer's Ravpage plugin <= 2.16 at WordPress.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-29415"
+        "title": "KMC through 3.2.4 contains an out-of-bounds write vulnerability in CFastqReader::PreparePartForSplitter() in kmc_core/fastq_reader.cpp that uses unchecked BAM…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158993"
       },
       {
-        "cvss_score": 7.8,
-        "cvss_version": "3.1",
-        "description": "A command injection flaw was found in rpm. Installing or rebuilding a source RPM whose source or spec file basenames contain a %() macro construct causes rpm to execute an attacker-controlled shell command via popen() while relocating the source file list. This allows arbitrary command execution as the invoking (typically non-root) user, simply by installing, rebuilding, or otherwise processing…",
-        "id": "CVE-2026-95521",
+        "cvss_score": 6.8,
+        "cvss_version": "4.0",
+        "description": "KMC through 3.2.4 contains a heap buffer overflow vulnerability in CKMCFile::ReadParamsFrom_prefix_file_buf() in kmc_api/kmc_file.cpp caused by truncating integer division when sizing the LUT buffer. Attackers can supply a crafted .kmc_pre file with a LUT area size not a multiple of 8, writing up to 7 bytes past the heap array and crashing kmc_tools or other OpenForRA() callers.",
+        "id": "CVE-2026-158992",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:50.550",
-        "publishedAt": "2026-09-24T14:18:20.290",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-23T18:19:27.710",
+        "publishedAt": "2026-12-23T18:19:27.710",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A command injection flaw was found in rpm. Installing or rebuilding a source RPM whose source or spec file basenames contain a %() macro construct causes rpm…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95521"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "3.1",
-        "description": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is 0xFFFFFFFFFFFFFFFF causes an integer overflow in iterReadArchiveNext() that shrinks a buffer allocation to one byte, after which the payload's independently-controlled cpio filesize field is used to write attacker-controlled data past the end of that…",
-        "id": "CVE-2026-95520",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:49.993",
-        "publishedAt": "2026-09-29T12:17:12.650",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95520"
-      },
-      {
-        "cvss_score": 7.8,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in rpm. An attacker can supply a crafted manifest file that, when processed by a user or automation using `rpm -q -p` or similar manifest-processing flows, leads to arbitrary code execution. This occurs because manifest entries are unexpectedly macro-expanded before being opened, allowing embedded shell commands to run with the privileges of the `rpm` process. Successful…",
-        "id": "CVE-2026-95519",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:49.373",
-        "publishedAt": "2026-09-24T14:18:20.153",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A flaw was found in rpm. An attacker can supply a crafted manifest file that, when processed by a user or automation using `rpm -q -p` or similar…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95519"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
-        "id": "CVE-2026-86572",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:49.227",
-        "publishedAt": "2026-12-22T06:19:40.950",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86572"
-      },
-      {
-        "cvss_score": 7.3,
-        "cvss_version": "3.1",
-        "description": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
-        "id": "CVE-2026-86571",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:49.083",
-        "publishedAt": "2026-12-22T06:19:40.787",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86571"
-      },
-      {
-        "cvss_score": 7.3,
-        "cvss_version": "3.1",
-        "description": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
-        "id": "CVE-2026-86570",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:47.953",
-        "publishedAt": "2026-12-22T06:19:40.617",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86570"
+        "title": "KMC through 3.2.4 contains a heap buffer overflow vulnerability in CKMCFile::ReadParamsFrom_prefix_file_buf() in kmc_api/kmc_file.cpp caused by truncating…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158992"
       },
       {
         "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "A flaw was found in GLib2. When g_file_replace() is used with G_FILE_CREATE_REPLACE_DESTINATION and creating the .goutputstream-XXXXXX temporary file fails, the library unlinks the destination and recreates it without exclusive creation or symlink protection. A local attacker who can write to the destination directory can win that race and redirect the write to another file.",
-        "id": "CVE-2026-86469",
+        "cvss_version": "4.0",
+        "description": "Forgejo before 15.0.14, 16.0.0 through 16.0.7, and 17.0.0 before 17.0.4 contains an incorrect authorization vulnerability in its proc-receive git hook that allows wiki-only writers to modify pull requests on the main repository. Attackers can push refs/for/<branch>/<topic> refs to the repository's wiki git endpoint to open pull requests where they are disabled or redirect other users' AGit pull…",
+        "id": "CVE-2026-158990",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:47.523",
-        "publishedAt": "2026-09-07T16:17:30.713",
+        "lastModifiedAt": "2026-12-23T18:19:27.490",
+        "publishedAt": "2026-12-23T18:19:27.333",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A flaw was found in GLib2. When g_file_replace() is used with G_FILE_CREATE_REPLACE_DESTINATION and creating the .goutputstream-XXXXXX temporary file fails…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86469"
+        "title": "Forgejo before 15.0.14, 16.0.0 through 16.0.7, and 17.0.0 before 17.0.4 contains an incorrect authorization vulnerability in its proc-receive git hook that…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158990"
+      },
+      {
+        "cvss_score": 6.8,
+        "cvss_version": "4.0",
+        "description": "GNU LibreDWG 0.12 before 0.15 contains a heap use-after-free vulnerability in dwg_add_POLYLINE_2D, dwg_add_POLYLINE_3D, dwg_add_POLYLINE_PFACE and dwg_add_POLYLINE_MESH in src/dwg_api.c, where a stale Dwg_Object pointer is used after the object array is reallocated. Attackers can supply a polyline with enough vertices to a program using the add API, triggering realloc during vertex insertion, to…",
+        "id": "CVE-2026-158989",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:27.150",
+        "publishedAt": "2026-12-23T18:19:27.150",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "GNU LibreDWG 0.12 before 0.15 contains a heap use-after-free vulnerability in dwg_add_POLYLINE_2D, dwg_add_POLYLINE_3D, dwg_add_POLYLINE_PFACE and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158989"
       },
       {
         "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "A Deserialization of Untrusted Data vulnerability in the Thrift metastore expression processing component in Google Cloud Dataproc Metastore (2.3.6 and 3.1.2) prior to 2026-11-26 and Cloud Dataproc (2.3) image versions prior to 2.3.42 on Google Cloud Platform allows an unauthenticated attacker with network access to the Thrift endpoint to execute arbitrary code using a crafted serialized…",
-        "id": "CVE-2026-85269",
+        "description": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs…",
+        "id": "CVE-2026-158987",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:47.400",
-        "publishedAt": "2026-12-21T19:19:11.063",
+        "lastModifiedAt": "2026-12-23T18:19:26.917",
+        "publishedAt": "2026-12-23T18:19:26.753",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "A Deserialization of Untrusted Data vulnerability in the Thrift metastore expression processing component in Google Cloud Dataproc Metastore (2.3.6 and 3.1.2)…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85269"
+        "title": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987"
       },
       {
-        "cvss_score": 3.7,
-        "cvss_version": "3.1",
-        "description": "NVIDIA Dynamo for Linux contains a vulnerability where an attacker could cause a server-side request forgery. A successful exploit of this vulnerability might lead to information disclosure.",
-        "id": "CVE-2026-67461",
+        "cvss_score": 9.1,
+        "cvss_version": "4.0",
+        "description": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.",
+        "id": "CVE-2026-158986",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:47.060",
-        "publishedAt": "2026-12-22T14:21:18.510",
+        "lastModifiedAt": "2026-12-23T18:19:26.720",
+        "publishedAt": "2026-12-23T18:19:26.550",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158986"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "ntfy 2.20.0 before 2.35.0 contains an authorization bypass vulnerability in the Matrix push gateway that allows unauthenticated attackers to publish into ACL-protected topics. Attackers can POST to /_matrix/push/v1/notify with a pushkey containing NUL bytes or invalid UTF-8, which SQLite cache sanitization strips after the ACL check, injecting messages into protected topics.",
+        "id": "CVE-2026-158984",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:26.170",
+        "publishedAt": "2026-12-23T18:19:26.170",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "ntfy 2.20.0 before 2.35.0 contains an authorization bypass vulnerability in the Matrix push gateway that allows unauthenticated attackers to publish into…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158984"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin session by bypassing the sudo-rights check. Attackers can log in through /pam_login.cgi with their own password or through localauth without a password to run commands as root.",
+        "id": "CVE-2026-158983",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:26.137",
+        "publishedAt": "2026-12-23T18:19:25.960",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158983"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValidator that ignores user access token environment and namespace scope restrictions. Attackers holding a token limited to one namespace can delete other app namespaces via the appnamespaces endpoint or assign themselves the app-wide Master role, gaining control of every namespace.",
+        "id": "CVE-2026-158981",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:25.690",
+        "publishedAt": "2026-12-23T18:19:25.513",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValidator that ignores user access token…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158981"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file ownership and permission information that can be manipulated through a user-controlled FUSE filesystem. On systems configured to permit access to such filesystems by privileged processes, an unprivileged local user could execute arbitrary…",
+        "id": "CVE-2026-158641",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:25.457",
+        "publishedAt": "2026-12-23T18:19:25.310",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158641"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "4.0",
+        "description": "A vulnerability was detected in Renan Bastos image-to-base64 up to 2.2.0. Affected by this issue is the function imageToBase64 of the file image-to-base64.js. Performing a manipulation of the argument urlOrImage results in server-side request forgery. It is possible to initiate the attack remotely. The exploit is now public and may be used. This vulnerability only affects products that are no…",
+        "id": "CVE-2026-158550",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:25.280",
+        "publishedAt": "2026-12-23T18:19:25.050",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A vulnerability was detected in Renan Bastos image-to-base64 up to 2.2.0. Affected by this issue is the function imageToBase64 of the file image-to-base64.js…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158550"
+      },
+      {
+        "cvss_score": 2.1,
+        "cvss_version": "4.0",
+        "description": "A weakness has been identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Affected is the function printStaffInfoTableByName of the file server/operationFunctions.c. This manipulation of the argument staffname causes sql injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for…",
+        "id": "CVE-2026-158548",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-23T18:19:24.717",
+        "publishedAt": "2026-12-23T18:19:24.473",
         "severity": "LOW",
         "source": "NVD",
-        "title": "NVIDIA Dynamo for Linux contains a vulnerability where an attacker could cause a server-side request forgery. A successful exploit of this vulnerability might…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67461"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, positions every nested inline box twice when the root element of the document is right-to-left, once to measure it and once to place it. Each nesting level doubles the work, so layout time grows exponentially with the nesting depth. An attacker who can supply HTML that an application renders in a right-to-left document can…",
-        "id": "CVE-2026-157881",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:46.537",
-        "publishedAt": "2026-12-22T15:18:49.497",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, positions every nested inline box twice when the root element of the document is…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157881"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, repeats the value of the CSS leader() function as many times as the line width divided by the width of the value, without checking that width. A leader in a tiny font asks for gigabytes of text and makes the render fail with an OutOfMemoryError. An empty leader divides by zero and repeats about two billion times, which…",
-        "id": "CVE-2026-157880",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-22T18:19:46.370",
-        "publishedAt": "2026-12-22T15:18:49.317",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, repeats the value of the CSS leader() function as many times as the line width…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157880"
+        "title": "A weakness has been identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Affected is the function…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158548"
       }
     ],
-    "low": 152,
-    "medium": 806,
-    "none": 0,
-    "unscored": 565
+    "low": 76,
+    "medium": 554,
+    "none": 1,
+    "unscored": 68
   },
   "snapshot": {
-    "cves": 2465,
-    "kevAdded": 2,
-    "knownExploited": 7,
+    "cves": 1375,
+    "kevAdded": 4,
+    "knownExploited": 5,
     "projects": 18,
-    "releases": 7,
-    "techEntries": 15
+    "releases": 5,
+    "techEntries": 17
   },
   "sources": {
     "opensource": {
@@ -1304,7 +1295,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 7,
+        "inWindow": 5,
         "status": "partial",
         "total": 59
       }
@@ -1312,27 +1303,43 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 2,
+        "inWindow": 4,
         "status": "success",
-        "total": 1863
+        "total": 1867
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 2465,
+        "inWindow": 1375,
         "status": "success",
-        "total": 2465
+        "total": 1375
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 15,
+        "inWindow": 17,
         "status": "partial",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "security",
+      "publishedAt": "2026-12-22T22:48:00+00:00",
+      "source": "The Register",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-22T20:50:57+00:00",
+      "source": "Cloudflare",
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature…",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-22T18:28:16+00:00",
@@ -1436,22 +1443,6 @@
       "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If…",
       "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
       "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T16:00:00+00:00",
-      "source": "GitHub Blog",
-      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "source": "Cloudflare",
-      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-      "title": "Introducing global rate limiting",
-      "url": "https://blog.cloudflare.com/global-rate-limiting/"
     }
   ]
 }
