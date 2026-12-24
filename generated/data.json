@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 878,
+      "date": "2026-12-25",
+      "kevAdded": 0,
+      "knownExploited": 5,
+      "projects": 18,
+      "releases": 2,
+      "techEntries": 6
+    },
+    {
       "cves": 1375,
       "date": "2026-12-24",
       "kevAdded": 4,
@@ -893,16 +902,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-23",
-    "date": "2026-12-24",
-    "daysObserved": 99,
-    "generatedAt": "2026-12-23T23:24:48.476598+00:00",
-    "snapshots": 99,
+    "coveredDate": "2026-12-24",
+    "date": "2026-12-25",
+    "daysObserved": 100,
+    "generatedAt": "2026-12-24T23:11:35.876411+00:00",
+    "snapshots": 100,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": -90,
+      "daily_growth": 27,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -910,11 +919,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200232,
+      "stars": 200259,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": -106,
+      "daily_growth": -13,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -922,11 +931,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144034,
+      "stars": 144021,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": -39,
+      "daily_growth": 111,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -934,11 +943,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138408,
+      "stars": 138519,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": -64,
+      "daily_growth": -2,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -946,11 +955,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127822,
+      "stars": 127820,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": -94,
+      "daily_growth": 4,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -958,11 +967,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122587,
+      "stars": 122591,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": -45,
+      "daily_growth": 40,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -970,11 +979,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 121976,
+      "stars": 122016,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": -79,
+      "daily_growth": 70,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -982,11 +991,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116245,
+      "stars": 116315,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 40,
+      "daily_growth": 19,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -994,11 +1003,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106306,
+      "stars": 106325,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": -96,
+      "daily_growth": 8,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1006,11 +1015,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99184,
+      "stars": 99192,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": -69,
+      "daily_growth": -7,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1018,270 +1027,243 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90246,
+      "stars": 90239,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "major",
-      "project": "node",
-      "publishedAt": "2026-12-23T15:34:14Z",
-      "repository": "nodejs/node",
+      "kind": "minor",
+      "project": "rust",
+      "publishedAt": "2026-12-24T14:03:34Z",
+      "repository": "rust-lang/rust",
       "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
-      "version": "v27.0.0-alpha.0.5.0"
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.101.0",
+      "version": "1.101.0"
     },
     {
       "kind": "patch",
-      "project": "openai-python",
-      "publishedAt": "2026-12-23T03:12:19Z",
-      "repository": "openai/openai-python",
+      "project": "vite",
+      "publishedAt": "2026-12-24T05:12:18Z",
+      "repository": "vitejs/vite",
       "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
-      "version": "v3.76.1"
-    },
-    {
-      "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-23T00:37:11Z",
-      "repository": "openai/openai-python",
-      "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
-      "version": "v3.76.0"
-    },
-    {
-      "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-22T19:29:29Z",
-      "repository": "openai/openai-python",
-      "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
-      "version": "v3.75.0"
-    },
-    {
-      "kind": "minor",
-      "project": "anthropic-sdk-python",
-      "publishedAt": "2026-12-22T18:33:11Z",
-      "repository": "anthropics/anthropic-sdk-python",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
-      "version": "v2.25.0"
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "version": "v8.4.6"
     }
   ],
   "security": {
-    "critical": 123,
-    "high": 553,
+    "critical": 77,
+    "high": 348,
     "kevCatalogTotal": 1867,
     "latest": [
       {
-        "cvss_score": 7.5,
+        "cvss_score": 4.7,
         "cvss_version": "3.1",
-        "description": "A flaw was found in Foreman. The Red Hat Satellite /unattended/provision API endpoint is vulnerable to an authentication bypass due to a semantic logic flaw in host_verifier.rb. The application verifies the database state of a provisioning token rather than its actual presence in the incoming HTTP request. Because a host actively undergoing provisioning has an unexpired token in the database, the…",
-        "id": "CVE-2026-12423",
+        "description": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to access sensitive user data.",
+        "id": "CVE-2026-132346",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:26:39.160",
-        "publishedAt": "2026-10-01T17:17:19.887",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A flaw was found in Foreman. The Red Hat Satellite /unattended/provision API endpoint is vulnerable to an authentication bypass due to a semantic logic flaw in…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12423"
-      },
-      {
-        "cvss_score": 5.2,
-        "cvss_version": "4.0",
-        "description": "U-Boot 2020.10 through 2027.01-rc5 contains an invalid pointer free vulnerability in sqfs_clean_base_path() in fs/squashfs/sqfs.c caused by a missing negative index check. Attackers supplying a crafted squashfs image with excessive '..' symlink components can make U-Boot free out-of-bounds pointers, corrupting bootloader heap state.",
-        "id": "CVE-2026-158996",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:28.430",
-        "publishedAt": "2026-12-23T18:19:28.430",
+        "lastModifiedAt": "2026-12-24T18:29:48.207",
+        "publishedAt": "2026-12-14T22:18:23.290",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "U-Boot 2020.10 through 2027.01-rc5 contains an invalid pointer free vulnerability in sqfs_clean_base_path() in fs/squashfs/sqfs.c caused by a missing negative…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158996"
-      },
-      {
-        "cvss_score": 5.2,
-        "cvss_version": "4.0",
-        "description": "U-Boot through 2027.01-rc5 contains a heap-based buffer overflow in cramfs_uncompress_block() that allows attackers to write past heap allocations by supplying crafted cramfs images. Attackers can embed a symlink whose compressed block inflates beyond its declared inode size, corrupting bootloader heap memory when cramfsls or cramfsload resolves it.",
-        "id": "CVE-2026-158995",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:28.240",
-        "publishedAt": "2026-12-23T18:19:28.240",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "U-Boot through 2027.01-rc5 contains a heap-based buffer overflow in cramfs_uncompress_block() that allows attackers to write past heap allocations by supplying…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158995"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "4.0",
-        "description": "KMC through 3.2.4 contains an out-of-bounds write vulnerability in CFastqReader::PreparePartForSplitter() in kmc_core/fastq_reader.cpp that uses unchecked BAM header and record lengths as offsets. Attackers can supply a crafted BAM file with oversized l_text, n_ref, l_name or block_size values to corrupt memory and crash kmc -fbam processing.",
-        "id": "CVE-2026-158993",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:27.883",
-        "publishedAt": "2026-12-23T18:19:27.883",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "KMC through 3.2.4 contains an out-of-bounds write vulnerability in CFastqReader::PreparePartForSplitter() in kmc_core/fastq_reader.cpp that uses unchecked BAM…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158993"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "4.0",
-        "description": "KMC through 3.2.4 contains a heap buffer overflow vulnerability in CKMCFile::ReadParamsFrom_prefix_file_buf() in kmc_api/kmc_file.cpp caused by truncating integer division when sizing the LUT buffer. Attackers can supply a crafted .kmc_pre file with a LUT area size not a multiple of 8, writing up to 7 bytes past the heap array and crashing kmc_tools or other OpenForRA() callers.",
-        "id": "CVE-2026-158992",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:27.710",
-        "publishedAt": "2026-12-23T18:19:27.710",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "KMC through 3.2.4 contains a heap buffer overflow vulnerability in CKMCFile::ReadParamsFrom_prefix_file_buf() in kmc_api/kmc_file.cpp caused by truncating…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158992"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "4.0",
-        "description": "Forgejo before 15.0.14, 16.0.0 through 16.0.7, and 17.0.0 before 17.0.4 contains an incorrect authorization vulnerability in its proc-receive git hook that allows wiki-only writers to modify pull requests on the main repository. Attackers can push refs/for/<branch>/<topic> refs to the repository's wiki git endpoint to open pull requests where they are disabled or redirect other users' AGit pull…",
-        "id": "CVE-2026-158990",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:27.490",
-        "publishedAt": "2026-12-23T18:19:27.333",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Forgejo before 15.0.14, 16.0.0 through 16.0.7, and 17.0.0 before 17.0.4 contains an incorrect authorization vulnerability in its proc-receive git hook that…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158990"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "4.0",
-        "description": "GNU LibreDWG 0.12 before 0.15 contains a heap use-after-free vulnerability in dwg_add_POLYLINE_2D, dwg_add_POLYLINE_3D, dwg_add_POLYLINE_PFACE and dwg_add_POLYLINE_MESH in src/dwg_api.c, where a stale Dwg_Object pointer is used after the object array is reallocated. Attackers can supply a polyline with enough vertices to a program using the add API, triggering realloc during vertex insertion, to…",
-        "id": "CVE-2026-158989",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:27.150",
-        "publishedAt": "2026-12-23T18:19:27.150",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "GNU LibreDWG 0.12 before 0.15 contains a heap use-after-free vulnerability in dwg_add_POLYLINE_2D, dwg_add_POLYLINE_3D, dwg_add_POLYLINE_PFACE and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158989"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs…",
-        "id": "CVE-2026-158987",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:26.917",
-        "publishedAt": "2026-12-23T18:19:26.753",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987"
-      },
-      {
-        "cvss_score": 9.1,
-        "cvss_version": "4.0",
-        "description": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.",
-        "id": "CVE-2026-158986",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:26.720",
-        "publishedAt": "2026-12-23T18:19:26.550",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158986"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "ntfy 2.20.0 before 2.35.0 contains an authorization bypass vulnerability in the Matrix push gateway that allows unauthenticated attackers to publish into ACL-protected topics. Attackers can POST to /_matrix/push/v1/notify with a pushkey containing NUL bytes or invalid UTF-8, which SQLite cache sanitization strips after the ACL check, injecting messages into protected topics.",
-        "id": "CVE-2026-158984",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:26.170",
-        "publishedAt": "2026-12-23T18:19:26.170",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "ntfy 2.20.0 before 2.35.0 contains an authorization bypass vulnerability in the Matrix push gateway that allows unauthenticated attackers to publish into…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158984"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin session by bypassing the sudo-rights check. Attackers can log in through /pam_login.cgi with their own password or through localauth without a password to run commands as root.",
-        "id": "CVE-2026-158983",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:26.137",
-        "publishedAt": "2026-12-23T18:19:25.960",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158983"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValidator that ignores user access token environment and namespace scope restrictions. Attackers holding a token limited to one namespace can delete other app namespaces via the appnamespaces endpoint or assign themselves the app-wide Master role, gaining control of every namespace.",
-        "id": "CVE-2026-158981",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:25.690",
-        "publishedAt": "2026-12-23T18:19:25.513",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValidator that ignores user access token…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158981"
+        "title": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132346"
       },
       {
         "cvss_score": 7.8,
         "cvss_version": "3.1",
-        "description": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file ownership and permission information that can be manipulated through a user-controlled FUSE filesystem. On systems configured to permit access to such filesystems by privileged processes, an unprivileged local user could execute arbitrary…",
-        "id": "CVE-2026-158641",
+        "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or corrupt kernel memory.",
+        "id": "CVE-2026-132348",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:25.457",
-        "publishedAt": "2026-12-23T18:19:25.310",
+        "lastModifiedAt": "2026-12-24T18:29:36.173",
+        "publishedAt": "2026-12-14T22:18:23.400",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158641"
+        "title": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132348"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker may be able to elevate their privileges.",
+        "id": "CVE-2026-132352",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:29:22.930",
+        "publishedAt": "2026-12-14T22:18:23.733",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker may be…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132352"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to access sensitive user data.",
+        "id": "CVE-2026-132353",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:29:10.510",
+        "publishedAt": "2026-12-14T22:18:23.840",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132353"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+        "id": "CVE-2026-132354",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:28:57.037",
+        "publishedAt": "2026-12-14T22:18:23.950",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132354"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+        "id": "CVE-2026-132355",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:28:40.870",
+        "publishedAt": "2026-12-14T22:18:24.050",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132355"
+      },
+      {
+        "cvss_score": 7.0,
+        "cvss_version": "3.1",
+        "description": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+        "id": "CVE-2026-132356",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:27:20.787",
+        "publishedAt": "2026-12-14T22:18:24.150",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132356"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+        "id": "CVE-2026-132357",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:27:09.083",
+        "publishedAt": "2026-12-14T22:18:24.263",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132357"
+      },
+      {
+        "cvss_score": 7.5,
+        "cvss_version": "3.1",
+        "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c) does not detect that its ban list or ban event list (512 entries each) is full: ban_list_add() and ban_event_list_add() compare the scanned slot index with a starting index read before wrapping, which the wrapped index never takes again, so…",
+        "id": "CVE-2026-159552",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:19:07.067",
+        "publishedAt": "2026-12-24T18:19:06.917",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c)…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159552"
+      },
+      {
+        "cvss_score": 4.3,
+        "cvss_version": "3.1",
+        "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (LIST -R or STAT -R) in mod_ls (modules/mod_ls.c, listdir()) that follows symlinks (with the -L option, or with ShowSymlinks off) recurses without bound into a symlink to one of the directory's own parents given by absolute path; is_safe_symlink() only rejects relative targets such…",
+        "id": "CVE-2026-159550",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T18:19:06.700",
+        "publishedAt": "2026-12-24T18:19:06.553",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (LIST -R or STAT -R) in mod_ls…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159550"
       },
       {
         "cvss_score": 5.5,
         "cvss_version": "4.0",
-        "description": "A vulnerability was detected in Renan Bastos image-to-base64 up to 2.2.0. Affected by this issue is the function imageToBase64 of the file image-to-base64.js. Performing a manipulation of the argument urlOrImage results in server-side request forgery. It is possible to initiate the attack remotely. The exploit is now public and may be used. This vulnerability only affects products that are no…",
-        "id": "CVE-2026-158550",
+        "description": "A security vulnerability has been detected in bensonarts GalleryCMS 2.0. Impacted is an unknown function of the file application/config/config.php of the component Session Authentication. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. The project was informed of the problem…",
+        "id": "CVE-2026-159272",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:25.280",
-        "publishedAt": "2026-12-23T18:19:25.050",
+        "lastModifiedAt": "2026-12-24T18:19:06.347",
+        "publishedAt": "2026-12-24T18:19:06.060",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A vulnerability was detected in Renan Bastos image-to-base64 up to 2.2.0. Affected by this issue is the function imageToBase64 of the file image-to-base64.js…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158550"
+        "title": "A security vulnerability has been detected in bensonarts GalleryCMS 2.0. Impacted is an unknown function of the file application/config/config.php of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159272"
       },
       {
-        "cvss_score": 2.1,
-        "cvss_version": "4.0",
-        "description": "A weakness has been identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Affected is the function printStaffInfoTableByName of the file server/operationFunctions.c. This manipulation of the argument staffname causes sql injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for…",
-        "id": "CVE-2026-158548",
+        "cvss_score": null,
+        "cvss_version": null,
+        "description": "Rejected reason: DO NOT USE THIS CVE RECORD. ConsultIDs: none. Reason: This record was withdrawn by its CNA. Further investigation showed that it was not a security issue. Notes: none.",
+        "id": "CVE-2024-33396",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-23T18:19:24.717",
-        "publishedAt": "2026-12-23T18:19:24.473",
-        "severity": "LOW",
+        "lastModifiedAt": "2026-12-24T18:19:05.897",
+        "publishedAt": "2024-05-02T19:15:06.117",
+        "severity": null,
         "source": "NVD",
-        "title": "A weakness has been identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Affected is the function…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158548"
+        "title": "Rejected reason: DO NOT USE THIS CVE RECORD. ConsultIDs: none. Reason: This record was withdrawn by its CNA. Further investigation showed that it was not a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-33396"
+      },
+      {
+        "cvss_score": 5.5,
+        "cvss_version": "3.1",
+        "description": "This issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to access sensitive user data.",
+        "id": "CVE-2026-132358",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T17:57:34.367",
+        "publishedAt": "2026-12-14T22:18:24.360",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "This issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132358"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+        "id": "CVE-2026-132360",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T17:57:18.723",
+        "publishedAt": "2026-12-14T22:18:24.460",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132360"
+      },
+      {
+        "cvss_score": 8.2,
+        "cvss_version": "3.1",
+        "description": "A logic issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
+        "id": "CVE-2026-132362",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-24T17:56:21.473",
+        "publishedAt": "2026-12-14T22:18:24.677",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A logic issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132362"
       }
     ],
-    "low": 76,
-    "medium": 554,
-    "none": 1,
-    "unscored": 68
+    "low": 37,
+    "medium": 351,
+    "none": 0,
+    "unscored": 65
   },
   "snapshot": {
-    "cves": 1375,
-    "kevAdded": 4,
+    "cves": 878,
+    "kevAdded": 0,
     "knownExploited": 5,
     "projects": 18,
-    "releases": 5,
-    "techEntries": 17
+    "releases": 2,
+    "techEntries": 6
   },
   "sources": {
     "opensource": {
@@ -1295,42 +1277,42 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 5,
+        "inWindow": 2,
         "status": "partial",
-        "total": 59
+        "total": 58
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 4,
-        "status": "success",
+        "inWindow": 0,
+        "status": "empty",
         "total": 1867
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1375,
+        "inWindow": 878,
         "status": "success",
-        "total": 1375
+        "total": 878
       }
     },
     "technology": {
       "rss": {
-        "failures": 2,
-        "inWindow": 17,
+        "failures": 4,
+        "inWindow": 6,
         "status": "partial",
-        "total": 231
+        "total": 171
       }
     }
   },
   "technology": [
     {
-      "category": "security",
-      "publishedAt": "2026-12-22T22:48:00+00:00",
-      "source": "The Register",
-      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
+      "category": "tech",
+      "publishedAt": "2026-12-23T20:11:04+00:00",
+      "source": "Cloudflare",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/"
     },
     {
       "category": "tech",
@@ -1365,84 +1347,12 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
     },
     {
-      "category": "security",
-      "publishedAt": "2026-12-22T12:18:08+00:00",
-      "source": "The Register",
-      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-22T11:26:00+00:00",
-      "source": "The Register",
-      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-22T00:02:45+00:00",
-      "source": "The Register",
-      "summary": "All of those 'we don't hurt people' claims seem a little suspect",
-      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-21T21:18:51+00:00",
-      "source": "The Register",
-      "summary": "The model is the problem and the solution",
-      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
-    },
-    {
       "category": "tech",
       "publishedAt": "2026-12-21T20:00:00+00:00",
       "source": "Microsoft",
       "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
       "title": "Azure Functions Hosted Skills, Meet The Squish",
       "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T18:20:37+00:00",
-      "source": "Netflix",
-      "summary": "",
-      "title": "Building a Real-Time Ads Entity Graph",
-      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T17:30:16+00:00",
-      "source": "GitHub Blog",
-      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T17:00:08+00:00",
-      "source": "Meta",
-      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our…",
-      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
-      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-21T17:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If…",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/"
     }
   ]
 }

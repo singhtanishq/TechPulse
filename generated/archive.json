@@ -1,6 +1,200 @@
 {
   "archive": [
     {
+      "date": "2026-12-25",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 27,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 200259,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": -13,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 144021,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 111,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 138519,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": -2,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 127820,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 4,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 122591,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 40,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122016,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 70,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 116315,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 19,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 106325,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 8,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99192,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": -7,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 90239,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 1,
+          "other": 0,
+          "patch": 1
+        },
+        "recent": [
+          {
+            "project": "rust",
+            "published_at": "2026-12-24T14:03:34Z",
+            "repository": "rust-lang/rust",
+            "url": "https://github.com/rust-lang/rust/releases/tag/1.101.0",
+            "version": "1.101.0"
+          },
+          {
+            "project": "vite",
+            "published_at": "2026-12-24T05:12:18Z",
+            "repository": "vitejs/vite",
+            "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+            "version": "v8.4.6"
+          }
+        ]
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 77,
+          "HIGH": 348,
+          "LOW": 37,
+          "MEDIUM": 351,
+          "NONE": 0,
+          "UNSCORED": 65
+        }
+      },
+      "snapshot": {
+        "cves": 878,
+        "kevAdded": 0,
+        "knownExploited": 5,
+        "projects": 18,
+        "releases": 2,
+        "techEntries": 6
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 0,
+          "status": "empty",
+          "total": 1867
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 2,
+          "status": "partial",
+          "total": 58
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 878,
+          "status": "success",
+          "total": 878
+        },
+        "rss": {
+          "failures": 4,
+          "inWindow": 6,
+          "status": "partial",
+          "total": 171
+        }
+      },
+      "technology": {
+        "categories": {
+          "tech": 6
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-23T20:11:04+00:00",
+            "source": "Cloudflare",
+            "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+            "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+          },
+          {
+            "published_at": "2026-12-22T20:50:57+00:00",
+            "source": "Cloudflare",
+            "title": "Introducing Autonomous WAF: The attack is in the pattern",
+            "url": "https://blog.cloudflare.com/autonomous-waf/"
+          },
+          {
+            "published_at": "2026-12-22T18:28:16+00:00",
+            "source": "Cloudflare",
+            "title": "How we built UDP flood protection for Cloudflare Realtime",
+            "url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+          },
+          {
+            "published_at": "2026-12-22T17:10:18+00:00",
+            "source": "Cloudflare",
+            "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+            "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+          },
+          {
+            "published_at": "2026-12-22T16:00:00+00:00",
+            "source": "GitHub Blog",
+            "title": "What if your data analytics agent can learn in between requests?",
+            "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+          },
+          {
+            "published_at": "2026-12-21T20:00:00+00:00",
+            "source": "Microsoft",
+            "title": "Azure Functions Hosted Skills, Meet The Squish",
+            "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-24",
       "opensource": {
         "topProjects": [
@@ -21971,8 +22165,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T23:24:48.476598+00:00",
-    "totalSnapshots": 99,
+    "generatedAt": "2026-12-24T23:11:35.876411+00:00",
+    "totalSnapshots": 100,
     "warnings": []
   }
 }
