@@ -1,0 +1,275 @@
+{
+  "coveredIstDay": "2026-12-25",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T23:09:37.946058+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 27,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200286,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 30,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144051,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 34,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138553,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 31,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 127851,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 42,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122633,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 85,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122101,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 51,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116366,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 41,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106366,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 24,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99216,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 40,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90279,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": []
+  },
+  "security": {
+    "kevRecent": [],
+    "latest": [
+      {
+        "cvss": 8.8,
+        "description": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
+        "id": "CVE-2026-160039",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160039"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This issue affects Groundhogg: from n/a before 4.1",
+        "id": "CVE-2026-159726",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159726"
+      },
+      {
+        "cvss": 6.5,
+        "description": "Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Groundhogg: from n/a before 4.14.4.",
+        "id": "CVE-2026-159724",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159724"
+      },
+      {
+        "cvss": 7.0,
+        "description": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-25",
+        "id": "CVE-2026-159651",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651"
+      },
+      {
+        "cvss": 6.9,
+        "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive information tokenizer that recurses once per separator-only token. Remote unauthen",
+        "id": "CVE-2026-160031",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160031"
+      },
+      {
+        "cvss": 6.9,
+        "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controllin",
+        "id": "CVE-2026-160030",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160030"
+      },
+      {
+        "cvss": 6.9,
+        "description": "Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive information tokenizer that allows unauthenticated attackers to bypass detect_sensitive_info",
+        "id": "CVE-2026-160029",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160029"
+      },
+      {
+        "cvss": 7.0,
+        "description": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and endpoint bounds checks. Physically presen",
+        "id": "CVE-2026-160028",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160028"
+      },
+      {
+        "cvss": 7.1,
+        "description": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting caller-supplied primary key lists. Authenticated user",
+        "id": "CVE-2026-160027",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160027"
+      },
+      {
+        "cvss": 6.0,
+        "description": "IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV that allows authenticated users to modify other tenants' rule chains by supplying ",
+        "id": "CVE-2026-160026",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160026"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 32,
+      "HIGH": 210,
+      "LOW": 41,
+      "MEDIUM": 278,
+      "NONE": 0,
+      "UNSCORED": 33
+    }
+  },
+  "snapshot": {
+    "cves": 594,
+    "kevAdded": 0,
+    "knownExploited": 0,
+    "projects": 18,
+    "releases": 0,
+    "techEntries": 6
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 0,
+      "status": "empty",
+      "total": 1867
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 0,
+      "status": "partial",
+      "total": 57
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 594,
+      "status": "success",
+      "total": 594
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 6,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 4,
+      "tech": 2
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-24T19:24:22+00:00",
+        "source": "The Register",
+        "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+        "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+      },
+      {
+        "published_at": "2026-12-24T16:48:25+00:00",
+        "source": "The Register",
+        "title": "Apply mitigations now for this unpatched Windows SMB bug",
+        "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+      },
+      {
+        "published_at": "2026-12-24T13:30:00+00:00",
+        "source": "The Register",
+        "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+        "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
+      },
+      {
+        "published_at": "2026-12-23T20:11:04+00:00",
+        "source": "Cloudflare",
+        "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+        "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+      },
+      {
+        "published_at": "2026-12-22T22:48:00+00:00",
+        "source": "The Register",
+        "title": "If someone you love is freaking out about AI, have them read this article",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
+      },
+      {
+        "published_at": "2026-12-22T20:50:57+00:00",
+        "source": "Cloudflare",
+        "title": "Introducing Autonomous WAF: The attack is in the pattern",
+        "url": "https://blog.cloudflare.com/autonomous-waf/"
+      }
+    ],
+    "sources": {
+      "Cloudflare": 2,
+      "The Register": 4
+    }
+  },
+  "window": {
+    "end": "2026-12-25T18:30:00+00:00",
+    "start": "2026-12-24T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}
