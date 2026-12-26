@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 252,
+      "date": "2026-12-27",
+      "kevAdded": 0,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 4
+    },
+    {
       "cves": 594,
       "date": "2026-12-26",
       "kevAdded": 0,
@@ -911,16 +920,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-25",
-    "date": "2026-12-26",
-    "daysObserved": 101,
-    "generatedAt": "2026-12-25T23:09:37.946058+00:00",
-    "snapshots": 101,
+    "coveredDate": "2026-12-26",
+    "date": "2026-12-27",
+    "daysObserved": 102,
+    "generatedAt": "2026-12-26T22:16:59.721472+00:00",
+    "snapshots": 102,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 27,
+      "daily_growth": 54,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -928,11 +937,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200286,
+      "stars": 200340,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 30,
+      "daily_growth": 42,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -940,11 +949,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144051,
+      "stars": 144093,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 34,
+      "daily_growth": 63,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -952,11 +961,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138553,
+      "stars": 138616,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 31,
+      "daily_growth": 64,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -964,11 +973,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127851,
+      "stars": 127915,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 42,
+      "daily_growth": 54,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -976,11 +985,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122633,
+      "stars": 122687,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 85,
+      "daily_growth": 95,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -988,11 +997,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122101,
+      "stars": 122196,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 51,
+      "daily_growth": 75,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1000,11 +1009,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116366,
+      "stars": 116441,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 41,
+      "daily_growth": 56,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1012,11 +1021,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106366,
+      "stars": 106422,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 24,
+      "daily_growth": 39,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1024,11 +1033,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99216,
+      "stars": 99255,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 40,
+      "daily_growth": 70,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1036,224 +1045,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90279,
+      "stars": 90349,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [],
   "security": {
-    "critical": 32,
-    "high": 210,
+    "critical": 33,
+    "high": 107,
     "kevCatalogTotal": 1867,
     "latest": [
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
-        "id": "CVE-2026-160039",
+        "cvss_score": 7.2,
+        "cvss_version": "4.0",
+        "description": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop or remove containers when actions are enabled.",
+        "id": "CVE-2026-160333",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T18:18:59.153",
-        "publishedAt": "2026-12-25T18:18:59.153",
+        "lastModifiedAt": "2026-12-26T18:19:01.033",
+        "publishedAt": "2026-12-26T18:19:00.853",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160039"
+        "title": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160333"
       },
       {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This issue affects Groundhogg: from n/a before 4.14.4.",
-        "id": "CVE-2026-159726",
+        "cvss_score": 7.7,
+        "cvss_version": "4.0",
+        "description": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via /api/hosts/{host}/containers/{id}/exec.",
+        "id": "CVE-2026-160332",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T18:18:59.120",
-        "publishedAt": "2026-12-25T18:18:58.970",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159726"
-      },
-      {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Groundhogg: from n/a before 4.14.4.",
-        "id": "CVE-2026-159724",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T18:18:58.943",
-        "publishedAt": "2026-12-25T18:18:58.790",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159724"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "3.1",
-        "description": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access…",
-        "id": "CVE-2026-159651",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T18:18:57.640",
-        "publishedAt": "2026-12-25T00:21:07.937",
+        "lastModifiedAt": "2026-12-26T18:19:00.810",
+        "publishedAt": "2026-12-26T18:19:00.657",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651"
+        "title": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160332"
       },
       {
-        "cvss_score": 6.9,
+        "cvss_score": 2.3,
         "cvss_version": "4.0",
-        "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive information tokenizer that recurses once per separator-only token. Remote unauthenticated attackers can submit long runs of separator characters in SensitiveInfo-covered fields to exhaust the WebAssembly stack, aborting request handling and causing Redact() calls to fail.",
-        "id": "CVE-2026-160031",
+        "description": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators to link tags from other organizations. Attackers can submit a foreign tag id through the asset create or edit forms to read that tag's name and color on the asset page.",
+        "id": "CVE-2026-160331",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:31.310",
-        "publishedAt": "2026-12-25T16:18:31.310",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-12-26T18:19:00.440",
+        "publishedAt": "2026-12-26T18:19:00.440",
+        "severity": "LOW",
         "source": "NVD",
-        "title": "Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive information tokenizer that recurses once…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160031"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controlling preceding text with percent-escapes or leading dots can shift redaction spans, leaving card numbers or other sensitive data in logs or AI provider inputs.",
-        "id": "CVE-2026-160030",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:31.137",
-        "publishedAt": "2026-12-25T16:18:31.137",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160030"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive information tokenizer that allows unauthenticated attackers to bypass detect_sensitive_info rules. Attackers can submit about 4 KB of separator characters to exhaust the WebAssembly stack, causing evaluate_sensitive_info_locally() to return no result and letting sensitive data pass…",
-        "id": "CVE-2026-160029",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:30.967",
-        "publishedAt": "2026-12-25T16:18:30.967",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive information tokenizer that allows unauthenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160029"
-      },
-      {
-        "cvss_score": 7.0,
-        "cvss_version": "4.0",
-        "description": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and endpoint bounds checks. Physically present attackers can attach a USB device with 17 interfaces or endpoints to overwrite struct usb_device fields, causing code execution on 32-bit targets or crashes on 64-bit targets.",
-        "id": "CVE-2026-160028",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:30.787",
-        "publishedAt": "2026-12-25T16:18:30.787",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160028"
+        "title": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160331"
       },
       {
         "cvss_score": 7.1,
         "cvss_version": "4.0",
-        "description": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting caller-supplied primary key lists. Authenticated users with scoped delete permissions can send sequential ids to ticket, SSH host, SSH snippet, or dbconsole connection delete endpoints to delete other users' records.",
-        "id": "CVE-2026-160027",
+        "description": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that expose environment and system properties to visitors.",
+        "id": "CVE-2026-160330",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:30.743",
-        "publishedAt": "2026-12-25T16:18:30.593",
+        "lastModifiedAt": "2026-12-26T18:19:00.397",
+        "publishedAt": "2026-12-26T18:19:00.237",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160027"
+        "title": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160330"
       },
       {
-        "cvss_score": 6.0,
+        "cvss_score": 7.1,
         "cvss_version": "4.0",
-        "description": "IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV that allows authenticated users to modify other tenants' rule chains by supplying their RuleId. Attackers can POST attacker-supplied XML and flows to /api/Rules/SaveDiagram to deactivate existing flows and replace another tenant's rule chain with attacker-defined logic.",
-        "id": "CVE-2026-160026",
+        "description": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django template with request context. Authenticated managers can save signatures with template tags traversing request.user relations to read group members' password hashes and plaintext SMTP/IMAP passwords, including superusers.",
+        "id": "CVE-2026-160329",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:30.557",
-        "publishedAt": "2026-12-25T16:18:30.403",
+        "lastModifiedAt": "2026-12-26T18:19:00.053",
+        "publishedAt": "2026-12-26T18:19:00.053",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160329"
+      },
+      {
+        "cvss_score": 8.6,
+        "cvss_version": "4.0",
+        "description": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a number. Backend users who can run mass actions can add arbitrary users, including themselves, to a Super…",
+        "id": "CVE-2026-157922",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-26T18:18:59.620",
+        "publishedAt": "2026-12-26T18:18:59.620",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157922"
+      },
+      {
+        "cvss_score": 6.3,
+        "cvss_version": "4.0",
+        "description": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After payment, the PayPal Express payment plugin attached an order placed by a visitor without account to the shop customer that has the e-mail address of the PayPal account, including registered customers. Unauthenticated users can place orders…",
+        "id": "CVE-2026-156701",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-26T18:18:59.503",
+        "publishedAt": "2026-12-26T18:18:59.503",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV that allows authenticated users to modify…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160026"
+        "title": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156701"
+      },
+      {
+        "cvss_score": 8.3,
+        "cvss_version": "4.0",
+        "description": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered customer over a guest record, storing that customer in the session of the visitor. With an express…",
+        "id": "CVE-2026-156700",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-26T18:18:59.383",
+        "publishedAt": "2026-12-26T18:18:59.383",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156700"
+      },
+      {
+        "cvss_score": 9.2,
+        "cvss_version": "4.0",
+        "description": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can…",
+        "id": "CVE-2026-156691",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-26T18:18:59.147",
+        "publishedAt": "2026-12-26T18:18:59.147",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691"
       },
       {
         "cvss_score": 8.7,
         "cvss_version": "4.0",
-        "description": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly known x-api-key shipped in config.ini. Attackers with code execution in a hosted application container can send the key to backup, compose-apps, scheduled-tasks and ports routes to deploy applications and alter host configuration.",
-        "id": "CVE-2026-160025",
+        "description": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+        "id": "CVE-2026-156687",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:30.233",
-        "publishedAt": "2026-12-25T16:18:30.233",
+        "lastModifiedAt": "2026-12-26T18:18:59.027",
+        "publishedAt": "2026-12-26T18:18:59.027",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160025"
+        "title": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156687"
       },
       {
         "cvss_score": 8.7,
         "cvss_version": "4.0",
-        "description": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager…",
-        "id": "CVE-2026-160024",
+        "description": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change and delete resume data of other users. The issue is fixed in version 1.6.0.",
+        "id": "CVE-2026-156685",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:30.057",
-        "publishedAt": "2026-12-25T16:18:30.057",
+        "lastModifiedAt": "2026-12-26T18:18:58.910",
+        "publishedAt": "2026-12-26T18:18:58.910",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160024"
+        "title": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156685"
       },
       {
-        "cvss_score": 8.7,
+        "cvss_score": 5.5,
         "cvss_version": "4.0",
-        "description": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and file:// origins. Malicious web pages can send null-origin requests from sandboxed frames, read the ACN instance id from /health, and invoke the runBash operation via /rpc to execute commands as the user.",
-        "id": "CVE-2026-160023",
+        "description": "A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file dify-agent/src/dify_agent/server/binding_files.py of the component Execution Bindings. This manipulation of the argument path causes path traversal. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The…",
+        "id": "CVE-2026-160079",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:29.883",
-        "publishedAt": "2026-12-25T16:18:29.883",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-26T17:17:24.950",
+        "publishedAt": "2026-12-26T17:17:24.700",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160023"
+        "title": "A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160079"
       },
       {
-        "cvss_score": 7.2,
+        "cvss_score": 8.8,
         "cvss_version": "4.0",
-        "description": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello integrations by supplying their own organizationId. Attackers who know a victim's project or workspace UUID can append the organizationId query parameter to use stored credentials, import projects, change sync settings, or delete…",
-        "id": "CVE-2026-160022",
+        "description": "Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5 - The save and unsubscribe tasks of the frontend edit controller took the subscriber id from the request without checking that the record belongs to the requesting user. Unauthenticated users can change or delete arbitrary subscriber records. The issue is…",
+        "id": "CVE-2026-156699",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:29.710",
-        "publishedAt": "2026-12-25T16:18:29.710",
+        "lastModifiedAt": "2026-12-26T17:17:24.570",
+        "publishedAt": "2026-12-26T17:17:24.570",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160022"
+        "title": "Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5 - The save and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156699"
       },
       {
-        "cvss_score": 8.7,
+        "cvss_score": 6.9,
         "cvss_version": "4.0",
-        "description": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by matching jiraIssueId values globally. Attackers can connect a project to a Jira site they control, serve matching issue ids, and trigger POST /jira-sync/:projectId/sync to move victim tasks and read their descriptions and comments.",
-        "id": "CVE-2026-160021",
+        "description": "Joomla Extension - vcmb.fr - Arbitrary file disclosure through the mailback attachment of the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4 - The mailback file property of an element was stored without checking the Manage Code permission, and the referenced file was attached to the mailback e-mail without restricting its path. Backend users who can edit forms but do not have the…",
+        "id": "CVE-2026-156696",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-25T16:18:29.533",
-        "publishedAt": "2026-12-25T16:18:29.533",
+        "lastModifiedAt": "2026-12-26T17:17:24.450",
+        "publishedAt": "2026-12-26T17:17:24.450",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Joomla Extension - vcmb.fr - Arbitrary file disclosure through the mailback attachment of the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4 -…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156696"
+      },
+      {
+        "cvss_score": 8.2,
+        "cvss_version": "4.0",
+        "description": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4 - Files submitted through a file element with the HTML5 uploader were stored in the upload folder without the access protection that the classic upload writes. Unauthenticated users who know or guess the file name can download files submitted by other visitors…",
+        "id": "CVE-2026-156695",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-26T17:17:24.323",
+        "publishedAt": "2026-12-26T17:17:24.323",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160021"
+        "title": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4 - Files submitted…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156695"
       }
     ],
-    "low": 41,
-    "medium": 278,
+    "low": 8,
+    "medium": 100,
     "none": 0,
-    "unscored": 33
+    "unscored": 4
   },
   "snapshot": {
-    "cves": 594,
+    "cves": 252,
     "kevAdded": 0,
     "knownExploited": 0,
     "projects": 18,
     "releases": 0,
-    "techEntries": 6
+    "techEntries": 4
   },
   "sources": {
     "opensource": {
@@ -1281,15 +1290,15 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 594,
+        "inWindow": 252,
         "status": "success",
-        "total": 594
+        "total": 252
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 6,
+        "inWindow": 4,
         "status": "partial",
         "total": 231
       }
@@ -1327,22 +1336,6 @@
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-22T22:48:00+00:00",
-      "source": "The Register",
-      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-22T20:50:57+00:00",
-      "source": "Cloudflare",
-      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature…",
-      "title": "Introducing Autonomous WAF: The attack is in the pattern",
-      "url": "https://blog.cloudflare.com/autonomous-waf/"
     }
   ]
 }

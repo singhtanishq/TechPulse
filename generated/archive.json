@@ -1,6 +1,174 @@
 {
   "archive": [
     {
+      "date": "2026-12-27",
+      "opensource": {
+        "topProjects": [
+          {
+            "daily_growth": 54,
+            "full_name": "tensorflow/tensorflow",
+            "language": "C++",
+            "stars": 200340,
+            "url": "https://github.com/tensorflow/tensorflow"
+          },
+          {
+            "daily_growth": 42,
+            "full_name": "vercel/next.js",
+            "language": "JavaScript",
+            "stars": 144093,
+            "url": "https://github.com/vercel/next.js"
+          },
+          {
+            "daily_growth": 63,
+            "full_name": "golang/go",
+            "language": "Go",
+            "stars": 138616,
+            "url": "https://github.com/golang/go"
+          },
+          {
+            "daily_growth": 64,
+            "full_name": "kubernetes/kubernetes",
+            "language": "Go",
+            "stars": 127915,
+            "url": "https://github.com/kubernetes/kubernetes"
+          },
+          {
+            "daily_growth": 54,
+            "full_name": "nodejs/node",
+            "language": "JavaScript",
+            "stars": 122687,
+            "url": "https://github.com/nodejs/node"
+          },
+          {
+            "daily_growth": 95,
+            "full_name": "rust-lang/rust",
+            "language": "Rust",
+            "stars": 122196,
+            "url": "https://github.com/rust-lang/rust"
+          },
+          {
+            "daily_growth": 75,
+            "full_name": "supabase/supabase",
+            "language": "TypeScript",
+            "stars": 116441,
+            "url": "https://github.com/supabase/supabase"
+          },
+          {
+            "daily_growth": 56,
+            "full_name": "pytorch/pytorch",
+            "language": "Python",
+            "stars": 106422,
+            "url": "https://github.com/pytorch/pytorch"
+          },
+          {
+            "daily_growth": 39,
+            "full_name": "tailwindlabs/tailwindcss",
+            "language": "TypeScript",
+            "stars": 99255,
+            "url": "https://github.com/tailwindlabs/tailwindcss"
+          },
+          {
+            "daily_growth": 70,
+            "full_name": "django/django",
+            "language": "Python",
+            "stars": 90349,
+            "url": "https://github.com/django/django"
+          }
+        ]
+      },
+      "releases": {
+        "categories": {
+          "major": 0,
+          "minor": 0,
+          "other": 0,
+          "patch": 0
+        },
+        "recent": []
+      },
+      "security": {
+        "severity": {
+          "CRITICAL": 33,
+          "HIGH": 107,
+          "LOW": 8,
+          "MEDIUM": 100,
+          "NONE": 0,
+          "UNSCORED": 4
+        }
+      },
+      "snapshot": {
+        "cves": 252,
+        "kevAdded": 0,
+        "knownExploited": 0,
+        "projects": 18,
+        "releases": 0,
+        "techEntries": 4
+      },
+      "sources": {
+        "cisa": {
+          "failures": 0,
+          "inWindow": 0,
+          "status": "empty",
+          "total": 1867
+        },
+        "github_releases": {
+          "failures": 2,
+          "inWindow": 0,
+          "status": "partial",
+          "total": 57
+        },
+        "github_repos": {
+          "failures": 2,
+          "inWindow": 18,
+          "status": "partial",
+          "total": 18
+        },
+        "nvd": {
+          "failures": 0,
+          "inWindow": 252,
+          "status": "success",
+          "total": 252
+        },
+        "rss": {
+          "failures": 2,
+          "inWindow": 4,
+          "status": "partial",
+          "total": 231
+        }
+      },
+      "technology": {
+        "categories": {
+          "security": 3,
+          "tech": 1
+        },
+        "recent": [
+          {
+            "published_at": "2026-12-24T19:24:22+00:00",
+            "source": "The Register",
+            "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+            "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+          },
+          {
+            "published_at": "2026-12-24T16:48:25+00:00",
+            "source": "The Register",
+            "title": "Apply mitigations now for this unpatched Windows SMB bug",
+            "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+          },
+          {
+            "published_at": "2026-12-24T13:30:00+00:00",
+            "source": "The Register",
+            "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+            "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
+          },
+          {
+            "published_at": "2026-12-23T20:11:04+00:00",
+            "source": "Cloudflare",
+            "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+            "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-26",
       "opensource": {
         "topProjects": [
@@ -22345,8 +22513,8 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-25T23:09:37.946058+00:00",
-    "totalSnapshots": 101,
+    "generatedAt": "2026-12-26T22:16:59.721472+00:00",
+    "totalSnapshots": 102,
     "warnings": []
   }
 }
