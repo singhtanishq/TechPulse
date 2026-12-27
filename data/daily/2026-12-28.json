@@ -1,0 +1,249 @@
+{
+  "coveredIstDay": "2026-12-27",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:35:43.207135+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 39,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200379,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 36,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144129,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 50,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138666,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 29,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 127944,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 66,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122753,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 91,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122287,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 59,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116500,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 50,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106472,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 36,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99291,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 55,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90404,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": []
+  },
+  "security": {
+    "kevRecent": [],
+    "latest": [
+      {
+        "cvss": 5.7,
+        "description": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using an unescaped path, so a backtick in the na",
+        "id": "CVE-2026-160590",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160590"
+      },
+      {
+        "cvss": 1.9,
+        "description": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file src/ptm_mgau.c of the component PTM MGU Acoustic-Model",
+        "id": "CVE-2026-160243",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160243"
+      },
+      {
+        "cvss": 8.6,
+        "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds ",
+        "id": "CVE-2026-160242",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160242"
+      },
+      {
+        "cvss": 2.1,
+        "description": "A weakness has been identified in distr-sh distr 4.2.1/4.11.0/4.13.3. This impacts an unknown function of the file internal/registry/manifest/db/handler.go of the component Built-in OCI Registry. This",
+        "id": "CVE-2026-160241",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160241"
+      },
+      {
+        "cvss": 2.0,
+        "description": "A vulnerability was determined in gastownhall beads up to 1.3.4. Affected is the function Init of the file internal/gitlab/tracker.go of the component Tracker Integration. Executing a manipulation can",
+        "id": "CVE-2026-160197",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160197"
+      },
+      {
+        "cvss": 8.0,
+        "description": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from n/a before 3.6.3.",
+        "id": "CVE-2026-159679",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159679"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code Injection.This issue affects Product Filte",
+        "id": "CVE-2026-159676",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159676"
+      },
+      {
+        "cvss": 4.3,
+        "description": "Missing Authorization vulnerability in WPMU DEV Defender Security defender-security allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Defender Security: from n",
+        "id": "CVE-2026-159672",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159672"
+      },
+      {
+        "cvss": 6.5,
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored XSS.This issue affects Qi Blocks: from n/a befo",
+        "id": "CVE-2026-159398",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159398"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Qode Interactive Qi Blocks qi-blocks allows Code Injection.This issue affects Qi Blocks: from n/a before ",
+        "id": "CVE-2026-159395",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159395"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 11,
+      "HIGH": 83,
+      "LOW": 31,
+      "MEDIUM": 154,
+      "NONE": 0,
+      "UNSCORED": 66
+    }
+  },
+  "snapshot": {
+    "cves": 345,
+    "kevAdded": 0,
+    "knownExploited": 0,
+    "projects": 18,
+    "releases": 0,
+    "techEntries": 2
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 0,
+      "status": "empty",
+      "total": 1867
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 0,
+      "status": "partial",
+      "total": 57
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 345,
+      "status": "success",
+      "total": 345
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 2,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 2
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-27T14:28:00+00:00",
+        "source": "The Register",
+        "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+        "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+      },
+      {
+        "published_at": "2026-12-24T19:24:22+00:00",
+        "source": "The Register",
+        "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+        "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+      }
+    ],
+    "sources": {
+      "The Register": 2
+    }
+  },
+  "window": {
+    "end": "2026-12-27T18:30:00+00:00",
+    "start": "2026-12-26T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

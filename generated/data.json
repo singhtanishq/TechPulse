@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 345,
+      "date": "2026-12-28",
+      "kevAdded": 0,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 2
+    },
+    {
       "cves": 252,
       "date": "2026-12-27",
       "kevAdded": 0,
@@ -920,16 +929,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-26",
-    "date": "2026-12-27",
-    "daysObserved": 102,
-    "generatedAt": "2026-12-26T22:16:59.721472+00:00",
-    "snapshots": 102,
+    "coveredDate": "2026-12-27",
+    "date": "2026-12-28",
+    "daysObserved": 103,
+    "generatedAt": "2026-12-27T22:35:43.207135+00:00",
+    "snapshots": 103,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 54,
+      "daily_growth": 39,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -937,11 +946,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200340,
+      "stars": 200379,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 42,
+      "daily_growth": 36,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -949,11 +958,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144093,
+      "stars": 144129,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 63,
+      "daily_growth": 50,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -961,11 +970,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138616,
+      "stars": 138666,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 64,
+      "daily_growth": 29,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -973,11 +982,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127915,
+      "stars": 127944,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 54,
+      "daily_growth": 66,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -985,11 +994,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122687,
+      "stars": 122753,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 95,
+      "daily_growth": 91,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -997,11 +1006,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122196,
+      "stars": 122287,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 75,
+      "daily_growth": 59,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1009,11 +1018,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116441,
+      "stars": 116500,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 56,
+      "daily_growth": 50,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1021,11 +1030,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106422,
+      "stars": 106472,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 39,
+      "daily_growth": 36,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1033,11 +1042,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99255,
+      "stars": 99291,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 70,
+      "daily_growth": 55,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1045,224 +1054,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90349,
+      "stars": 90404,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [],
   "security": {
-    "critical": 33,
-    "high": 107,
+    "critical": 11,
+    "high": 83,
     "kevCatalogTotal": 1867,
     "latest": [
       {
-        "cvss_score": 7.2,
+        "cvss_score": 5.7,
         "cvss_version": "4.0",
-        "description": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop or remove containers when actions are enabled.",
-        "id": "CVE-2026-160333",
+        "description": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using an unescaped path, so a backtick in the name of a parent directory of an opened Ruby file is executed as a shell command when the file is opened.",
+        "id": "CVE-2026-160590",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:19:01.033",
-        "publishedAt": "2026-12-26T18:19:00.853",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-27T18:19:24.470",
+        "publishedAt": "2026-12-27T18:19:24.470",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160333"
+        "title": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160590"
       },
       {
-        "cvss_score": 7.7,
+        "cvss_score": 1.9,
         "cvss_version": "4.0",
-        "description": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via /api/hosts/{host}/containers/{id}/exec.",
-        "id": "CVE-2026-160332",
+        "description": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file src/ptm_mgau.c of the component PTM MGU Acoustic-Model Loader. Performing a manipulation results in out-of-bounds write. The attack is only possible with local access. The exploit is now public and may be used. The project was informed of the problem…",
+        "id": "CVE-2026-160243",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:19:00.810",
-        "publishedAt": "2026-12-26T18:19:00.657",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160332"
-      },
-      {
-        "cvss_score": 2.3,
-        "cvss_version": "4.0",
-        "description": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators to link tags from other organizations. Attackers can submit a foreign tag id through the asset create or edit forms to read that tag's name and color on the asset page.",
-        "id": "CVE-2026-160331",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:19:00.440",
-        "publishedAt": "2026-12-26T18:19:00.440",
+        "lastModifiedAt": "2026-12-27T18:19:24.433",
+        "publishedAt": "2026-12-27T18:19:24.217",
         "severity": "LOW",
         "source": "NVD",
-        "title": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160331"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that expose environment and system properties to visitors.",
-        "id": "CVE-2026-160330",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:19:00.397",
-        "publishedAt": "2026-12-26T18:19:00.237",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160330"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django template with request context. Authenticated managers can save signatures with template tags traversing request.user relations to read group members' password hashes and plaintext SMTP/IMAP passwords, including superusers.",
-        "id": "CVE-2026-160329",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:19:00.053",
-        "publishedAt": "2026-12-26T18:19:00.053",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160329"
+        "title": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160243"
       },
       {
         "cvss_score": 8.6,
         "cvss_version": "4.0",
-        "description": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a number. Backend users who can run mass actions can add arbitrary users, including themselves, to a Super…",
-        "id": "CVE-2026-157922",
+        "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the…",
+        "id": "CVE-2026-160242",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:18:59.620",
-        "publishedAt": "2026-12-26T18:18:59.620",
+        "lastModifiedAt": "2026-12-27T18:19:24.183",
+        "publishedAt": "2026-12-27T18:19:23.960",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157922"
+        "title": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160242"
       },
       {
-        "cvss_score": 6.3,
+        "cvss_score": 2.1,
         "cvss_version": "4.0",
-        "description": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After payment, the PayPal Express payment plugin attached an order placed by a visitor without account to the shop customer that has the e-mail address of the PayPal account, including registered customers. Unauthenticated users can place orders…",
-        "id": "CVE-2026-156701",
+        "description": "A weakness has been identified in distr-sh distr 4.2.1/4.11.0/4.13.3. This impacts an unknown function of the file internal/registry/manifest/db/handler.go of the component Built-in OCI Registry. This manipulation causes incorrect authorization. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version…",
+        "id": "CVE-2026-160241",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:18:59.503",
-        "publishedAt": "2026-12-26T18:18:59.503",
+        "lastModifiedAt": "2026-12-27T18:19:23.897",
+        "publishedAt": "2026-12-27T18:19:23.613",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "A weakness has been identified in distr-sh distr 4.2.1/4.11.0/4.13.3. This impacts an unknown function of the file internal/registry/manifest/db/handler.go of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160241"
+      },
+      {
+        "cvss_score": 2.0,
+        "cvss_version": "4.0",
+        "description": "A vulnerability was determined in gastownhall beads up to 1.3.4. Affected is the function Init of the file internal/gitlab/tracker.go of the component Tracker Integration. Executing a manipulation can lead to trust boundary violation. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.4.0 is able to address this issue. This…",
+        "id": "CVE-2026-160197",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:23.567",
+        "publishedAt": "2026-12-27T18:19:23.273",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "A vulnerability was determined in gastownhall beads up to 1.3.4. Affected is the function Init of the file internal/gitlab/tracker.go of the component Tracker…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160197"
+      },
+      {
+        "cvss_score": 8.0,
+        "cvss_version": "3.1",
+        "description": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from n/a before 3.6.3.",
+        "id": "CVE-2026-159679",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:23.230",
+        "publishedAt": "2026-12-27T18:19:23.077",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159679"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code Injection.This issue affects Product Filter by WBW: from n/a before 4.1.4.",
+        "id": "CVE-2026-159676",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:23.037",
+        "publishedAt": "2026-12-27T18:19:22.887",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156701"
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159676"
       },
       {
-        "cvss_score": 8.3,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered customer over a guest record, storing that customer in the session of the visitor. With an express…",
-        "id": "CVE-2026-156700",
+        "cvss_score": 4.3,
+        "cvss_version": "3.1",
+        "description": "Missing Authorization vulnerability in WPMU DEV Defender Security defender-security allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Defender Security: from n/a before 6.5.0.1.",
+        "id": "CVE-2026-159672",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:18:59.383",
-        "publishedAt": "2026-12-26T18:18:59.383",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156700"
-      },
-      {
-        "cvss_score": 9.2,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can…",
-        "id": "CVE-2026-156691",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:18:59.147",
-        "publishedAt": "2026-12-26T18:18:59.147",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
-        "id": "CVE-2026-156687",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:18:59.027",
-        "publishedAt": "2026-12-26T18:18:59.027",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156687"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change and delete resume data of other users. The issue is fixed in version 1.6.0.",
-        "id": "CVE-2026-156685",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T18:18:58.910",
-        "publishedAt": "2026-12-26T18:18:58.910",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156685"
-      },
-      {
-        "cvss_score": 5.5,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file dify-agent/src/dify_agent/server/binding_files.py of the component Execution Bindings. This manipulation of the argument path causes path traversal. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The…",
-        "id": "CVE-2026-160079",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T17:17:24.950",
-        "publishedAt": "2026-12-26T17:17:24.700",
+        "lastModifiedAt": "2026-12-27T18:19:22.847",
+        "publishedAt": "2026-12-27T18:19:22.683",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160079"
+        "title": "Missing Authorization vulnerability in WPMU DEV Defender Security defender-security allows Exploiting Incorrectly Configured Access Control Security…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159672"
       },
       {
-        "cvss_score": 8.8,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5 - The save and unsubscribe tasks of the frontend edit controller took the subscriber id from the request without checking that the record belongs to the requesting user. Unauthenticated users can change or delete arbitrary subscriber records. The issue is…",
-        "id": "CVE-2026-156699",
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored XSS.This issue affects Qi Blocks: from n/a before 1.5.8.",
+        "id": "CVE-2026-159398",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T17:17:24.570",
-        "publishedAt": "2026-12-26T17:17:24.570",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5 - The save and…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156699"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - vcmb.fr - Arbitrary file disclosure through the mailback attachment of the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4 - The mailback file property of an element was stored without checking the Manage Code permission, and the referenced file was attached to the mailback e-mail without restricting its path. Backend users who can edit forms but do not have the…",
-        "id": "CVE-2026-156696",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T17:17:24.450",
-        "publishedAt": "2026-12-26T17:17:24.450",
+        "lastModifiedAt": "2026-12-27T18:19:22.650",
+        "publishedAt": "2026-12-27T18:19:22.503",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Joomla Extension - vcmb.fr - Arbitrary file disclosure through the mailback attachment of the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4 -…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156696"
+        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159398"
       },
       {
-        "cvss_score": 8.2,
-        "cvss_version": "4.0",
-        "description": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4 - Files submitted through a file element with the HTML5 uploader were stored in the upload folder without the access protection that the classic upload writes. Unauthenticated users who know or guess the file name can download files submitted by other visitors…",
-        "id": "CVE-2026-156695",
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Qode Interactive Qi Blocks qi-blocks allows Code Injection.This issue affects Qi Blocks: from n/a before 1.5.8.",
+        "id": "CVE-2026-159395",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-26T17:17:24.323",
-        "publishedAt": "2026-12-26T17:17:24.323",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-27T18:19:22.473",
+        "publishedAt": "2026-12-27T18:19:22.327",
+        "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4 - Files submitted…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156695"
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Qode Interactive Qi Blocks qi-blocks allows Code Injection.This…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159395"
+      },
+      {
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Stored XSS.This issue affects ShortPixel Image Optimizer: from n/a before 6.6.4.",
+        "id": "CVE-2026-159392",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:22.290",
+        "publishedAt": "2026-12-27T18:19:22.140",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ShortPixel ShortPixel Image Optimizer…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159392"
+      },
+      {
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Brainstorm Force Astra Widgets astra-widgets allows Stored XSS.This issue affects Astra Widgets: from n/a before 1.2.19.",
+        "id": "CVE-2026-159323",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:22.100",
+        "publishedAt": "2026-12-27T18:19:21.953",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Brainstorm Force Astra Widgets astra-widgets allows…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159323"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in PressTigers Simple Job Board simple-job-board allows Code Injection.This issue affects Simple Job Board: from n/a before 2.14.7.",
+        "id": "CVE-2026-159114",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:21.917",
+        "publishedAt": "2026-12-27T18:19:21.770",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in PressTigers Simple Job Board simple-job-board allows Code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159114"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "Missing Authorization vulnerability in Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates) unlimited-elements-for-elementor allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Unlimited Elements For Elementor (Free Widgets, Addons, Templates): from n/a before 2.0.32.",
+        "id": "CVE-2026-159108",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:21.737",
+        "publishedAt": "2026-12-27T18:19:21.580",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Missing Authorization vulnerability in Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates) unlimited-elements-for-elementor…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159108"
+      },
+      {
+        "cvss_score": 6.5,
+        "cvss_version": "3.1",
+        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everest Forms Everest Forms everest-forms allows Stored XSS.This issue affects Everest Forms: from n/a before 3.7.1.",
+        "id": "CVE-2026-159101",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-27T18:19:21.547",
+        "publishedAt": "2026-12-27T18:19:21.400",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everest Forms Everest Forms everest-forms allows Stored…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159101"
       }
     ],
-    "low": 8,
-    "medium": 100,
+    "low": 31,
+    "medium": 154,
     "none": 0,
-    "unscored": 4
+    "unscored": 66
   },
   "snapshot": {
-    "cves": 252,
+    "cves": 345,
     "kevAdded": 0,
     "knownExploited": 0,
     "projects": 18,
     "releases": 0,
-    "techEntries": 4
+    "techEntries": 2
   },
   "sources": {
     "opensource": {
@@ -1290,15 +1299,15 @@
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 252,
+        "inWindow": 345,
         "status": "success",
-        "total": 252
+        "total": 345
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 4,
+        "inWindow": 2,
         "status": "partial",
         "total": 231
       }
@@ -1307,35 +1316,19 @@
   "technology": [
     {
       "category": "security",
+      "publishedAt": "2026-12-27T14:28:00+00:00",
+      "source": "The Register",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+    },
+    {
+      "category": "security",
       "publishedAt": "2026-12-24T19:24:22+00:00",
       "source": "The Register",
       "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
       "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
       "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-24T16:48:25+00:00",
-      "source": "The Register",
-      "summary": "Publicly disclosed, but no known exploitation - yet",
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-24T13:30:00+00:00",
-      "source": "The Register",
-      "summary": "The carrier didn’t ask for a PIN",
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-23T20:11:04+00:00",
-      "source": "Cloudflare",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/"
     }
   ]
 }
