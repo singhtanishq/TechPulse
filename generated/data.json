@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1882,
+      "date": "2026-12-30",
+      "kevAdded": 4,
+      "knownExploited": 2,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 10
+    },
+    {
       "cves": 1155,
       "date": "2026-12-29",
       "kevAdded": 3,
@@ -938,16 +947,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-28",
-    "date": "2026-12-29",
-    "daysObserved": 104,
-    "generatedAt": "2026-12-29T02:03:21.473751+00:00",
-    "snapshots": 104,
+    "coveredDate": "2026-12-29",
+    "date": "2026-12-30",
+    "daysObserved": 105,
+    "generatedAt": "2026-12-29T23:53:27.774888+00:00",
+    "snapshots": 105,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 41,
+      "daily_growth": 17,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -955,11 +964,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200420,
+      "stars": 200437,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 33,
+      "daily_growth": 25,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -967,11 +976,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144162,
+      "stars": 144187,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 43,
+      "daily_growth": 17,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -979,11 +988,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138709,
+      "stars": 138726,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 46,
+      "daily_growth": 21,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -991,11 +1000,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127990,
+      "stars": 128011,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 36,
+      "daily_growth": 10,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -1003,11 +1012,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122789,
+      "stars": 122799,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 112,
+      "daily_growth": 64,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -1015,11 +1024,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122399,
+      "stars": 122463,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 71,
+      "daily_growth": 32,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1027,11 +1036,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116571,
+      "stars": 116603,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 59,
+      "daily_growth": 23,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1039,11 +1048,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106531,
+      "stars": 106554,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 31,
+      "daily_growth": 23,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1051,11 +1060,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99322,
+      "stars": 99345,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 16,
+      "daily_growth": 5,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1063,224 +1072,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90420,
+      "stars": 90425,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [],
   "security": {
-    "critical": 74,
-    "high": 406,
-    "kevCatalogTotal": 1870,
+    "critical": 149,
+    "high": 587,
+    "kevCatalogTotal": 1874,
     "latest": [
       {
-        "cvss_score": 2.7,
+        "cvss_score": 8.8,
         "cvss_version": "3.1",
-        "description": "A denial-of-service (DoS) vulnerability exists due to improper input validation in the SonicWall Email Security appliance, allowing a remote authenticated attacker as admin user to cause the application to become unresponsive.",
-        "id": "CVE-2026-3469",
+        "description": "Improper access control in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+        "id": "CVE-2026-41086",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:29:14.230",
-        "publishedAt": "2026-03-31T21:16:33.163",
-        "severity": "LOW",
+        "lastModifiedAt": "2026-12-29T18:24:24.063",
+        "publishedAt": "2026-05-12T18:17:20.450",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "A denial-of-service (DoS) vulnerability exists due to improper input validation in the SonicWall Email Security appliance, allowing a remote authenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3469"
+        "title": "Improper access control in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41086"
       },
       {
-        "cvss_score": 5.3,
+        "cvss_score": 6.2,
         "cvss_version": "3.1",
-        "description": "A Path Traversal vulnerability has been identified in the Email Security appliance allows an attacker to manipulate file system paths by injecting crafted directory-traversal sequences (such as ../) and may access files and directories outside the intended restricted path.",
-        "id": "CVE-2025-40605",
+        "description": "External control of file name or path in Azure Portal Windows Admin Center allows an unauthorized attacker to disclose information locally.",
+        "id": "CVE-2025-29819",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:28:24.623",
-        "publishedAt": "2025-11-20T15:17:28.917",
+        "lastModifiedAt": "2026-12-29T18:23:58.633",
+        "publishedAt": "2025-04-08T18:16:07.520",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "A Path Traversal vulnerability has been identified in the Email Security appliance allows an attacker to manipulate file system paths by injecting crafted…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40605"
-      },
-      {
-        "cvss_score": 9.8,
-        "cvss_version": "3.1",
-        "description": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution.",
-        "id": "CVE-2025-40604",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:24:50.200",
-        "publishedAt": "2025-11-20T15:17:28.750",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604"
-      },
-      {
-        "cvss_score": 6.6,
-        "cvss_version": "3.1",
-        "description": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
-        "id": "CVE-2026-142666",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:23:35.417",
-        "publishedAt": "2026-12-08T18:23:20.930",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142666"
-      },
-      {
-        "cvss_score": 6.8,
-        "cvss_version": "3.1",
-        "description": "Heap-based buffer overflow in Windows Smart Card allows an unauthorized attacker to execute code with a physical attack.",
-        "id": "CVE-2026-142665",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:22:19.010",
-        "publishedAt": "2026-12-08T18:23:20.713",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Heap-based buffer overflow in Windows Smart Card allows an unauthorized attacker to execute code with a physical attack.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142665"
+        "title": "External control of file name or path in Azure Portal Windows Admin Center allows an unauthorized attacker to disclose information locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29819"
       },
       {
         "cvss_score": 7.8,
         "cvss_version": "3.1",
-        "description": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
-        "id": "CVE-2026-139927",
+        "description": "Improper access control in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-23660",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:21:25.103",
-        "publishedAt": "2026-12-08T18:23:10.440",
+        "lastModifiedAt": "2026-12-29T18:23:44.913",
+        "publishedAt": "2026-03-10T18:18:14.060",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139927"
+        "title": "Improper access control in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23660"
       },
       {
-        "cvss_score": 5.3,
+        "cvss_score": 4.3,
         "cvss_version": "3.1",
-        "description": "The MStore API  WordPress plugin before 4.22.1 does not perform any ownership or authorization check when returning a user's booking records, allowing unauthenticated attackers to retrieve any customer's bookings, including the booking contact's name, email address and phone number and the listing owner's contact details, and to enumerate them across the user base. This affects sites where the…",
-        "id": "CVE-2026-97218",
+        "description": "Windows Admin Center Security Feature Bypass Vulnerability",
+        "id": "CVE-2021-27066",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.880",
-        "publishedAt": "2026-12-23T06:18:21.907",
+        "lastModifiedAt": "2026-12-29T18:23:21.060",
+        "publishedAt": "2021-03-11T16:15:17.927",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The MStore API  WordPress plugin before 4.22.1 does not perform any ownership or authorization check when returning a user's booking records, allowing…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97218"
+        "title": "Windows Admin Center Security Feature Bypass Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-27066"
       },
       {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "The MStore API  WordPress plugin before 4.22.1 does not perform authorisation or ownership checks on some of its booking-management REST routes, allowing unauthenticated users to cancel or permanently delete any booking on the site. This affects sites where the MStore API  WordPress plugin before 4.22.1's Listeo integration is active.",
-        "id": "CVE-2026-97217",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.737",
-        "publishedAt": "2026-12-23T06:18:21.763",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "The MStore API  WordPress plugin before 4.22.1 does not perform authorisation or ownership checks on some of its booking-management REST routes, allowing…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97217"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "The Optimole  WordPress plugin before 4.2.15 does not properly escape user-supplied values before including them in a stylesheet it outputs on every page, allowing unauthenticated users to inject arbitrary CSS rules that persist per page and render for all visitors.",
-        "id": "CVE-2026-96529",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.597",
-        "publishedAt": "2026-12-23T06:18:21.630",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "The Optimole  WordPress plugin before 4.2.15 does not properly escape user-supplied values before including them in a stylesheet it outputs on every page…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96529"
-      },
-      {
-        "cvss_score": 3.7,
-        "cvss_version": "3.1",
-        "description": "The Download Manager WordPress plugin before 3.3.78, Download Manager WordPress plugin before 7.6.8 does not verify that a solved CAPTCHA challenge belongs to the package a temporary download link is issued for, nor that the selected package uses CAPTCHA protection at all, allowing unauthenticated attackers to download files from packages restricted to specific roles or protected by a password.",
-        "id": "CVE-2026-86613",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.450",
-        "publishedAt": "2026-12-23T06:18:21.517",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "The Download Manager WordPress plugin before 3.3.78, Download Manager WordPress plugin before 7.6.8 does not verify that a solved CAPTCHA challenge belongs to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86613"
-      },
-      {
-        "cvss_score": 5.3,
+        "cvss_score": 8.6,
         "cvss_version": "4.0",
-        "description": "MasterStudy LMS plugin for WordPress before 3.7.57 contains a missing authorization vulnerability in the wpcfto_get_image_url AJAX action, which performs no capability check, nonce verification, or check that the requesting user may view the attachment's parent post. Attackers with any authenticated account, including Subscribers, can supply arbitrary attachment IDs to retrieve the URLs of media…",
-        "id": "CVE-2026-80068",
+        "description": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator to execute arbitrary commands as root. The system_misc module passes the timezone value from the request to the ombu-helper timedate routine, which runs as root through a passwordless sudo rule and concatenates it unescaped into a…",
+        "id": "CVE-2026-73685",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.303",
-        "publishedAt": "2026-12-28T17:30:26.430",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-12-29T18:19:27.550",
+        "publishedAt": "2026-12-29T17:19:57.363",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "MasterStudy LMS plugin for WordPress before 3.7.57 contains a missing authorization vulnerability in the wpcfto_get_image_url AJAX action, which performs no…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80068"
+        "title": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73685"
       },
       {
-        "cvss_score": 3.1,
+        "cvss_score": 9.1,
         "cvss_version": "3.1",
-        "description": "The RepairBuddy  WordPress plugin before 4.1225 does not have a capability check or nonce verification on one of its export download handlers, allowing any authenticated user, such as a subscriber, to delete files from the uploads directory.",
-        "id": "CVE-2026-78476",
+        "description": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. Prior to versions 7.0.16 and 8.0.5, a protocol change while processing HTTP/2 traffic could lead to type confusion in Suricata. Crafted traffic may cause Suricata to crash, resulting in denial of service. Versions 7.0.16 and 8.0.5 contain a fix. As a workaround, disable HTTP/2…",
+        "id": "CVE-2026-45764",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.160",
-        "publishedAt": "2026-12-23T06:18:21.220",
-        "severity": "LOW",
+        "lastModifiedAt": "2026-12-29T18:19:27.287",
+        "publishedAt": "2026-09-10T22:16:56.250",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "The RepairBuddy  WordPress plugin before 4.1225 does not have a capability check or nonce verification on one of its export download handlers, allowing any…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78476"
+        "title": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. Prior to versions 7.0.16 and 8.0.5, a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45764"
       },
       {
-        "cvss_score": 5.4,
+        "cvss_score": 8.8,
         "cvss_version": "3.1",
-        "description": "The RepairBuddy  WordPress plugin before 4.1225 does not have capability checks in some of its export functionality, allowing any authenticated user, such as a subscriber, to disclose the content of arbitrary posts, including private and unpublished ones, as well as create files with an arbitrary name and extension in the uploads directory.",
-        "id": "CVE-2026-78473",
+        "description": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.26.0, a malicious RDP client can trigger a heap-buffer-overflow write in FreeRDP's server-side clipboard (cliprdr) channel by sending a CB_CLIP_CAPS PDU with a too-small capabilitySetLength. This can crash the server process (remote DoS) and may be exploitable for code execution because it corrupts heap memory. This…",
+        "id": "CVE-2026-44420",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:56.010",
-        "publishedAt": "2026-12-23T06:18:21.113",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-12-29T18:19:26.930",
+        "publishedAt": "2026-05-29T20:16:24.383",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "The RepairBuddy  WordPress plugin before 4.1225 does not have capability checks in some of its export functionality, allowing any authenticated user, such as a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78473"
+        "title": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.26.0, a malicious RDP client can trigger a heap-buffer-overflow write in FreeRDP's…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44420"
       },
       {
-        "cvss_score": 4.3,
+        "cvss_score": 7.7,
         "cvss_version": "3.1",
-        "description": "The User Frontend  WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make logged-in users create and be silently logged into an attacker-controlled account via a CSRF attack.",
-        "id": "CVE-2026-17564",
+        "description": "Xibo is an open source digital signage platform with a web content management system and Windows display player software. Prior to 4.4.1, an authenticated Server-Side Request Forgery (SSRF) vulnerability in the Xibo CMS allows users with Library upload permissions to make arbitrary HTTP requests from the CMS server to internal or external network resources. This can be exploited to scan internal…",
+        "id": "CVE-2026-42141",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:55.680",
-        "publishedAt": "2026-12-28T06:18:23.280",
-        "severity": "MEDIUM",
+        "lastModifiedAt": "2026-12-29T18:19:26.573",
+        "publishedAt": "2026-05-12T18:17:23.920",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "The User Frontend  WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17564"
+        "title": "Xibo is an open source digital signage platform with a web content management system and Windows display player software. Prior to 4.4.1, an authenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42141"
       },
       {
-        "cvss_score": 4.3,
+        "cvss_score": 8.1,
         "cvss_version": "3.1",
-        "description": "The MStore API  WordPress plugin before 4.21.0 does not verify that the order targeted by its order-update endpoint belongs to the caller, allowing any authenticated user, including Subscribers, to modify orders belonging to other customers.",
-        "id": "CVE-2026-16040",
+        "description": "RT is an open source, enterprise-grade issue and ticket tracking system. Versions 5.0.9 and prior in addition to 6.0.0 through 6.0.2 contain an authentication bypass vulnerability in RT installations that use LDAP/AD for user authentication. Under certain LDAP server configurations, an attacker may be able to authenticate as any LDAP-backed RT user without supplying valid credentials.  This issue…",
+        "id": "CVE-2026-41076",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-28T18:19:55.537",
-        "publishedAt": "2026-12-27T06:18:07.647",
+        "lastModifiedAt": "2026-12-29T18:19:26.363",
+        "publishedAt": "2026-05-22T22:16:56.090",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "RT is an open source, enterprise-grade issue and ticket tracking system. Versions 5.0.9 and prior in addition to 6.0.0 through 6.0.2 contain an authentication…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41076"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "3.1",
+        "description": "Combodo iTop is a web-based IT service management tool. Prior to 3.2.3, iTop is vulnerable to PHP object injection in the user preference functionality, which can lead to remote code execution. This issue has been fixed in version 3.2.3.",
+        "id": "CVE-2026-40877",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-29T18:19:26.163",
+        "publishedAt": "2026-08-24T19:16:38.647",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Combodo iTop is a web-based IT service management tool. Prior to 3.2.3, iTop is vulnerable to PHP object injection in the user preference functionality, which…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40877"
+      },
+      {
+        "cvss_score": 8.4,
+        "cvss_version": "4.0",
+        "description": "OpenEXR provides the specification and reference implementation of the EXR file format, an image storage format for the motion picture industry. In versions 3.4.0 through 3.4.9, 3.3.0 through 3.3.9, and 3.2.0 through 3.2.7, `internal_dwa_compressor.h:1722` performs `curc->width * curc->height` in `int32` arithmetic without a `(size_t)` cast. This is the same overflow pattern fixed in other…",
+        "id": "CVE-2026-40244",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-29T18:19:25.900",
+        "publishedAt": "2026-04-21T02:16:08.060",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "OpenEXR provides the specification and reference implementation of the EXR file format, an image storage format for the motion picture industry. In versions…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40244"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe allows unrestricted Doctype access via API exploit. Versions 16.14.0 and 15.104.0 contain fixes.",
+        "id": "CVE-2026-39351",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-29T18:19:25.670",
+        "publishedAt": "2026-04-07T19:16:46.213",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "The MStore API  WordPress plugin before 4.21.0 does not verify that the order targeted by its order-update endpoint belongs to the caller, allowing any…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16040"
+        "title": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe allows unrestricted Doctype access via API exploit. Versions 16.14.0…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39351"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe has a SQL injection in bulk_update. This vulnerability is fixed in 16.14.0 and 15.104.0.",
+        "id": "CVE-2026-35614",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-29T18:19:25.483",
+        "publishedAt": "2026-04-07T17:16:35.753",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe has a SQL injection in bulk_update. This vulnerability is fixed in…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35614"
+      },
+      {
+        "cvss_score": 8.1,
+        "cvss_version": "3.1",
+        "description": "InvenTree is an Open Source Inventory Management System. From 0.16.0 to before 1.2.7, any authenticated InvenTree user can create a valid API token attributed to any other user in the system — including administrators and superusers — by supplying the target's user ID in the user field of a POST /api/user/tokens/ request. The returned token is immediately usable for full API authentication as the…",
+        "id": "CVE-2026-35478",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-29T18:19:25.280",
+        "publishedAt": "2026-04-08T20:16:24.630",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "InvenTree is an Open Source Inventory Management System. From 0.16.0 to before 1.2.7, any authenticated InvenTree user can create a valid API token attributed…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35478"
+      },
+      {
+        "cvss_score": 8.5,
+        "cvss_version": "4.0",
+        "description": "hoppscotch is an open source API development ecosystem. Prior to version 2026.3.0, there is a stored XSS vulnerability that can lead to CSRF. This issue has been patched in version 2026.3.0.",
+        "id": "CVE-2026-34932",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-29T18:19:25.150",
+        "publishedAt": "2026-04-02T20:16:28.973",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "hoppscotch is an open source API development ecosystem. Prior to version 2026.3.0, there is a stored XSS vulnerability that can lead to CSRF. This issue has…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34932"
       }
     ],
-    "low": 90,
-    "medium": 515,
-    "none": 0,
-    "unscored": 70
+    "low": 111,
+    "medium": 648,
+    "none": 1,
+    "unscored": 386
   },
   "snapshot": {
-    "cves": 1155,
-    "kevAdded": 3,
-    "knownExploited": 0,
+    "cves": 1882,
+    "kevAdded": 4,
+    "knownExploited": 2,
     "projects": 18,
     "releases": 0,
-    "techEntries": 7
+    "techEntries": 10
   },
   "sources": {
     "opensource": {
@@ -1302,27 +1311,51 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 3,
+        "inWindow": 4,
         "status": "success",
-        "total": 1870
+        "total": 1874
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1155,
+        "inWindow": 1882,
         "status": "success",
-        "total": 1155
+        "total": 1882
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 7,
+        "inWindow": 10,
         "status": "partial",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared…",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-28T22:03:09+00:00",
+      "source": "The Register",
+      "summary": "The Claudefather is watching",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-28T20:40:38+00:00",
+      "source": "The Register",
+      "summary": "Researchers gained full control of the device without needing physical access",
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-28T17:00:17+00:00",

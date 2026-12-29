@@ -1,0 +1,332 @@
+{
+  "coveredIstDay": "2026-12-29",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T23:53:27.774888+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 17,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200437,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 25,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144187,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 17,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138726,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 21,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128011,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 10,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122799,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 64,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122463,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 32,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116603,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 23,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106554,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 23,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99345,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 5,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90425,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": []
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-52728",
+        "date_added": "2026-12-29",
+        "product": "GenericObject",
+        "vendor_project": "pluginsGLPI",
+        "vulnerability_name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-161211",
+        "date_added": "2026-12-29",
+        "product": "Nu.Validator",
+        "vendor_project": "Validator",
+        "vulnerability_name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-149358",
+        "date_added": "2026-12-29",
+        "product": "boss Supervisors",
+        "vendor_project": "CAREL",
+        "vulnerability_name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2020-15175",
+        "date_added": "2026-12-29",
+        "product": "GLPI",
+        "vendor_project": "GLPI Project / Teclib",
+        "vulnerability_name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 8.8,
+        "description": "Improper access control in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+        "id": "CVE-2026-41086",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41086"
+      },
+      {
+        "cvss": 6.2,
+        "description": "External control of file name or path in Azure Portal Windows Admin Center allows an unauthorized attacker to disclose information locally.",
+        "id": "CVE-2025-29819",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29819"
+      },
+      {
+        "cvss": 7.8,
+        "description": "Improper access control in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-23660",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23660"
+      },
+      {
+        "cvss": 4.3,
+        "description": "Windows Admin Center Security Feature Bypass Vulnerability",
+        "id": "CVE-2021-27066",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-27066"
+      },
+      {
+        "cvss": 8.6,
+        "description": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator to execute arbitrary commands as root. T",
+        "id": "CVE-2026-73685",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73685"
+      },
+      {
+        "cvss": 9.1,
+        "description": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. Prior to versions 7.0.16 and 8.0.5, a protocol change while processing HTTP/2 traf",
+        "id": "CVE-2026-45764",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45764"
+      },
+      {
+        "cvss": 8.8,
+        "description": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.26.0, a malicious RDP client can trigger a heap-buffer-overflow write in FreeRDP's server-side clipboard (cliprdr) channel b",
+        "id": "CVE-2026-44420",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44420"
+      },
+      {
+        "cvss": 7.7,
+        "description": "Xibo is an open source digital signage platform with a web content management system and Windows display player software. Prior to 4.4.1, an authenticated Server-Side Request Forgery (SSRF) vulnerabil",
+        "id": "CVE-2026-42141",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42141"
+      },
+      {
+        "cvss": 8.1,
+        "description": "RT is an open source, enterprise-grade issue and ticket tracking system. Versions 5.0.9 and prior in addition to 6.0.0 through 6.0.2 contain an authentication bypass vulnerability in RT installations ",
+        "id": "CVE-2026-41076",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41076"
+      },
+      {
+        "cvss": 8.7,
+        "description": "Combodo iTop is a web-based IT service management tool. Prior to 3.2.3, iTop is vulnerable to PHP object injection in the user preference functionality, which can lead to remote code execution. This i",
+        "id": "CVE-2026-40877",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40877"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 149,
+      "HIGH": 587,
+      "LOW": 111,
+      "MEDIUM": 648,
+      "NONE": 1,
+      "UNSCORED": 386
+    }
+  },
+  "snapshot": {
+    "cves": 1882,
+    "kevAdded": 4,
+    "knownExploited": 2,
+    "projects": 18,
+    "releases": 0,
+    "techEntries": 10
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 4,
+      "status": "success",
+      "total": 1874
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 0,
+      "status": "partial",
+      "total": 57
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 1882,
+      "status": "success",
+      "total": 1882
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 10,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 5,
+      "tech": 5
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-29T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      },
+      {
+        "published_at": "2026-12-28T22:03:09+00:00",
+        "source": "The Register",
+        "title": "Anthropic under fire for hoovering up metadata on Claude users",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+      },
+      {
+        "published_at": "2026-12-28T20:40:38+00:00",
+        "source": "The Register",
+        "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+        "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+      },
+      {
+        "published_at": "2026-12-28T17:00:17+00:00",
+        "source": "Meta",
+        "title": "Astryx: Building a Design System With the Community",
+        "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
+      },
+      {
+        "published_at": "2026-12-28T16:47:45+00:00",
+        "source": "Netflix",
+        "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+        "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-28T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+      },
+      {
+        "published_at": "2026-12-28T14:01:00+00:00",
+        "source": "The Register",
+        "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+        "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+      },
+      {
+        "published_at": "2026-12-28T13:00:38+00:00",
+        "source": "Ars Technica",
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      },
+      {
+        "published_at": "2026-12-28T08:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+        "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"
+      },
+      {
+        "published_at": "2026-12-27T14:28:00+00:00",
+        "source": "The Register",
+        "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+        "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 1,
+      "GitHub Blog": 2,
+      "Google Cloud": 1,
+      "Meta": 1,
+      "Netflix": 1,
+      "The Register": 4
+    }
+  },
+  "window": {
+    "end": "2026-12-29T18:30:00+00:00",
+    "start": "2026-12-28T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}
