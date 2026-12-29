@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1155,
+      "date": "2026-12-29",
+      "kevAdded": 3,
+      "knownExploited": 0,
+      "projects": 18,
+      "releases": 0,
+      "techEntries": 7
+    },
+    {
       "cves": 345,
       "date": "2026-12-28",
       "kevAdded": 0,
@@ -929,16 +938,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-27",
-    "date": "2026-12-28",
-    "daysObserved": 103,
-    "generatedAt": "2026-12-27T22:35:43.207135+00:00",
-    "snapshots": 103,
+    "coveredDate": "2026-12-28",
+    "date": "2026-12-29",
+    "daysObserved": 104,
+    "generatedAt": "2026-12-29T02:03:21.473751+00:00",
+    "snapshots": 104,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 39,
+      "daily_growth": 41,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -946,11 +955,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200379,
+      "stars": 200420,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 36,
+      "daily_growth": 33,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -958,11 +967,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144129,
+      "stars": 144162,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 50,
+      "daily_growth": 43,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -970,11 +979,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138666,
+      "stars": 138709,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 29,
+      "daily_growth": 46,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -982,11 +991,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 127944,
+      "stars": 127990,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 66,
+      "daily_growth": 36,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -994,11 +1003,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122753,
+      "stars": 122789,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 91,
+      "daily_growth": 112,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -1006,11 +1015,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122287,
+      "stars": 122399,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 59,
+      "daily_growth": 71,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1018,11 +1027,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116500,
+      "stars": 116571,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 50,
+      "daily_growth": 59,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1030,11 +1039,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106472,
+      "stars": 106531,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 36,
+      "daily_growth": 31,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1042,11 +1051,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99291,
+      "stars": 99322,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 55,
+      "daily_growth": 16,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1054,224 +1063,224 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90404,
+      "stars": 90420,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [],
   "security": {
-    "critical": 11,
-    "high": 83,
-    "kevCatalogTotal": 1867,
+    "critical": 74,
+    "high": 406,
+    "kevCatalogTotal": 1870,
     "latest": [
       {
-        "cvss_score": 5.7,
-        "cvss_version": "4.0",
-        "description": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using an unescaped path, so a backtick in the name of a parent directory of an opened Ruby file is executed as a shell command when the file is opened.",
-        "id": "CVE-2026-160590",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:24.470",
-        "publishedAt": "2026-12-27T18:19:24.470",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160590"
-      },
-      {
-        "cvss_score": 1.9,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file src/ptm_mgau.c of the component PTM MGU Acoustic-Model Loader. Performing a manipulation results in out-of-bounds write. The attack is only possible with local access. The exploit is now public and may be used. The project was informed of the problem…",
-        "id": "CVE-2026-160243",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:24.433",
-        "publishedAt": "2026-12-27T18:19:24.217",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160243"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "4.0",
-        "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the…",
-        "id": "CVE-2026-160242",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:24.183",
-        "publishedAt": "2026-12-27T18:19:23.960",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160242"
-      },
-      {
-        "cvss_score": 2.1,
-        "cvss_version": "4.0",
-        "description": "A weakness has been identified in distr-sh distr 4.2.1/4.11.0/4.13.3. This impacts an unknown function of the file internal/registry/manifest/db/handler.go of the component Built-in OCI Registry. This manipulation causes incorrect authorization. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version…",
-        "id": "CVE-2026-160241",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:23.897",
-        "publishedAt": "2026-12-27T18:19:23.613",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A weakness has been identified in distr-sh distr 4.2.1/4.11.0/4.13.3. This impacts an unknown function of the file internal/registry/manifest/db/handler.go of…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160241"
-      },
-      {
-        "cvss_score": 2.0,
-        "cvss_version": "4.0",
-        "description": "A vulnerability was determined in gastownhall beads up to 1.3.4. Affected is the function Init of the file internal/gitlab/tracker.go of the component Tracker Integration. Executing a manipulation can lead to trust boundary violation. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.4.0 is able to address this issue. This…",
-        "id": "CVE-2026-160197",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:23.567",
-        "publishedAt": "2026-12-27T18:19:23.273",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "A vulnerability was determined in gastownhall beads up to 1.3.4. Affected is the function Init of the file internal/gitlab/tracker.go of the component Tracker…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160197"
-      },
-      {
-        "cvss_score": 8.0,
+        "cvss_score": 2.7,
         "cvss_version": "3.1",
-        "description": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from n/a before 3.6.3.",
-        "id": "CVE-2026-159679",
+        "description": "A denial-of-service (DoS) vulnerability exists due to improper input validation in the SonicWall Email Security appliance, allowing a remote authenticated attacker as admin user to cause the application to become unresponsive.",
+        "id": "CVE-2026-3469",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:23.230",
-        "publishedAt": "2026-12-27T18:19:23.077",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-28T18:29:14.230",
+        "publishedAt": "2026-03-31T21:16:33.163",
+        "severity": "LOW",
         "source": "NVD",
-        "title": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159679"
+        "title": "A denial-of-service (DoS) vulnerability exists due to improper input validation in the SonicWall Email Security appliance, allowing a remote authenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3469"
       },
       {
         "cvss_score": 5.3,
         "cvss_version": "3.1",
-        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code Injection.This issue affects Product Filter by WBW: from n/a before 4.1.4.",
-        "id": "CVE-2026-159676",
+        "description": "A Path Traversal vulnerability has been identified in the Email Security appliance allows an attacker to manipulate file system paths by injecting crafted directory-traversal sequences (such as ../) and may access files and directories outside the intended restricted path.",
+        "id": "CVE-2025-40605",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:23.037",
-        "publishedAt": "2026-12-27T18:19:22.887",
+        "lastModifiedAt": "2026-12-28T18:28:24.623",
+        "publishedAt": "2025-11-20T15:17:28.917",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Code…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159676"
+        "title": "A Path Traversal vulnerability has been identified in the Email Security appliance allows an attacker to manipulate file system paths by injecting crafted…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40605"
+      },
+      {
+        "cvss_score": 9.8,
+        "cvss_version": "3.1",
+        "description": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution.",
+        "id": "CVE-2025-40604",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:24:50.200",
+        "publishedAt": "2025-11-20T15:17:28.750",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604"
+      },
+      {
+        "cvss_score": 6.6,
+        "cvss_version": "3.1",
+        "description": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
+        "id": "CVE-2026-142666",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:23:35.417",
+        "publishedAt": "2026-12-08T18:23:20.930",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142666"
+      },
+      {
+        "cvss_score": 6.8,
+        "cvss_version": "3.1",
+        "description": "Heap-based buffer overflow in Windows Smart Card allows an unauthorized attacker to execute code with a physical attack.",
+        "id": "CVE-2026-142665",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:22:19.010",
+        "publishedAt": "2026-12-08T18:23:20.713",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Heap-based buffer overflow in Windows Smart Card allows an unauthorized attacker to execute code with a physical attack.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142665"
+      },
+      {
+        "cvss_score": 7.8,
+        "cvss_version": "3.1",
+        "description": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+        "id": "CVE-2026-139927",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:21:25.103",
+        "publishedAt": "2026-12-08T18:23:10.440",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139927"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "The MStore API  WordPress plugin before 4.22.1 does not perform any ownership or authorization check when returning a user's booking records, allowing unauthenticated attackers to retrieve any customer's bookings, including the booking contact's name, email address and phone number and the listing owner's contact details, and to enumerate them across the user base. This affects sites where the…",
+        "id": "CVE-2026-97218",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.880",
+        "publishedAt": "2026-12-23T06:18:21.907",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "The MStore API  WordPress plugin before 4.22.1 does not perform any ownership or authorization check when returning a user's booking records, allowing…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97218"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "The MStore API  WordPress plugin before 4.22.1 does not perform authorisation or ownership checks on some of its booking-management REST routes, allowing unauthenticated users to cancel or permanently delete any booking on the site. This affects sites where the MStore API  WordPress plugin before 4.22.1's Listeo integration is active.",
+        "id": "CVE-2026-97217",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.737",
+        "publishedAt": "2026-12-23T06:18:21.763",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "The MStore API  WordPress plugin before 4.22.1 does not perform authorisation or ownership checks on some of its booking-management REST routes, allowing…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97217"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "3.1",
+        "description": "The Optimole  WordPress plugin before 4.2.15 does not properly escape user-supplied values before including them in a stylesheet it outputs on every page, allowing unauthenticated users to inject arbitrary CSS rules that persist per page and render for all visitors.",
+        "id": "CVE-2026-96529",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.597",
+        "publishedAt": "2026-12-23T06:18:21.630",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "The Optimole  WordPress plugin before 4.2.15 does not properly escape user-supplied values before including them in a stylesheet it outputs on every page…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96529"
+      },
+      {
+        "cvss_score": 3.7,
+        "cvss_version": "3.1",
+        "description": "The Download Manager WordPress plugin before 3.3.78, Download Manager WordPress plugin before 7.6.8 does not verify that a solved CAPTCHA challenge belongs to the package a temporary download link is issued for, nor that the selected package uses CAPTCHA protection at all, allowing unauthenticated attackers to download files from packages restricted to specific roles or protected by a password.",
+        "id": "CVE-2026-86613",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.450",
+        "publishedAt": "2026-12-23T06:18:21.517",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "The Download Manager WordPress plugin before 3.3.78, Download Manager WordPress plugin before 7.6.8 does not verify that a solved CAPTCHA challenge belongs to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86613"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "MasterStudy LMS plugin for WordPress before 3.7.57 contains a missing authorization vulnerability in the wpcfto_get_image_url AJAX action, which performs no capability check, nonce verification, or check that the requesting user may view the attachment's parent post. Attackers with any authenticated account, including Subscribers, can supply arbitrary attachment IDs to retrieve the URLs of media…",
+        "id": "CVE-2026-80068",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.303",
+        "publishedAt": "2026-12-28T17:30:26.430",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "MasterStudy LMS plugin for WordPress before 3.7.57 contains a missing authorization vulnerability in the wpcfto_get_image_url AJAX action, which performs no…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80068"
+      },
+      {
+        "cvss_score": 3.1,
+        "cvss_version": "3.1",
+        "description": "The RepairBuddy  WordPress plugin before 4.1225 does not have a capability check or nonce verification on one of its export download handlers, allowing any authenticated user, such as a subscriber, to delete files from the uploads directory.",
+        "id": "CVE-2026-78476",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.160",
+        "publishedAt": "2026-12-23T06:18:21.220",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "The RepairBuddy  WordPress plugin before 4.1225 does not have a capability check or nonce verification on one of its export download handlers, allowing any…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78476"
+      },
+      {
+        "cvss_score": 5.4,
+        "cvss_version": "3.1",
+        "description": "The RepairBuddy  WordPress plugin before 4.1225 does not have capability checks in some of its export functionality, allowing any authenticated user, such as a subscriber, to disclose the content of arbitrary posts, including private and unpublished ones, as well as create files with an arbitrary name and extension in the uploads directory.",
+        "id": "CVE-2026-78473",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-28T18:19:56.010",
+        "publishedAt": "2026-12-23T06:18:21.113",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "The RepairBuddy  WordPress plugin before 4.1225 does not have capability checks in some of its export functionality, allowing any authenticated user, such as a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78473"
       },
       {
         "cvss_score": 4.3,
         "cvss_version": "3.1",
-        "description": "Missing Authorization vulnerability in WPMU DEV Defender Security defender-security allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Defender Security: from n/a before 6.5.0.1.",
-        "id": "CVE-2026-159672",
+        "description": "The User Frontend  WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make logged-in users create and be silently logged into an attacker-controlled account via a CSRF attack.",
+        "id": "CVE-2026-17564",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:22.847",
-        "publishedAt": "2026-12-27T18:19:22.683",
+        "lastModifiedAt": "2026-12-28T18:19:55.680",
+        "publishedAt": "2026-12-28T06:18:23.280",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Missing Authorization vulnerability in WPMU DEV Defender Security defender-security allows Exploiting Incorrectly Configured Access Control Security…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159672"
+        "title": "The User Frontend  WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17564"
       },
       {
-        "cvss_score": 6.5,
+        "cvss_score": 4.3,
         "cvss_version": "3.1",
-        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored XSS.This issue affects Qi Blocks: from n/a before 1.5.8.",
-        "id": "CVE-2026-159398",
+        "description": "The MStore API  WordPress plugin before 4.21.0 does not verify that the order targeted by its order-update endpoint belongs to the caller, allowing any authenticated user, including Subscribers, to modify orders belonging to other customers.",
+        "id": "CVE-2026-16040",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:22.650",
-        "publishedAt": "2026-12-27T18:19:22.503",
+        "lastModifiedAt": "2026-12-28T18:19:55.537",
+        "publishedAt": "2026-12-27T06:18:07.647",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159398"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Qode Interactive Qi Blocks qi-blocks allows Code Injection.This issue affects Qi Blocks: from n/a before 1.5.8.",
-        "id": "CVE-2026-159395",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:22.473",
-        "publishedAt": "2026-12-27T18:19:22.327",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Qode Interactive Qi Blocks qi-blocks allows Code Injection.This…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159395"
-      },
-      {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Stored XSS.This issue affects ShortPixel Image Optimizer: from n/a before 6.6.4.",
-        "id": "CVE-2026-159392",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:22.290",
-        "publishedAt": "2026-12-27T18:19:22.140",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ShortPixel ShortPixel Image Optimizer…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159392"
-      },
-      {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Brainstorm Force Astra Widgets astra-widgets allows Stored XSS.This issue affects Astra Widgets: from n/a before 1.2.19.",
-        "id": "CVE-2026-159323",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:22.100",
-        "publishedAt": "2026-12-27T18:19:21.953",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Brainstorm Force Astra Widgets astra-widgets allows…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159323"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in PressTigers Simple Job Board simple-job-board allows Code Injection.This issue affects Simple Job Board: from n/a before 2.14.7.",
-        "id": "CVE-2026-159114",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:21.917",
-        "publishedAt": "2026-12-27T18:19:21.770",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in PressTigers Simple Job Board simple-job-board allows Code…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159114"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "Missing Authorization vulnerability in Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates) unlimited-elements-for-elementor allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Unlimited Elements For Elementor (Free Widgets, Addons, Templates): from n/a before 2.0.32.",
-        "id": "CVE-2026-159108",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:21.737",
-        "publishedAt": "2026-12-27T18:19:21.580",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Missing Authorization vulnerability in Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates) unlimited-elements-for-elementor…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159108"
-      },
-      {
-        "cvss_score": 6.5,
-        "cvss_version": "3.1",
-        "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everest Forms Everest Forms everest-forms allows Stored XSS.This issue affects Everest Forms: from n/a before 3.7.1.",
-        "id": "CVE-2026-159101",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-27T18:19:21.547",
-        "publishedAt": "2026-12-27T18:19:21.400",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everest Forms Everest Forms everest-forms allows Stored…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159101"
+        "title": "The MStore API  WordPress plugin before 4.21.0 does not verify that the order targeted by its order-update endpoint belongs to the caller, allowing any…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16040"
       }
     ],
-    "low": 31,
-    "medium": 154,
+    "low": 90,
+    "medium": 515,
     "none": 0,
-    "unscored": 66
+    "unscored": 70
   },
   "snapshot": {
-    "cves": 345,
-    "kevAdded": 0,
+    "cves": 1155,
+    "kevAdded": 3,
     "knownExploited": 0,
     "projects": 18,
     "releases": 0,
-    "techEntries": 2
+    "techEntries": 7
   },
   "sources": {
     "opensource": {
@@ -1293,21 +1302,21 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 0,
-        "status": "empty",
-        "total": 1867
+        "inWindow": 3,
+        "status": "success",
+        "total": 1870
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 345,
+        "inWindow": 1155,
         "status": "success",
-        "total": 345
+        "total": 1155
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 2,
+        "inWindow": 7,
         "status": "partial",
         "total": 231
       }
@@ -1315,20 +1324,60 @@
   },
   "technology": [
     {
+      "category": "tech",
+      "publishedAt": "2026-12-28T17:00:17+00:00",
+      "source": "Meta",
+      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since…",
+      "title": "Astryx: Building a Design System With the Community",
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-28T16:47:45+00:00",
+      "source": "Netflix",
+      "summary": "",
+      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient…",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-28T14:01:00+00:00",
+      "source": "The Register",
+      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-28T13:00:38+00:00",
+      "source": "Ars Technica",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-28T08:00:00+00:00",
+      "source": "Google Cloud",
+      "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints . From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are…",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"
+    },
+    {
       "category": "security",
       "publishedAt": "2026-12-27T14:28:00+00:00",
       "source": "The Register",
       "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
       "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
       "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-24T19:24:22+00:00",
-      "source": "The Register",
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
     }
   ]
 }
