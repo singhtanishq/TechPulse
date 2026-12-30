@@ -1,0 +1,354 @@
+{
+  "coveredIstDay": "2026-12-30",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T23:55:07.431282+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 22,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200459,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 8,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144195,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 23,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138749,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 44,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128055,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 23,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122822,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 88,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122551,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 50,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116653,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 33,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106587,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 16,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99361,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 32,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90457,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 1,
+      "minor": 1,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": [
+      {
+        "project": "node",
+        "published_at": "2026-12-30T13:59:28Z",
+        "repository": "nodejs/node",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+        "version": "v27.0.0-alpha.0.6.0"
+      },
+      {
+        "project": "framework",
+        "published_at": "2026-12-29T21:49:38Z",
+        "repository": "laravel/framework",
+        "url": "https://github.com/laravel/framework/releases/tag/v13.50.0",
+        "version": "v13.50.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-94182",
+        "date_added": "2026-12-30",
+        "product": "PaperCut NG/MF",
+        "vendor_project": "PaperCut",
+        "vulnerability_name": "PaperCut NG/MF Weak Authentication Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-160619",
+        "date_added": "2026-12-30",
+        "product": "MF",
+        "vendor_project": "PaperCut",
+        "vulnerability_name": "PaperCut MF Deserialization of Untrusted Data Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-160618",
+        "date_added": "2026-12-30",
+        "product": "NG/MF",
+        "vendor_project": "PaperCut",
+        "vulnerability_name": "PaperCut MF External Control of File Name or Path Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-160616",
+        "date_added": "2026-12-30",
+        "product": "PaperCut NG/MF",
+        "vendor_project": "PaperCut",
+        "vulnerability_name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability"
+      },
+      {
+        "cve_id": "CVE-2026-149566",
+        "date_added": "2026-12-30",
+        "product": "VMware vCenter",
+        "vendor_project": "Broadcom",
+        "vulnerability_name": "Broadcom VMware vCenter OS Command Injection Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 8.7,
+        "description": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to read arbitrary single-line local files a",
+        "id": "CVE-2026-89220",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89220"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint /utilityBills/print/{id} that allows authenticated tenants t",
+        "id": "CVE-2026-82031",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82031"
+      },
+      {
+        "cvss": 9.1,
+        "description": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning",
+        "id": "CVE-2026-82030",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82030"
+      },
+      {
+        "cvss": 8.6,
+        "description": "Leantime's Users::getUser method in the JSON-RPC API lacks proper authorization checks, allowing authenticated users to retrieve full user credential rows including password hashes, TOTP secrets, and ",
+        "id": "CVE-2026-59712",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59712"
+      },
+      {
+        "cvss": 7.5,
+        "description": "Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed responses.\n\nMojo::UserAgent is a non-blocking HTTP and W",
+        "id": "CVE-2026-16483",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16483"
+      },
+      {
+        "cvss": 7.5,
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated clie",
+        "id": "CVE-2026-162647",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162647"
+      },
+      {
+        "cvss": 5.3,
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the whole-message SRTPS decode path deserializes",
+        "id": "CVE-2026-162646",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162646"
+      },
+      {
+        "cvss": 9.3,
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can",
+        "id": "CVE-2026-162644",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162644"
+      },
+      {
+        "cvss": 7.5,
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, the AES-GCM-GMAC protected-su",
+        "id": "CVE-2026-162638",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162638"
+      },
+      {
+        "cvss": 8.2,
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can",
+        "id": "CVE-2026-162630",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162630"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 239,
+      "HIGH": 776,
+      "LOW": 67,
+      "MEDIUM": 555,
+      "NONE": 0,
+      "UNSCORED": 68
+    }
+  },
+  "snapshot": {
+    "cves": 1705,
+    "kevAdded": 8,
+    "knownExploited": 19,
+    "projects": 18,
+    "releases": 2,
+    "techEntries": 10
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 8,
+      "status": "success",
+      "total": 1882
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 2,
+      "status": "partial",
+      "total": 57
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 1705,
+      "status": "success",
+      "total": 1705
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 10,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 4,
+      "tech": 6
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      },
+      {
+        "published_at": "2026-12-29T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      },
+      {
+        "published_at": "2026-12-28T22:03:09+00:00",
+        "source": "The Register",
+        "title": "Anthropic under fire for hoovering up metadata on Claude users",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+      },
+      {
+        "published_at": "2026-12-28T20:40:38+00:00",
+        "source": "The Register",
+        "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+        "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+      },
+      {
+        "published_at": "2026-12-28T17:00:17+00:00",
+        "source": "Meta",
+        "title": "Astryx: Building a Design System With the Community",
+        "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
+      },
+      {
+        "published_at": "2026-12-28T16:47:45+00:00",
+        "source": "Netflix",
+        "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+        "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
+      },
+      {
+        "published_at": "2026-12-28T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+      },
+      {
+        "published_at": "2026-12-28T14:01:00+00:00",
+        "source": "The Register",
+        "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+        "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+      },
+      {
+        "published_at": "2026-12-28T13:00:38+00:00",
+        "source": "Ars Technica",
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      },
+      {
+        "published_at": "2026-12-28T08:00:00+00:00",
+        "source": "Google Cloud",
+        "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+        "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"
+      }
+    ],
+    "sources": {
+      "Ars Technica": 1,
+      "GitHub Blog": 3,
+      "Google Cloud": 1,
+      "Meta": 1,
+      "Netflix": 1,
+      "The Register": 3
+    }
+  },
+  "window": {
+    "end": "2026-12-30T18:30:00+00:00",
+    "start": "2026-12-29T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

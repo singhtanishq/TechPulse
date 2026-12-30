@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 1705,
+      "date": "2026-12-31",
+      "kevAdded": 8,
+      "knownExploited": 19,
+      "projects": 18,
+      "releases": 2,
+      "techEntries": 10
+    },
+    {
       "cves": 1882,
       "date": "2026-12-30",
       "kevAdded": 4,
@@ -947,16 +956,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-29",
-    "date": "2026-12-30",
-    "daysObserved": 105,
-    "generatedAt": "2026-12-29T23:53:27.774888+00:00",
-    "snapshots": 105,
+    "coveredDate": "2026-12-30",
+    "date": "2026-12-31",
+    "daysObserved": 106,
+    "generatedAt": "2026-12-30T23:55:07.431282+00:00",
+    "snapshots": 106,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 17,
+      "daily_growth": 22,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -964,11 +973,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200437,
+      "stars": 200459,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 25,
+      "daily_growth": 8,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -976,11 +985,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144187,
+      "stars": 144195,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 17,
+      "daily_growth": 23,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -988,11 +997,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138726,
+      "stars": 138749,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 21,
+      "daily_growth": 44,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -1000,11 +1009,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128011,
+      "stars": 128055,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 10,
+      "daily_growth": 23,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -1012,11 +1021,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122799,
+      "stars": 122822,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 64,
+      "daily_growth": 88,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -1024,11 +1033,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122463,
+      "stars": 122551,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 32,
+      "daily_growth": 50,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1036,11 +1045,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116603,
+      "stars": 116653,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 23,
+      "daily_growth": 33,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1048,11 +1057,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106554,
+      "stars": 106587,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 23,
+      "daily_growth": 16,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1060,11 +1069,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99345,
+      "stars": 99361,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 5,
+      "daily_growth": 32,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1072,223 +1081,242 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90425,
+      "stars": 90457,
       "url": "https://github.com/django/django"
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "kind": "major",
+      "project": "node",
+      "publishedAt": "2026-12-30T13:59:28Z",
+      "repository": "nodejs/node",
+      "source": "GitHub",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+      "version": "v27.0.0-alpha.0.6.0"
+    },
+    {
+      "kind": "minor",
+      "project": "framework",
+      "publishedAt": "2026-12-29T21:49:38Z",
+      "repository": "laravel/framework",
+      "source": "GitHub",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.50.0",
+      "version": "v13.50.0"
+    }
+  ],
   "security": {
-    "critical": 149,
-    "high": 587,
-    "kevCatalogTotal": 1874,
+    "critical": 239,
+    "high": 776,
+    "kevCatalogTotal": 1882,
     "latest": [
       {
-        "cvss_score": 8.8,
-        "cvss_version": "3.1",
-        "description": "Improper access control in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
-        "id": "CVE-2026-41086",
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to read arbitrary single-line local files and perform SSRF via a crafted XML request parameter combined with __handleComplex=true on a public requestable, or via legacy XML project import by users with the PROJECTS_VIEW role.",
+        "id": "CVE-2026-89220",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:24:24.063",
-        "publishedAt": "2026-05-12T18:17:20.450",
+        "lastModifiedAt": "2026-12-30T18:19:44.993",
+        "publishedAt": "2026-12-30T13:18:14.723",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Improper access control in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41086"
+        "title": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89220"
       },
       {
-        "cvss_score": 6.2,
-        "cvss_version": "3.1",
-        "description": "External control of file name or path in Azure Portal Windows Admin Center allows an unauthorized attacker to disclose information locally.",
-        "id": "CVE-2025-29819",
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint /utilityBills/print/{id} that allows authenticated tenants to view utility bills belonging to other apartments. The endpoint looks up the bill by its sequential numeric identifier without checking that it belongs to an apartment assigned to the requesting…",
+        "id": "CVE-2026-82031",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:23:58.633",
-        "publishedAt": "2025-04-08T18:16:07.520",
+        "lastModifiedAt": "2026-12-30T18:19:44.697",
+        "publishedAt": "2026-12-30T18:19:44.697",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "External control of file name or path in Azure Portal Windows Admin Center allows an unauthorized attacker to disclose information locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29819"
+        "title": "Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82031"
       },
       {
-        "cvss_score": 7.8,
-        "cvss_version": "3.1",
-        "description": "Improper access control in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
-        "id": "CVE-2026-23660",
+        "cvss_score": 9.1,
+        "cvss_version": "4.0",
+        "description": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without…",
+        "id": "CVE-2026-82030",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:23:44.913",
-        "publishedAt": "2026-03-10T18:18:14.060",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-30T18:19:44.377",
+        "publishedAt": "2026-12-30T18:19:44.377",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Improper access control in Azure Portal Windows Admin Center allows an authorized attacker to elevate privileges locally.",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23660"
-      },
-      {
-        "cvss_score": 4.3,
-        "cvss_version": "3.1",
-        "description": "Windows Admin Center Security Feature Bypass Vulnerability",
-        "id": "CVE-2021-27066",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:23:21.060",
-        "publishedAt": "2021-03-11T16:15:17.927",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Windows Admin Center Security Feature Bypass Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-27066"
+        "title": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82030"
       },
       {
         "cvss_score": 8.6,
         "cvss_version": "4.0",
-        "description": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator to execute arbitrary commands as root. The system_misc module passes the timezone value from the request to the ombu-helper timedate routine, which runs as root through a passwordless sudo rule and concatenates it unescaped into a…",
-        "id": "CVE-2026-73685",
+        "description": "Leantime's Users::getUser method in the JSON-RPC API lacks proper authorization checks, allowing authenticated users to retrieve full user credential rows including password hashes, TOTP secrets, and session tokens. Attackers can exploit this by calling users.getUser with arbitrary user IDs to enumerate all accounts and obtain credentials for offline password cracking, 2FA bypass, and session…",
+        "id": "CVE-2026-59712",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:27.550",
-        "publishedAt": "2026-12-29T17:19:57.363",
+        "lastModifiedAt": "2026-12-30T18:19:43.157",
+        "publishedAt": "2026-07-06T21:16:58.793",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73685"
+        "title": "Leantime's Users::getUser method in the JSON-RPC API lacks proper authorization checks, allowing authenticated users to retrieve full user credential rows…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59712"
       },
       {
-        "cvss_score": 9.1,
+        "cvss_score": 7.5,
         "cvss_version": "3.1",
-        "description": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. Prior to versions 7.0.16 and 8.0.5, a protocol change while processing HTTP/2 traffic could lead to type confusion in Suricata. Crafted traffic may cause Suricata to crash, resulting in denial of service. Versions 7.0.16 and 8.0.5 contain a fix. As a workaround, disable HTTP/2…",
-        "id": "CVE-2026-45764",
+        "description": "Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed responses.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nThe user agent asks for gzip compression and decompresses responses by default. The size limit is compared only with the number of bytes received, and the decompressed output…",
+        "id": "CVE-2026-16483",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:27.287",
-        "publishedAt": "2026-09-10T22:16:56.250",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-30T18:19:41.877",
+        "publishedAt": "2026-12-30T01:18:16.413",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. Prior to versions 7.0.16 and 8.0.5, a…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45764"
+        "title": "Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16483"
       },
       {
-        "cvss_score": 8.8,
+        "cvss_score": 7.5,
         "cvss_version": "3.1",
-        "description": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.26.0, a malicious RDP client can trigger a heap-buffer-overflow write in FreeRDP's server-side clipboard (cliprdr) channel by sending a CB_CLIP_CAPS PDU with a too-small capabilitySetLength. This can crash the server process (remote DoS) and may be exploitable for code execution because it corrupts heap memory. This…",
-        "id": "CVE-2026-44420",
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated client connected to a plain Fast DDS TCP listener can submit an RTCP BIND request naming another peer's transport locator. The listener trusts the requested locator without comparing it to the actual TCP…",
+        "id": "CVE-2026-162647",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:26.930",
-        "publishedAt": "2026-05-29T20:16:24.383",
+        "lastModifiedAt": "2026-12-30T18:19:41.257",
+        "publishedAt": "2026-12-30T18:19:41.257",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.26.0, a malicious RDP client can trigger a heap-buffer-overflow write in FreeRDP's…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44420"
+        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162647"
       },
       {
-        "cvss_score": 7.7,
+        "cvss_score": 5.3,
         "cvss_version": "3.1",
-        "description": "Xibo is an open source digital signage platform with a web content management system and Windows display player software. Prior to 4.4.1, an authenticated Server-Side Request Forgery (SSRF) vulnerability in the Xibo CMS allows users with Library upload permissions to make arbitrary HTTP requests from the CMS server to internal or external network resources. This can be exploited to scan internal…",
-        "id": "CVE-2026-42141",
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the whole-message SRTPS decode path deserializes SecureDataHeader.transform_identifier but selects the first stored participant key material without verifying that the received transformation_kind and transformation_key_id match that material. A…",
+        "id": "CVE-2026-162646",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:26.573",
-        "publishedAt": "2026-05-12T18:17:23.920",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Xibo is an open source digital signage platform with a web content management system and Windows display player software. Prior to 4.4.1, an authenticated…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42141"
-      },
-      {
-        "cvss_score": 8.1,
-        "cvss_version": "3.1",
-        "description": "RT is an open source, enterprise-grade issue and ticket tracking system. Versions 5.0.9 and prior in addition to 6.0.0 through 6.0.2 contain an authentication bypass vulnerability in RT installations that use LDAP/AD for user authentication. Under certain LDAP server configurations, an attacker may be able to authenticate as any LDAP-backed RT user without supplying valid credentials.  This issue…",
-        "id": "CVE-2026-41076",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:26.363",
-        "publishedAt": "2026-05-22T22:16:56.090",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "RT is an open source, enterprise-grade issue and ticket tracking system. Versions 5.0.9 and prior in addition to 6.0.0 through 6.0.2 contain an authentication…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41076"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "3.1",
-        "description": "Combodo iTop is a web-based IT service management tool. Prior to 3.2.3, iTop is vulnerable to PHP object injection in the user preference functionality, which can lead to remote code execution. This issue has been fixed in version 3.2.3.",
-        "id": "CVE-2026-40877",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:26.163",
-        "publishedAt": "2026-08-24T19:16:38.647",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Combodo iTop is a web-based IT service management tool. Prior to 3.2.3, iTop is vulnerable to PHP object injection in the user preference functionality, which…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40877"
-      },
-      {
-        "cvss_score": 8.4,
-        "cvss_version": "4.0",
-        "description": "OpenEXR provides the specification and reference implementation of the EXR file format, an image storage format for the motion picture industry. In versions 3.4.0 through 3.4.9, 3.3.0 through 3.3.9, and 3.2.0 through 3.2.7, `internal_dwa_compressor.h:1722` performs `curc->width * curc->height` in `int32` arithmetic without a `(size_t)` cast. This is the same overflow pattern fixed in other…",
-        "id": "CVE-2026-40244",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:25.900",
-        "publishedAt": "2026-04-21T02:16:08.060",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "OpenEXR provides the specification and reference implementation of the EXR file format, an image storage format for the motion picture industry. In versions…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40244"
-      },
-      {
-        "cvss_score": 6.9,
-        "cvss_version": "4.0",
-        "description": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe allows unrestricted Doctype access via API exploit. Versions 16.14.0 and 15.104.0 contain fixes.",
-        "id": "CVE-2026-39351",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:25.670",
-        "publishedAt": "2026-04-07T19:16:46.213",
+        "lastModifiedAt": "2026-12-30T18:19:40.980",
+        "publishedAt": "2026-12-30T18:19:40.980",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe allows unrestricted Doctype access via API exploit. Versions 16.14.0…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39351"
+        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162646"
       },
       {
         "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe has a SQL injection in bulk_update. This vulnerability is fixed in 16.14.0 and 15.104.0.",
-        "id": "CVE-2026-35614",
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally…",
+        "id": "CVE-2026-162644",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:25.483",
-        "publishedAt": "2026-04-07T17:16:35.753",
+        "lastModifiedAt": "2026-12-30T18:19:40.497",
+        "publishedAt": "2026-12-30T18:19:40.497",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "Frappe is a full-stack web application framework. Prior to 16.14.0 and 15.104.0, Frappe has a SQL injection in bulk_update. This vulnerability is fixed in…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35614"
+        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162644"
       },
       {
-        "cvss_score": 8.1,
+        "cvss_score": 7.5,
         "cvss_version": "3.1",
-        "description": "InvenTree is an Open Source Inventory Management System. From 0.16.0 to before 1.2.7, any authenticated InvenTree user can create a valid API token attributed to any other user in the system — including administrators and superusers — by supplying the target's user ID in the user field of a POST /api/user/tokens/ request. The returned token is immediately usable for full API authentication as the…",
-        "id": "CVE-2026-35478",
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, the AES-GCM-GMAC protected-submessage lookup path can iterate the participant Readers or Writers vector while the same process concurrently registers a secured local endpoint and reallocates that vector. The lookup path does not…",
+        "id": "CVE-2026-162638",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:25.280",
-        "publishedAt": "2026-04-08T20:16:24.630",
+        "lastModifiedAt": "2026-12-30T18:19:40.153",
+        "publishedAt": "2026-12-30T18:19:40.153",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "InvenTree is an Open Source Inventory Management System. From 0.16.0 to before 1.2.7, any authenticated InvenTree user can create a valid API token attributed…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35478"
+        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162638"
       },
       {
-        "cvss_score": 8.5,
-        "cvss_version": "4.0",
-        "description": "hoppscotch is an open source API development ecosystem. Prior to version 2026.3.0, there is a stored XSS vulnerability that can lead to CSRF. This issue has been patched in version 2026.3.0.",
-        "id": "CVE-2026-34932",
+        "cvss_score": 8.2,
+        "cvss_version": "3.1",
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can use consecutive DATA_FRAG messages to make StatelessReader reuse a pending change buffer that is large enough for the sample but too small for the new fragmentation bookkeeping. The reuse path…",
+        "id": "CVE-2026-162630",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-29T18:19:25.150",
-        "publishedAt": "2026-04-02T20:16:28.973",
+        "lastModifiedAt": "2026-12-30T18:19:39.570",
+        "publishedAt": "2026-12-30T18:19:39.570",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "hoppscotch is an open source API development ecosystem. Prior to version 2026.3.0, there is a stored XSS vulnerability that can lead to CSRF. This issue has…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34932"
+        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162630"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote sender can deliver RTPS DATA to a StatelessReader using EXCLUSIVE_OWNERSHIP_QOS with an unmatched writer GUID that is absent from matched_writers_. StatelessReader::change_received continues into the exclusive-ownership…",
+        "id": "CVE-2026-162629",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-30T18:19:39.317",
+        "publishedAt": "2026-12-30T18:19:39.317",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162629"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "3.1",
+        "description": "CubeCart is an ecommerce software solution. Prior to 6.8.5, admin/sources/orders.index.inc.php allows an authenticated administrator with only CC_PERM_READ for orders to reach the bulk multi-action delete and month_purge paths without the CC_PERM_DELETE check enforced by single-order deletion. Both paths invoke Order::deleteOrder(), allowing the account to permanently remove order summary…",
+        "id": "CVE-2026-162621",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-30T18:19:38.710",
+        "publishedAt": "2026-12-30T18:19:38.710",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "CubeCart is an ecommerce software solution. Prior to 6.8.5, admin/sources/orders.index.inc.php allows an authenticated administrator with only CC_PERM_READ for…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162621"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to access the product databases it hosts.\n\nThis issue affects zenon before 16 build 714421.",
+        "id": "CVE-2026-162487",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-30T18:19:37.367",
+        "publishedAt": "2026-12-30T12:19:38.420",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162487"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "This vulnerability exists in the CrelioHealth LIMS due to insufficient authorization checks in the patient report tracking API. An unauthenticated remote attacker could exploit this vulnerability by manipulating parameters in the API requests to access patient reports belonging to affected laboratory accounts on the targeted system.\nSuccessful exploitation of this vulnerability could allow the…",
+        "id": "CVE-2026-162418",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-30T18:19:36.323",
+        "publishedAt": "2026-12-30T13:18:14.333",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "This vulnerability exists in the CrelioHealth LIMS due to insufficient authorization checks in the patient report tracking API. An unauthenticated remote…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162418"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "3.1",
+        "description": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized changes to user accounts.",
+        "id": "CVE-2026-162359",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-30T18:19:35.090",
+        "publishedAt": "2026-12-30T09:18:22.220",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162359"
       }
     ],
-    "low": 111,
-    "medium": 648,
-    "none": 1,
-    "unscored": 386
+    "low": 67,
+    "medium": 555,
+    "none": 0,
+    "unscored": 68
   },
   "snapshot": {
-    "cves": 1882,
-    "kevAdded": 4,
-    "knownExploited": 2,
+    "cves": 1705,
+    "kevAdded": 8,
+    "knownExploited": 19,
     "projects": 18,
-    "releases": 0,
+    "releases": 2,
     "techEntries": 10
   },
   "sources": {
@@ -1303,7 +1331,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 0,
+        "inWindow": 2,
         "status": "partial",
         "total": 57
       }
@@ -1311,15 +1339,15 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 4,
+        "inWindow": 8,
         "status": "success",
-        "total": 1874
+        "total": 1882
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1882,
+        "inWindow": 1705,
         "status": "success",
-        "total": 1882
+        "total": 1705
       }
     },
     "technology": {
@@ -1332,6 +1360,14 @@
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-30T16:00:00+00:00",
+      "source": "GitHub Blog",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-29T16:00:00+00:00",
@@ -1403,14 +1439,6 @@
       "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints . From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are…",
       "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
       "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-27T14:28:00+00:00",
-      "source": "The Register",
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
     }
   ]
 }
