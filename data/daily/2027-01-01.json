@@ -1,0 +1,297 @@
+{
+  "coveredIstDay": "2026-12-31",
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T23:50:38.787928+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 40,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200499,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 32,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144227,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 41,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138790,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 35,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128090,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 39,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122861,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 108,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122659,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 66,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116719,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 15,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106602,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 63,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99424,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 45,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90502,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 1,
+      "other": 0,
+      "patch": 0
+    },
+    "recent": [
+      {
+        "project": "openai-python",
+        "published_at": "2026-12-30T20:52:45Z",
+        "repository": "openai/openai-python",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+        "version": "v3.77.0"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [
+      {
+        "cve_id": "CVE-2026-160777",
+        "date_added": "2026-12-31",
+        "product": "HaloPSA",
+        "vendor_project": "Halo Service Solutions",
+        "vulnerability_name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+      }
+    ],
+    "latest": [
+      {
+        "cvss": 9.3,
+        "description": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL argu",
+        "id": "CVE-2026-163604",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604"
+      },
+      {
+        "cvss": 6.0,
+        "description": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any workspace to retrieve another workspace's file",
+        "id": "CVE-2026-163579",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163579"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from machines belonging to other workspaces by",
+        "id": "CVE-2026-163567",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163567"
+      },
+      {
+        "cvss": 7.1,
+        "description": "Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other tenants' pod logs and metadata. Attackers can r",
+        "id": "CVE-2026-163563",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163563"
+      },
+      {
+        "cvss": 7.7,
+        "description": "StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool that allows attackers to execute code by supplying a crafted plotly_expr argumen",
+        "id": "CVE-2026-163493",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163493"
+      },
+      {
+        "cvss": 8.5,
+        "description": "DHParser before 1.9.13 contains a code injection vulnerability in ingest_config_data() that passes configuration .ini file values to Python eval() with full builtins. Attackers can place a crafted Con",
+        "id": "CVE-2026-163491",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163491"
+      },
+      {
+        "cvss": 5.3,
+        "description": "SyncYomi before 1.9.2 contains an incorrect authorization vulnerability in its sync API that allows authenticated attackers to access other users' sync data via a shared empty-key library. Attackers h",
+        "id": "CVE-2026-163489",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163489"
+      },
+      {
+        "cvss": 8.7,
+        "description": "LUYA luya-module-admin 3.0.0 before 5.0.9 and 6.0.0 before 6.0.4 contains an information disclosure vulnerability in User::fields() that exposes password_verification_token, login_2fa_secret and login",
+        "id": "CVE-2026-163487",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163487"
+      },
+      {
+        "cvss": 5.3,
+        "description": "Containarium 0.46.0 before 0.81.1 contains an authorization bypass vulnerability that allows authenticated tenants to control other tenants' egress relays by supplying arbitrary container_name values.",
+        "id": "CVE-2026-163485",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163485"
+      },
+      {
+        "cvss": 2.3,
+        "description": "SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment() and create_bill_payment() check balance_du",
+        "id": "CVE-2026-163483",
+        "known_exploited": false,
+        "severity": "LOW",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163483"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 111,
+      "HIGH": 248,
+      "LOW": 91,
+      "MEDIUM": 314,
+      "NONE": 0,
+      "UNSCORED": 38
+    }
+  },
+  "snapshot": {
+    "cves": 802,
+    "kevAdded": 1,
+    "knownExploited": 10,
+    "projects": 18,
+    "releases": 1,
+    "techEntries": 7
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 1,
+      "status": "success",
+      "total": 1883
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 1,
+      "status": "partial",
+      "total": 57
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 802,
+      "status": "success",
+      "total": 802
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 7,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 4,
+      "tech": 3
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-31T17:17:01+00:00",
+        "source": "The Register",
+        "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+        "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+      },
+      {
+        "published_at": "2026-12-31T14:09:47+00:00",
+        "source": "The Register",
+        "title": "Ladybird browser flies onto Windows",
+        "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
+      },
+      {
+        "published_at": "2026-12-31T08:30:00+00:00",
+        "source": "The Register",
+        "title": "Phishers created fake video conference to fool CEO into giving up his password",
+        "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+      },
+      {
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      },
+      {
+        "published_at": "2026-12-29T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      },
+      {
+        "published_at": "2026-12-28T22:03:09+00:00",
+        "source": "The Register",
+        "title": "Anthropic under fire for hoovering up metadata on Claude users",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+      },
+      {
+        "published_at": "2026-12-28T20:40:38+00:00",
+        "source": "The Register",
+        "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+        "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+      }
+    ],
+    "sources": {
+      "GitHub Blog": 2,
+      "The Register": 5
+    }
+  },
+  "window": {
+    "end": "2026-12-31T18:30:00+00:00",
+    "start": "2026-12-30T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

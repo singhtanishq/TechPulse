@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 802,
+      "date": "2027-01-01",
+      "kevAdded": 1,
+      "knownExploited": 10,
+      "projects": 18,
+      "releases": 1,
+      "techEntries": 7
+    },
+    {
       "cves": 1705,
       "date": "2026-12-31",
       "kevAdded": 8,
@@ -956,16 +965,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-30",
-    "date": "2026-12-31",
-    "daysObserved": 106,
-    "generatedAt": "2026-12-30T23:55:07.431282+00:00",
-    "snapshots": 106,
+    "coveredDate": "2026-12-31",
+    "date": "2027-01-01",
+    "daysObserved": 107,
+    "generatedAt": "2026-12-31T23:50:38.787928+00:00",
+    "snapshots": 107,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 22,
+      "daily_growth": 40,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -973,11 +982,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200459,
+      "stars": 200499,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 8,
+      "daily_growth": 32,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -985,11 +994,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144195,
+      "stars": 144227,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 23,
+      "daily_growth": 41,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -997,11 +1006,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138749,
+      "stars": 138790,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 44,
+      "daily_growth": 35,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -1009,11 +1018,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128055,
+      "stars": 128090,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 23,
+      "daily_growth": 39,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -1021,11 +1030,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122822,
+      "stars": 122861,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 88,
+      "daily_growth": 108,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -1033,11 +1042,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122551,
+      "stars": 122659,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 50,
+      "daily_growth": 66,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1045,11 +1054,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116653,
+      "stars": 116719,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 33,
+      "daily_growth": 15,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1057,11 +1066,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106587,
+      "stars": 106602,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 16,
+      "daily_growth": 63,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1069,11 +1078,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99361,
+      "stars": 99424,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 32,
+      "daily_growth": 45,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1081,243 +1090,234 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90457,
+      "stars": 90502,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "major",
-      "project": "node",
-      "publishedAt": "2026-12-30T13:59:28Z",
-      "repository": "nodejs/node",
-      "source": "GitHub",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
-      "version": "v27.0.0-alpha.0.6.0"
-    },
-    {
       "kind": "minor",
-      "project": "framework",
-      "publishedAt": "2026-12-29T21:49:38Z",
-      "repository": "laravel/framework",
+      "project": "openai-python",
+      "publishedAt": "2026-12-30T20:52:45Z",
+      "repository": "openai/openai-python",
       "source": "GitHub",
-      "url": "https://github.com/laravel/framework/releases/tag/v13.50.0",
-      "version": "v13.50.0"
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "version": "v3.77.0"
     }
   ],
   "security": {
-    "critical": 239,
-    "high": 776,
-    "kevCatalogTotal": 1882,
+    "critical": 111,
+    "high": 248,
+    "kevCatalogTotal": 1883,
     "latest": [
       {
-        "cvss_score": 8.7,
+        "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to read arbitrary single-line local files and perform SSRF via a crafted XML request parameter combined with __handleComplex=true on a public requestable, or via legacy XML project import by users with the PROJECTS_VIEW role.",
-        "id": "CVE-2026-89220",
+        "description": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn’t reject fields that the type they’re selected on doesn’t define, so their…",
+        "id": "CVE-2026-163604",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:44.993",
-        "publishedAt": "2026-12-30T13:18:14.723",
-        "severity": "HIGH",
+        "lastModifiedAt": "2026-12-31T18:19:43.907",
+        "publishedAt": "2026-12-31T18:19:43.733",
+        "severity": "CRITICAL",
         "source": "NVD",
-        "title": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89220"
+        "title": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604"
+      },
+      {
+        "cvss_score": 6.0,
+        "cvss_version": "4.0",
+        "description": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any workspace to retrieve another workspace's file metadata by querying GET /file-storage/has-file with a known file MD5, since the handler resolves records without workspace-scoping and bypasses the PermissionInterceptor check applied to LIST…",
+        "id": "CVE-2026-163579",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:43.563",
+        "publishedAt": "2026-12-31T16:22:08.827",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163579"
       },
       {
         "cvss_score": 5.3,
         "cvss_version": "4.0",
-        "description": "Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint /utilityBills/print/{id} that allows authenticated tenants to view utility bills belonging to other apartments. The endpoint looks up the bill by its sequential numeric identifier without checking that it belongs to an apartment assigned to the requesting…",
-        "id": "CVE-2026-82031",
+        "description": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from machines belonging to other workspaces by supplying a foreign machineId parameter to endpoints like processList, disk-info, hw-disk-info, network-interfaces, and machine-info. Attackers can exploit the missing workspace ownership check in…",
+        "id": "CVE-2026-163567",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:44.697",
-        "publishedAt": "2026-12-30T18:19:44.697",
+        "lastModifiedAt": "2026-12-31T18:19:43.397",
+        "publishedAt": "2026-12-31T15:18:11.117",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82031"
+        "title": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163567"
       },
       {
-        "cvss_score": 9.1,
+        "cvss_score": 7.1,
         "cvss_version": "4.0",
-        "description": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without…",
-        "id": "CVE-2026-82030",
+        "description": "Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other tenants' pod logs and metadata. Attackers can request the read_log, read_pod or download_log endpoints with another user's cluster, namespace and pod name to obtain credentials, API tokens and internal URLs from container logs.",
+        "id": "CVE-2026-163563",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:44.377",
-        "publishedAt": "2026-12-30T18:19:44.377",
-        "severity": "CRITICAL",
+        "lastModifiedAt": "2026-12-31T18:19:43.227",
+        "publishedAt": "2026-12-31T15:18:09.683",
+        "severity": "HIGH",
         "source": "NVD",
-        "title": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82030"
+        "title": "Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163563"
+      },
+      {
+        "cvss_score": 7.7,
+        "cvss_version": "4.0",
+        "description": "StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool that allows attackers to execute code by supplying a crafted plotly_expr argument. Attackers can bypass validate_plotly_expr() by passing pandas DataFrame.eval by reference in trendline_options, including via prompt injection, to execute OS commands as the MCP server user.",
+        "id": "CVE-2026-163493",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:43.063",
+        "publishedAt": "2026-12-31T13:18:00.567",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool that allows attackers to execute code…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163493"
+      },
+      {
+        "cvss_score": 8.5,
+        "cvss_version": "4.0",
+        "description": "DHParser before 1.9.13 contains a code injection vulnerability in ingest_config_data() that passes configuration .ini file values to Python eval() with full builtins. Attackers can place a crafted Config.ini file in a project folder to execute Python code when ts2python or DHParser-generated parsers start there.",
+        "id": "CVE-2026-163491",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:42.850",
+        "publishedAt": "2026-12-31T13:18:00.170",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "DHParser before 1.9.13 contains a code injection vulnerability in ingest_config_data() that passes configuration .ini file values to Python eval() with full…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163491"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "SyncYomi before 1.9.2 contains an incorrect authorization vulnerability in its sync API that allows authenticated attackers to access other users' sync data via a shared empty-key library. Attackers holding any valid API key can use the apikey query parameter to read, overwrite or merge sync data stored by other keys or session users.",
+        "id": "CVE-2026-163489",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:42.683",
+        "publishedAt": "2026-12-31T13:17:59.763",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "SyncYomi before 1.9.2 contains an incorrect authorization vulnerability in its sync API that allows authenticated attackers to access other users' sync data…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163489"
+      },
+      {
+        "cvss_score": 8.7,
+        "cvss_version": "4.0",
+        "description": "LUYA luya-module-admin 3.0.0 before 5.0.9 and 6.0.0 before 6.0.4 contains an information disclosure vulnerability in User::fields() that exposes password_verification_token, login_2fa_secret and login_2fa_backup_key in admin API output. Attackers with any admin account can read embedded user data, such as file uploaders from the storage data-files action, to obtain two-factor secrets and…",
+        "id": "CVE-2026-163487",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:42.517",
+        "publishedAt": "2026-12-31T13:17:59.333",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "LUYA luya-module-admin 3.0.0 before 5.0.9 and 6.0.0 before 6.0.4 contains an information disclosure vulnerability in User::fields() that exposes…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163487"
+      },
+      {
+        "cvss_score": 5.3,
+        "cvss_version": "4.0",
+        "description": "Containarium 0.46.0 before 0.81.1 contains an authorization bypass vulnerability that allows authenticated tenants to control other tenants' egress relays by supplying arbitrary container_name values. Attackers holding a routes:write token can invoke the StartEgressProxy or StopEgressProxy RPCs against another tenant's container to stop its egress relay, cutting off outbound traffic, or start an…",
+        "id": "CVE-2026-163485",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:42.313",
+        "publishedAt": "2026-12-31T13:17:58.917",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Containarium 0.46.0 before 0.81.1 contains an authorization bypass vulnerability that allows authenticated tenants to control other tenants' egress relays by…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163485"
+      },
+      {
+        "cvss_score": 2.3,
+        "cvss_version": "4.0",
+        "description": "SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment() and create_bill_payment() check balance_due without row locks. Attackers with payment entry rights can send concurrent payment requests against the same invoice or bill on PostgreSQL deployments to drive balance_due negative and mark…",
+        "id": "CVE-2026-163483",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:42.150",
+        "publishedAt": "2026-12-31T13:17:58.523",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment()…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163483"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "OpenShortLink before 0.10.1 contains an authorization bypass vulnerability in the POST /api/v1/links/bulk handler that allows authenticated users to modify other tenants' links by submitting arbitrary link ids. Attackers can supply link ids from another tenant's domain, bypassing the missing requireLinkAccess() check, to delete links or redirect destination URLs to attacker-controlled locations.",
+        "id": "CVE-2026-163481",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:41.987",
+        "publishedAt": "2026-12-31T13:17:58.123",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "OpenShortLink before 0.10.1 contains an authorization bypass vulnerability in the POST /api/v1/links/bulk handler that allows authenticated users to modify…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163481"
+      },
+      {
+        "cvss_score": 2.3,
+        "cvss_version": "4.0",
+        "description": "QuickDrop before 2.0.0 contains a permissive CORS policy in SecurityConfig.corsConfigurationSource() that reflects any Origin while allowing credentialed requests. Attackers can lure an authenticated administrator to a malicious page to issue credentialed GET requests and read file lists, download counts, and instance settings.",
+        "id": "CVE-2026-163479",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:41.830",
+        "publishedAt": "2026-12-31T13:17:57.703",
+        "severity": "LOW",
+        "source": "NVD",
+        "title": "QuickDrop before 2.0.0 contains a permissive CORS policy in SecurityConfig.corsConfigurationSource() that reflects any Origin while allowing credentialed…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163479"
+      },
+      {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "Dokploy before 0.31.1 contains an authorization bypass vulnerability in the project.duplicate tRPC mutation that allows authenticated users to clone services owned by other organizations. Attackers with project create permission can supply foreign service ids in selectedServices to copy environment variables, build secrets, database credentials, mounts and domains into their own project.",
+        "id": "CVE-2026-163477",
+        "known_exploited": false,
+        "lastModifiedAt": "2026-12-31T18:19:41.667",
+        "publishedAt": "2026-12-31T13:17:56.843",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "Dokploy before 0.31.1 contains an authorization bypass vulnerability in the project.duplicate tRPC mutation that allows authenticated users to clone services…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163477"
       },
       {
         "cvss_score": 8.6,
         "cvss_version": "4.0",
-        "description": "Leantime's Users::getUser method in the JSON-RPC API lacks proper authorization checks, allowing authenticated users to retrieve full user credential rows including password hashes, TOTP secrets, and session tokens. Attackers can exploit this by calling users.getUser with arbitrary user IDs to enumerate all accounts and obtain credentials for offline password cracking, 2FA bypass, and session…",
-        "id": "CVE-2026-59712",
+        "description": "Dokploy before 0.31.1 contains an authorization bypass vulnerability that allows authenticated organization owners or admins to take over other organizations' git providers by supplying a foreign gitProviderId. Attackers can call the github.update, gitlab.update, bitbucket.update or gitea.update tRPC mutations to move a provider into their organization, then read its decrypted client secret…",
+        "id": "CVE-2026-163475",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:43.157",
-        "publishedAt": "2026-07-06T21:16:58.793",
+        "lastModifiedAt": "2026-12-31T18:19:41.510",
+        "publishedAt": "2026-12-31T13:17:56.407",
         "severity": "HIGH",
         "source": "NVD",
-        "title": "Leantime's Users::getUser method in the JSON-RPC API lacks proper authorization checks, allowing authenticated users to retrieve full user credential rows…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59712"
+        "title": "Dokploy before 0.31.1 contains an authorization bypass vulnerability that allows authenticated organization owners or admins to take over other organizations'…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163475"
       },
       {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed responses.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nThe user agent asks for gzip compression and decompresses responses by default. The size limit is compared only with the number of bytes received, and the decompressed output…",
-        "id": "CVE-2026-16483",
+        "cvss_score": 6.0,
+        "cvss_version": "4.0",
+        "description": "Distr before 3.5.0 contains an authorization bypass vulnerability in AuthorizeBlob() that allows authenticated users to read other organizations' blobs because ownership of requested digests is never verified. Attackers with any registry credential on multi-organization instances can send GET or HEAD blob requests with known digests to read container image layers and Helm charts.",
+        "id": "CVE-2026-163471",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:41.877",
-        "publishedAt": "2026-12-30T01:18:16.413",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16483"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated client connected to a plain Fast DDS TCP listener can submit an RTCP BIND request naming another peer's transport locator. The listener trusts the requested locator without comparing it to the actual TCP…",
-        "id": "CVE-2026-162647",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:41.257",
-        "publishedAt": "2026-12-30T18:19:41.257",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162647"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "3.1",
-        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the whole-message SRTPS decode path deserializes SecureDataHeader.transform_identifier but selects the first stored participant key material without verifying that the received transformation_kind and transformation_key_id match that material. A…",
-        "id": "CVE-2026-162646",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:40.980",
-        "publishedAt": "2026-12-30T18:19:40.980",
+        "lastModifiedAt": "2026-12-31T18:19:41.353",
+        "publishedAt": "2026-12-31T13:17:55.493",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162646"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally…",
-        "id": "CVE-2026-162644",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:40.497",
-        "publishedAt": "2026-12-30T18:19:40.497",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162644"
-      },
-      {
-        "cvss_score": 7.5,
-        "cvss_version": "3.1",
-        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, the AES-GCM-GMAC protected-submessage lookup path can iterate the participant Readers or Writers vector while the same process concurrently registers a secured local endpoint and reallocates that vector. The lookup path does not…",
-        "id": "CVE-2026-162638",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:40.153",
-        "publishedAt": "2026-12-30T18:19:40.153",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162638"
-      },
-      {
-        "cvss_score": 8.2,
-        "cvss_version": "3.1",
-        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can use consecutive DATA_FRAG messages to make StatelessReader reuse a pending change buffer that is large enough for the sample but too small for the new fragmentation bookkeeping. The reuse path…",
-        "id": "CVE-2026-162630",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:39.570",
-        "publishedAt": "2026-12-30T18:19:39.570",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162630"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote sender can deliver RTPS DATA to a StatelessReader using EXCLUSIVE_OWNERSHIP_QOS with an unmatched writer GUID that is absent from matched_writers_. StatelessReader::change_received continues into the exclusive-ownership…",
-        "id": "CVE-2026-162629",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:39.317",
-        "publishedAt": "2026-12-30T18:19:39.317",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162629"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "3.1",
-        "description": "CubeCart is an ecommerce software solution. Prior to 6.8.5, admin/sources/orders.index.inc.php allows an authenticated administrator with only CC_PERM_READ for orders to reach the bulk multi-action delete and month_purge paths without the CC_PERM_DELETE check enforced by single-order deletion. Both paths invoke Order::deleteOrder(), allowing the account to permanently remove order summary…",
-        "id": "CVE-2026-162621",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:38.710",
-        "publishedAt": "2026-12-30T18:19:38.710",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "CubeCart is an ecommerce software solution. Prior to 6.8.5, admin/sources/orders.index.inc.php allows an authenticated administrator with only CC_PERM_READ for…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162621"
-      },
-      {
-        "cvss_score": 9.3,
-        "cvss_version": "4.0",
-        "description": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to access the product databases it hosts.\n\nThis issue affects zenon before 16 build 714421.",
-        "id": "CVE-2026-162487",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:37.367",
-        "publishedAt": "2026-12-30T12:19:38.420",
-        "severity": "CRITICAL",
-        "source": "NVD",
-        "title": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162487"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "This vulnerability exists in the CrelioHealth LIMS due to insufficient authorization checks in the patient report tracking API. An unauthenticated remote attacker could exploit this vulnerability by manipulating parameters in the API requests to access patient reports belonging to affected laboratory accounts on the targeted system.\nSuccessful exploitation of this vulnerability could allow the…",
-        "id": "CVE-2026-162418",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:36.323",
-        "publishedAt": "2026-12-30T13:18:14.333",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "This vulnerability exists in the CrelioHealth LIMS due to insufficient authorization checks in the patient report tracking API. An unauthenticated remote…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162418"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "3.1",
-        "description": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized changes to user accounts.",
-        "id": "CVE-2026-162359",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-30T18:19:35.090",
-        "publishedAt": "2026-12-30T09:18:22.220",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162359"
+        "title": "Distr before 3.5.0 contains an authorization bypass vulnerability in AuthorizeBlob() that allows authenticated users to read other organizations' blobs because…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163471"
       }
     ],
-    "low": 67,
-    "medium": 555,
+    "low": 91,
+    "medium": 314,
     "none": 0,
-    "unscored": 68
+    "unscored": 38
   },
   "snapshot": {
-    "cves": 1705,
-    "kevAdded": 8,
-    "knownExploited": 19,
+    "cves": 802,
+    "kevAdded": 1,
+    "knownExploited": 10,
     "projects": 18,
-    "releases": 2,
-    "techEntries": 10
+    "releases": 1,
+    "techEntries": 7
   },
   "sources": {
     "opensource": {
@@ -1331,7 +1331,7 @@
     "releases": {
       "github": {
         "failures": 2,
-        "inWindow": 2,
+        "inWindow": 1,
         "status": "partial",
         "total": 57
       }
@@ -1339,27 +1339,51 @@
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 8,
+        "inWindow": 1,
         "status": "success",
-        "total": 1882
+        "total": 1883
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 1705,
+        "inWindow": 802,
         "status": "success",
-        "total": 1705
+        "total": 802
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 10,
+        "inWindow": 7,
         "status": "partial",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "security",
+      "publishedAt": "2026-12-31T17:17:01+00:00",
+      "source": "The Register",
+      "summary": "Sorry, security teams: You've got a lot of work to do",
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+    },
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-31T14:09:47+00:00",
+      "source": "The Register",
+      "summary": "Indie browser hits alpha status and is an alternative to the status quo",
+      "title": "Ladybird browser flies onto Windows",
+      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
+    },
+    {
+      "category": "security",
+      "publishedAt": "2026-12-31T08:30:00+00:00",
+      "source": "The Register",
+      "summary": "Be wary when someone asks you to download an update over Telegram",
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+    },
     {
       "category": "tech",
       "publishedAt": "2026-12-30T16:00:00+00:00",
@@ -1391,54 +1415,6 @@
       "summary": "Researchers gained full control of the device without needing physical access",
       "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
       "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-28T17:00:17+00:00",
-      "source": "Meta",
-      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since…",
-      "title": "Astryx: Building a Design System With the Community",
-      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-28T16:47:45+00:00",
-      "source": "Netflix",
-      "summary": "",
-      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
-      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "source": "GitHub Blog",
-      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient…",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-28T14:01:00+00:00",
-      "source": "The Register",
-      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-28T13:00:38+00:00",
-      "source": "Ars Technica",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-28T08:00:00+00:00",
-      "source": "Google Cloud",
-      "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints . From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are…",
-      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
-      "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"
     }
   ]
 }
