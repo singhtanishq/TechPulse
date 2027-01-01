@@ -1,0 +1,277 @@
+{
+  "coveredIstDay": "2027-01-01",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T23:59:08.732031+00:00",
+  "opensource": {
+    "growthBasis": "previous_reporting_date",
+    "topProjects": [
+      {
+        "daily_growth": 50,
+        "full_name": "tensorflow/tensorflow",
+        "language": "C++",
+        "stars": 200549,
+        "url": "https://github.com/tensorflow/tensorflow"
+      },
+      {
+        "daily_growth": 24,
+        "full_name": "vercel/next.js",
+        "language": "JavaScript",
+        "stars": 144251,
+        "url": "https://github.com/vercel/next.js"
+      },
+      {
+        "daily_growth": 40,
+        "full_name": "golang/go",
+        "language": "Go",
+        "stars": 138830,
+        "url": "https://github.com/golang/go"
+      },
+      {
+        "daily_growth": 31,
+        "full_name": "kubernetes/kubernetes",
+        "language": "Go",
+        "stars": 128121,
+        "url": "https://github.com/kubernetes/kubernetes"
+      },
+      {
+        "daily_growth": 37,
+        "full_name": "nodejs/node",
+        "language": "JavaScript",
+        "stars": 122898,
+        "url": "https://github.com/nodejs/node"
+      },
+      {
+        "daily_growth": 93,
+        "full_name": "rust-lang/rust",
+        "language": "Rust",
+        "stars": 122752,
+        "url": "https://github.com/rust-lang/rust"
+      },
+      {
+        "daily_growth": 54,
+        "full_name": "supabase/supabase",
+        "language": "TypeScript",
+        "stars": 116773,
+        "url": "https://github.com/supabase/supabase"
+      },
+      {
+        "daily_growth": 33,
+        "full_name": "pytorch/pytorch",
+        "language": "Python",
+        "stars": 106635,
+        "url": "https://github.com/pytorch/pytorch"
+      },
+      {
+        "daily_growth": 35,
+        "full_name": "tailwindlabs/tailwindcss",
+        "language": "TypeScript",
+        "stars": 99459,
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "daily_growth": 34,
+        "full_name": "django/django",
+        "language": "Python",
+        "stars": 90536,
+        "url": "https://github.com/django/django"
+      }
+    ]
+  },
+  "releases": {
+    "categories": {
+      "major": 0,
+      "minor": 0,
+      "other": 0,
+      "patch": 1
+    },
+    "recent": [
+      {
+        "project": "core",
+        "published_at": "2027-01-01T01:37:42Z",
+        "repository": "vuejs/core",
+        "url": "https://github.com/vuejs/core/releases/tag/v3.5.49",
+        "version": "v3.5.49"
+      }
+    ]
+  },
+  "security": {
+    "kevRecent": [],
+    "latest": [
+      {
+        "cvss": 7.1,
+        "description": "The drag-drop-content-types-strapi5 plugin before 1.1.2 contains an authorization bypass vulnerability that allows authenticated admin panel users to query private fields by passing unchecked filters ",
+        "id": "CVE-2027-26761",
+        "known_exploited": false,
+        "severity": "HIGH",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26761"
+      },
+      {
+        "cvss": 9.3,
+        "description": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with au",
+        "id": "CVE-2027-26760",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760"
+      },
+      {
+        "cvss": 9.2,
+        "description": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restart",
+        "id": "CVE-2027-26759",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26759"
+      },
+      {
+        "cvss": 6.9,
+        "description": "ElementsController::actionSave() (/actions/elements/save) lets a request set an asset's newLocation, and Asset::canSave() only checks permissions on the volume the asset is currently in. The destinati",
+        "id": "CVE-2027-1984",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1984"
+      },
+      {
+        "cvss": 6.9,
+        "description": "OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts client-supplied X-User-ID and X-Wallet-Address headers when no valid JWT is present",
+        "id": "CVE-2026-163977",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163977"
+      },
+      {
+        "cvss": 6.9,
+        "description": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts client-supplied wallet identifiers when no valid JWT is presented. Unauthenticate",
+        "id": "CVE-2026-163976",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163976"
+      },
+      {
+        "cvss": 9.3,
+        "description": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauth",
+        "id": "CVE-2026-163975",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975"
+      },
+      {
+        "cvss": 6.9,
+        "description": "Data-Analysis-Agent before 1.7.2 contains a server-side request forgery vulnerability in proxy_image() in api/system.py that allows unauthenticated attackers to fetch internal URLs via the url paramet",
+        "id": "CVE-2026-163974",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163974"
+      },
+      {
+        "cvss": 9.3,
+        "description": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials",
+        "id": "CVE-2026-163973",
+        "known_exploited": false,
+        "severity": "CRITICAL",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973"
+      },
+      {
+        "cvss": 6.9,
+        "description": "Formbricks before 5.0.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to bypass single-use link protection in the v1 client responses handler. Attackers can send",
+        "id": "CVE-2026-163972",
+        "known_exploited": false,
+        "severity": "MEDIUM",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163972"
+      }
+    ],
+    "severity": {
+      "CRITICAL": 26,
+      "HIGH": 174,
+      "LOW": 16,
+      "MEDIUM": 212,
+      "NONE": 0,
+      "UNSCORED": 81
+    }
+  },
+  "snapshot": {
+    "cves": 509,
+    "kevAdded": 0,
+    "knownExploited": 2,
+    "projects": 18,
+    "releases": 1,
+    "techEntries": 5
+  },
+  "sources": {
+    "cisa": {
+      "failures": 0,
+      "inWindow": 0,
+      "status": "empty",
+      "total": 1883
+    },
+    "github_releases": {
+      "failures": 2,
+      "inWindow": 1,
+      "status": "partial",
+      "total": 58
+    },
+    "github_repos": {
+      "failures": 2,
+      "inWindow": 18,
+      "status": "partial",
+      "total": 18
+    },
+    "nvd": {
+      "failures": 0,
+      "inWindow": 509,
+      "status": "success",
+      "total": 509
+    },
+    "rss": {
+      "failures": 2,
+      "inWindow": 5,
+      "status": "partial",
+      "total": 231
+    }
+  },
+  "technology": {
+    "categories": {
+      "security": 2,
+      "tech": 3
+    },
+    "recent": [
+      {
+        "published_at": "2026-12-31T19:42:50+00:00",
+        "source": "The Register",
+        "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+        "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770"
+      },
+      {
+        "published_at": "2026-12-31T17:17:01+00:00",
+        "source": "The Register",
+        "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+        "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+      },
+      {
+        "published_at": "2026-12-31T14:09:47+00:00",
+        "source": "The Register",
+        "title": "Ladybird browser flies onto Windows",
+        "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
+      },
+      {
+        "published_at": "2026-12-31T08:30:00+00:00",
+        "source": "The Register",
+        "title": "Phishers created fake video conference to fool CEO into giving up his password",
+        "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+      },
+      {
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "GitHub Blog",
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      }
+    ],
+    "sources": {
+      "GitHub Blog": 1,
+      "The Register": 4
+    }
+  },
+  "window": {
+    "end": "2027-01-01T18:30:00+00:00",
+    "start": "2026-12-31T18:30:00+00:00",
+    "timezone": "Asia/Kolkata"
+  }
+}

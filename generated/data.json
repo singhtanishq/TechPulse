@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "cves": 509,
+      "date": "2027-01-02",
+      "kevAdded": 0,
+      "knownExploited": 2,
+      "projects": 18,
+      "releases": 1,
+      "techEntries": 5
+    },
+    {
       "cves": 802,
       "date": "2027-01-01",
       "kevAdded": 1,
@@ -965,16 +974,16 @@
     }
   ],
   "meta": {
-    "coveredDate": "2026-12-31",
-    "date": "2027-01-01",
-    "daysObserved": 107,
-    "generatedAt": "2026-12-31T23:50:38.787928+00:00",
-    "snapshots": 107,
+    "coveredDate": "2027-01-01",
+    "date": "2027-01-02",
+    "daysObserved": 108,
+    "generatedAt": "2027-01-01T23:59:08.732031+00:00",
+    "snapshots": 108,
     "timezone": "Asia/Kolkata"
   },
   "openSource": [
     {
-      "daily_growth": 40,
+      "daily_growth": 50,
       "description": "An Open Source Machine Learning Framework for Everyone",
       "full_name": "tensorflow/tensorflow",
       "growth_available": true,
@@ -982,11 +991,11 @@
       "name": "tensorflow",
       "rank": 1,
       "source": "GitHub",
-      "stars": 200499,
+      "stars": 200549,
       "url": "https://github.com/tensorflow/tensorflow"
     },
     {
-      "daily_growth": 32,
+      "daily_growth": 24,
       "description": "The React Framework",
       "full_name": "vercel/next.js",
       "growth_available": true,
@@ -994,11 +1003,11 @@
       "name": "next.js",
       "rank": 2,
       "source": "GitHub",
-      "stars": 144227,
+      "stars": 144251,
       "url": "https://github.com/vercel/next.js"
     },
     {
-      "daily_growth": 41,
+      "daily_growth": 40,
       "description": "The Go programming language",
       "full_name": "golang/go",
       "growth_available": true,
@@ -1006,11 +1015,11 @@
       "name": "go",
       "rank": 3,
       "source": "GitHub",
-      "stars": 138790,
+      "stars": 138830,
       "url": "https://github.com/golang/go"
     },
     {
-      "daily_growth": 35,
+      "daily_growth": 31,
       "description": "Production-Grade Container Scheduling and Management",
       "full_name": "kubernetes/kubernetes",
       "growth_available": true,
@@ -1018,11 +1027,11 @@
       "name": "kubernetes",
       "rank": 4,
       "source": "GitHub",
-      "stars": 128090,
+      "stars": 128121,
       "url": "https://github.com/kubernetes/kubernetes"
     },
     {
-      "daily_growth": 39,
+      "daily_growth": 37,
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "full_name": "nodejs/node",
       "growth_available": true,
@@ -1030,11 +1039,11 @@
       "name": "node",
       "rank": 5,
       "source": "GitHub",
-      "stars": 122861,
+      "stars": 122898,
       "url": "https://github.com/nodejs/node"
     },
     {
-      "daily_growth": 108,
+      "daily_growth": 93,
       "description": "Empowering everyone to build reliable and efficient software.",
       "full_name": "rust-lang/rust",
       "growth_available": true,
@@ -1042,11 +1051,11 @@
       "name": "rust",
       "rank": 6,
       "source": "GitHub",
-      "stars": 122659,
+      "stars": 122752,
       "url": "https://github.com/rust-lang/rust"
     },
     {
-      "daily_growth": 66,
+      "daily_growth": 54,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "full_name": "supabase/supabase",
       "growth_available": true,
@@ -1054,11 +1063,11 @@
       "name": "supabase",
       "rank": 7,
       "source": "GitHub",
-      "stars": 116719,
+      "stars": 116773,
       "url": "https://github.com/supabase/supabase"
     },
     {
-      "daily_growth": 15,
+      "daily_growth": 33,
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "full_name": "pytorch/pytorch",
       "growth_available": true,
@@ -1066,11 +1075,11 @@
       "name": "pytorch",
       "rank": 8,
       "source": "GitHub",
-      "stars": 106602,
+      "stars": 106635,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
-      "daily_growth": 63,
+      "daily_growth": 35,
       "description": "A utility-first CSS framework for rapid UI development.",
       "full_name": "tailwindlabs/tailwindcss",
       "growth_available": true,
@@ -1078,11 +1087,11 @@
       "name": "tailwindcss",
       "rank": 9,
       "source": "GitHub",
-      "stars": 99424,
+      "stars": 99459,
       "url": "https://github.com/tailwindlabs/tailwindcss"
     },
     {
-      "daily_growth": 45,
+      "daily_growth": 34,
       "description": "The Web framework for perfectionists with deadlines.",
       "full_name": "django/django",
       "growth_available": true,
@@ -1090,234 +1099,234 @@
       "name": "django",
       "rank": 10,
       "source": "GitHub",
-      "stars": 90502,
+      "stars": 90536,
       "url": "https://github.com/django/django"
     }
   ],
   "releases": [
     {
-      "kind": "minor",
-      "project": "openai-python",
-      "publishedAt": "2026-12-30T20:52:45Z",
-      "repository": "openai/openai-python",
+      "kind": "patch",
+      "project": "core",
+      "publishedAt": "2027-01-01T01:37:42Z",
+      "repository": "vuejs/core",
       "source": "GitHub",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
-      "version": "v3.77.0"
+      "url": "https://github.com/vuejs/core/releases/tag/v3.5.49",
+      "version": "v3.5.49"
     }
   ],
   "security": {
-    "critical": 111,
-    "high": 248,
+    "critical": 26,
+    "high": 174,
     "kevCatalogTotal": 1883,
     "latest": [
       {
+        "cvss_score": 7.1,
+        "cvss_version": "4.0",
+        "description": "The drag-drop-content-types-strapi5 plugin before 1.1.2 contains an authorization bypass vulnerability that allows authenticated admin panel users to query private fields by passing unchecked filters to findMany() in sortIndex(). Attackers with read permission on one sortable content type can send crafted filters to the sort-index endpoint to disclose private fields of related admin users…",
+        "id": "CVE-2027-26761",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:24.260",
+        "publishedAt": "2027-01-01T18:19:24.260",
+        "severity": "HIGH",
+        "source": "NVD",
+        "title": "The drag-drop-content-types-strapi5 plugin before 1.1.2 contains an authorization bypass vulnerability that allows authenticated admin panel users to query…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26761"
+      },
+      {
         "cvss_score": 9.3,
         "cvss_version": "4.0",
-        "description": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn’t reject fields that the type they’re selected on doesn’t define, so their…",
-        "id": "CVE-2026-163604",
+        "description": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the…",
+        "id": "CVE-2027-26760",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:43.907",
-        "publishedAt": "2026-12-31T18:19:43.733",
+        "lastModifiedAt": "2027-01-01T18:19:24.063",
+        "publishedAt": "2027-01-01T18:19:24.063",
         "severity": "CRITICAL",
         "source": "NVD",
-        "title": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604"
+        "title": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760"
       },
       {
-        "cvss_score": 6.0,
+        "cvss_score": 9.2,
         "cvss_version": "4.0",
-        "description": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any workspace to retrieve another workspace's file metadata by querying GET /file-storage/has-file with a known file MD5, since the handler resolves records without workspace-scoping and bypasses the PermissionInterceptor check applied to LIST…",
-        "id": "CVE-2026-163579",
+        "description": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator account or set login type to none, disabling authentication.",
+        "id": "CVE-2027-26759",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:43.563",
-        "publishedAt": "2026-12-31T16:22:08.827",
+        "lastModifiedAt": "2027-01-01T18:19:23.830",
+        "publishedAt": "2027-01-01T18:19:23.387",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26759"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "ElementsController::actionSave() (/actions/elements/save) lets a request set an asset's newLocation, and Asset::canSave() only checks permissions on the volume the asset is currently in. The destination folder's volume is never checked, so saving an asset with a newLocation in another volume moves its file there without saveAssets permission on that volume. element-indexes/save-elements is…",
+        "id": "CVE-2027-1984",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:23.310",
+        "publishedAt": "2027-01-01T18:19:23.143",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163579"
+        "title": "ElementsController::actionSave() (/actions/elements/save) lets a request set an asset's newLocation, and Asset::canSave() only checks permissions on the volume…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1984"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts client-supplied X-User-ID and X-Wallet-Address headers when no valid JWT is present. Unauthenticated attackers can supply another user's identifier to mark lessons complete and record course, coding, quiz and exam activity under that user's account.",
+        "id": "CVE-2026-163977",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:22.720",
+        "publishedAt": "2027-01-01T18:19:22.550",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts client-supplied X-User-ID and…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163977"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts client-supplied wallet identifiers when no valid JWT is presented. Unauthenticated attackers can send a victim's public wallet address in the X-Wallet-Address header to read dashboard data and change the victim's username and profile.",
+        "id": "CVE-2026-163976",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:22.507",
+        "publishedAt": "2027-01-01T18:19:22.340",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts client-supplied wallet identifiers when…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163976"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT, taking over or creating the account bound to that wallet.",
+        "id": "CVE-2026-163975",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:22.300",
+        "publishedAt": "2027-01-01T18:19:22.123",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Data-Analysis-Agent before 1.7.2 contains a server-side request forgery vulnerability in proxy_image() in api/system.py that allows unauthenticated attackers to fetch internal URLs via the url parameter. Attackers can request loopback, private, or link-local addresses through GET /api/proxy-image to read internal HTTP services, including cloud instance metadata endpoints.",
+        "id": "CVE-2026-163974",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:21.933",
+        "publishedAt": "2027-01-01T18:19:21.933",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Data-Analysis-Agent before 1.7.2 contains a server-side request forgery vulnerability in proxy_image() in api/system.py that allows unauthenticated attackers…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163974"
+      },
+      {
+        "cvss_score": 9.3,
+        "cvss_version": "4.0",
+        "description": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.",
+        "id": "CVE-2026-163973",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:21.750",
+        "publishedAt": "2027-01-01T18:19:21.750",
+        "severity": "CRITICAL",
+        "source": "NVD",
+        "title": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Formbricks before 5.0.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to bypass single-use link protection in the v1 client responses handler. Attackers can send POST requests to /api/v1/client/{environmentId}/responses omitting singleUseId or setting it to null to submit unlimited responses to single-use surveys.",
+        "id": "CVE-2026-163972",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:21.710",
+        "publishedAt": "2027-01-01T18:19:21.543",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Formbricks before 5.0.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to bypass single-use link protection in the v1…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163972"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge verified emails by supplying data.verifiedEmail to client response endpoints. Attackers can submit or patch responses via the v1 and v2 client responses APIs under any email address, impersonating respondents and blocking victims through the one-response-per-email check.",
+        "id": "CVE-2026-163971",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:21.503",
+        "publishedAt": "2027-01-01T18:19:21.340",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge verified emails by supplying…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163971"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to submit responses to PIN-protected link surveys without the PIN. Attackers who know survey and environment IDs can call the v1 and v2 client responses endpoints, which never check survey.pin, to create and finish responses.",
+        "id": "CVE-2026-163970",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:21.300",
+        "publishedAt": "2027-01-01T18:19:21.123",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to submit responses to PIN-protected link surveys…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163970"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Formbricks before 5.3.0 contains a user enumeration vulnerability that allows unauthenticated attackers to identify registered accounts through response discrepancies in the createEmailTokenAction server action. Attackers can repeatedly invoke the action with candidate email addresses, distinguishing signed tokens from 'Invalid request' errors without rate limits, to enumerate users at scale.",
+        "id": "CVE-2026-163969",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:21.077",
+        "publishedAt": "2027-01-01T18:19:20.913",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Formbricks before 5.3.0 contains a user enumeration vulnerability that allows unauthenticated attackers to identify registered accounts through response…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163969"
+      },
+      {
+        "cvss_score": 6.9,
+        "cvss_version": "4.0",
+        "description": "Formbricks before 5.3.0 contains an information disclosure vulnerability that allows unauthenticated users to read internal survey configuration through getSurveyWithMetadata() returning full survey objects. Attackers who know a link survey ID can view the public page or call validateSurveyPinAction to obtain follow-up email recipients, subjects, bodies and segment targeting rules.",
+        "id": "CVE-2026-163968",
+        "known_exploited": false,
+        "lastModifiedAt": "2027-01-01T18:19:20.880",
+        "publishedAt": "2027-01-01T18:19:20.703",
+        "severity": "MEDIUM",
+        "source": "NVD",
+        "title": "Formbricks before 5.3.0 contains an information disclosure vulnerability that allows unauthenticated users to read internal survey configuration through…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163968"
       },
       {
         "cvss_score": 5.3,
         "cvss_version": "4.0",
-        "description": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from machines belonging to other workspaces by supplying a foreign machineId parameter to endpoints like processList, disk-info, hw-disk-info, network-interfaces, and machine-info. Attackers can exploit the missing workspace ownership check in…",
-        "id": "CVE-2026-163567",
+        "description": "EGroupware 26.0.20251208 before 26.10.20261012 contains an unrestricted file upload vulnerability in StreamWrapper::deny_script() that allows authenticated users to bypass its case-sensitive script-extension denylist. Attackers with write access to a filesystem-backed VFS directory can upload shell.PHP, .phtml, .phar, .htaccess or .user.ini files to execute code or inject web server configuration.",
+        "id": "CVE-2026-163967",
         "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:43.397",
-        "publishedAt": "2026-12-31T15:18:11.117",
+        "lastModifiedAt": "2027-01-01T18:19:20.660",
+        "publishedAt": "2027-01-01T18:19:20.490",
         "severity": "MEDIUM",
         "source": "NVD",
-        "title": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163567"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other tenants' pod logs and metadata. Attackers can request the read_log, read_pod or download_log endpoints with another user's cluster, namespace and pod name to obtain credentials, API tokens and internal URLs from container logs.",
-        "id": "CVE-2026-163563",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:43.227",
-        "publishedAt": "2026-12-31T15:18:09.683",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163563"
-      },
-      {
-        "cvss_score": 7.7,
-        "cvss_version": "4.0",
-        "description": "StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool that allows attackers to execute code by supplying a crafted plotly_expr argument. Attackers can bypass validate_plotly_expr() by passing pandas DataFrame.eval by reference in trendline_options, including via prompt injection, to execute OS commands as the MCP server user.",
-        "id": "CVE-2026-163493",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:43.063",
-        "publishedAt": "2026-12-31T13:18:00.567",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool that allows attackers to execute code…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163493"
-      },
-      {
-        "cvss_score": 8.5,
-        "cvss_version": "4.0",
-        "description": "DHParser before 1.9.13 contains a code injection vulnerability in ingest_config_data() that passes configuration .ini file values to Python eval() with full builtins. Attackers can place a crafted Config.ini file in a project folder to execute Python code when ts2python or DHParser-generated parsers start there.",
-        "id": "CVE-2026-163491",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:42.850",
-        "publishedAt": "2026-12-31T13:18:00.170",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "DHParser before 1.9.13 contains a code injection vulnerability in ingest_config_data() that passes configuration .ini file values to Python eval() with full…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163491"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "4.0",
-        "description": "SyncYomi before 1.9.2 contains an incorrect authorization vulnerability in its sync API that allows authenticated attackers to access other users' sync data via a shared empty-key library. Attackers holding any valid API key can use the apikey query parameter to read, overwrite or merge sync data stored by other keys or session users.",
-        "id": "CVE-2026-163489",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:42.683",
-        "publishedAt": "2026-12-31T13:17:59.763",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "SyncYomi before 1.9.2 contains an incorrect authorization vulnerability in its sync API that allows authenticated attackers to access other users' sync data…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163489"
-      },
-      {
-        "cvss_score": 8.7,
-        "cvss_version": "4.0",
-        "description": "LUYA luya-module-admin 3.0.0 before 5.0.9 and 6.0.0 before 6.0.4 contains an information disclosure vulnerability in User::fields() that exposes password_verification_token, login_2fa_secret and login_2fa_backup_key in admin API output. Attackers with any admin account can read embedded user data, such as file uploaders from the storage data-files action, to obtain two-factor secrets and…",
-        "id": "CVE-2026-163487",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:42.517",
-        "publishedAt": "2026-12-31T13:17:59.333",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "LUYA luya-module-admin 3.0.0 before 5.0.9 and 6.0.0 before 6.0.4 contains an information disclosure vulnerability in User::fields() that exposes…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163487"
-      },
-      {
-        "cvss_score": 5.3,
-        "cvss_version": "4.0",
-        "description": "Containarium 0.46.0 before 0.81.1 contains an authorization bypass vulnerability that allows authenticated tenants to control other tenants' egress relays by supplying arbitrary container_name values. Attackers holding a routes:write token can invoke the StartEgressProxy or StopEgressProxy RPCs against another tenant's container to stop its egress relay, cutting off outbound traffic, or start an…",
-        "id": "CVE-2026-163485",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:42.313",
-        "publishedAt": "2026-12-31T13:17:58.917",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Containarium 0.46.0 before 0.81.1 contains an authorization bypass vulnerability that allows authenticated tenants to control other tenants' egress relays by…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163485"
-      },
-      {
-        "cvss_score": 2.3,
-        "cvss_version": "4.0",
-        "description": "SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment() and create_bill_payment() check balance_due without row locks. Attackers with payment entry rights can send concurrent payment requests against the same invoice or bill on PostgreSQL deployments to drive balance_due negative and mark…",
-        "id": "CVE-2026-163483",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:42.150",
-        "publishedAt": "2026-12-31T13:17:58.523",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment()…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163483"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "OpenShortLink before 0.10.1 contains an authorization bypass vulnerability in the POST /api/v1/links/bulk handler that allows authenticated users to modify other tenants' links by submitting arbitrary link ids. Attackers can supply link ids from another tenant's domain, bypassing the missing requireLinkAccess() check, to delete links or redirect destination URLs to attacker-controlled locations.",
-        "id": "CVE-2026-163481",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:41.987",
-        "publishedAt": "2026-12-31T13:17:58.123",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "OpenShortLink before 0.10.1 contains an authorization bypass vulnerability in the POST /api/v1/links/bulk handler that allows authenticated users to modify…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163481"
-      },
-      {
-        "cvss_score": 2.3,
-        "cvss_version": "4.0",
-        "description": "QuickDrop before 2.0.0 contains a permissive CORS policy in SecurityConfig.corsConfigurationSource() that reflects any Origin while allowing credentialed requests. Attackers can lure an authenticated administrator to a malicious page to issue credentialed GET requests and read file lists, download counts, and instance settings.",
-        "id": "CVE-2026-163479",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:41.830",
-        "publishedAt": "2026-12-31T13:17:57.703",
-        "severity": "LOW",
-        "source": "NVD",
-        "title": "QuickDrop before 2.0.0 contains a permissive CORS policy in SecurityConfig.corsConfigurationSource() that reflects any Origin while allowing credentialed…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163479"
-      },
-      {
-        "cvss_score": 7.1,
-        "cvss_version": "4.0",
-        "description": "Dokploy before 0.31.1 contains an authorization bypass vulnerability in the project.duplicate tRPC mutation that allows authenticated users to clone services owned by other organizations. Attackers with project create permission can supply foreign service ids in selectedServices to copy environment variables, build secrets, database credentials, mounts and domains into their own project.",
-        "id": "CVE-2026-163477",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:41.667",
-        "publishedAt": "2026-12-31T13:17:56.843",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Dokploy before 0.31.1 contains an authorization bypass vulnerability in the project.duplicate tRPC mutation that allows authenticated users to clone services…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163477"
-      },
-      {
-        "cvss_score": 8.6,
-        "cvss_version": "4.0",
-        "description": "Dokploy before 0.31.1 contains an authorization bypass vulnerability that allows authenticated organization owners or admins to take over other organizations' git providers by supplying a foreign gitProviderId. Attackers can call the github.update, gitlab.update, bitbucket.update or gitea.update tRPC mutations to move a provider into their organization, then read its decrypted client secret…",
-        "id": "CVE-2026-163475",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:41.510",
-        "publishedAt": "2026-12-31T13:17:56.407",
-        "severity": "HIGH",
-        "source": "NVD",
-        "title": "Dokploy before 0.31.1 contains an authorization bypass vulnerability that allows authenticated organization owners or admins to take over other organizations'…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163475"
-      },
-      {
-        "cvss_score": 6.0,
-        "cvss_version": "4.0",
-        "description": "Distr before 3.5.0 contains an authorization bypass vulnerability in AuthorizeBlob() that allows authenticated users to read other organizations' blobs because ownership of requested digests is never verified. Attackers with any registry credential on multi-organization instances can send GET or HEAD blob requests with known digests to read container image layers and Helm charts.",
-        "id": "CVE-2026-163471",
-        "known_exploited": false,
-        "lastModifiedAt": "2026-12-31T18:19:41.353",
-        "publishedAt": "2026-12-31T13:17:55.493",
-        "severity": "MEDIUM",
-        "source": "NVD",
-        "title": "Distr before 3.5.0 contains an authorization bypass vulnerability in AuthorizeBlob() that allows authenticated users to read other organizations' blobs because…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163471"
+        "title": "EGroupware 26.0.20251208 before 26.10.20261012 contains an unrestricted file upload vulnerability in StreamWrapper::deny_script() that allows authenticated…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163967"
       }
     ],
-    "low": 91,
-    "medium": 314,
+    "low": 16,
+    "medium": 212,
     "none": 0,
-    "unscored": 38
+    "unscored": 81
   },
   "snapshot": {
-    "cves": 802,
-    "kevAdded": 1,
-    "knownExploited": 10,
+    "cves": 509,
+    "kevAdded": 0,
+    "knownExploited": 2,
     "projects": 18,
     "releases": 1,
-    "techEntries": 7
+    "techEntries": 5
   },
   "sources": {
     "opensource": {
@@ -1333,33 +1342,41 @@
         "failures": 2,
         "inWindow": 1,
         "status": "partial",
-        "total": 57
+        "total": 58
       }
     },
     "security": {
       "cisa": {
         "failures": 0,
-        "inWindow": 1,
-        "status": "success",
+        "inWindow": 0,
+        "status": "empty",
         "total": 1883
       },
       "nvd": {
         "failures": 0,
-        "inWindow": 802,
+        "inWindow": 509,
         "status": "success",
-        "total": 802
+        "total": 509
       }
     },
     "technology": {
       "rss": {
         "failures": 2,
-        "inWindow": 7,
+        "inWindow": 5,
         "status": "partial",
         "total": 231
       }
     }
   },
   "technology": [
+    {
+      "category": "tech",
+      "publishedAt": "2026-12-31T19:42:50+00:00",
+      "source": "The Register",
+      "summary": "Does vinyl still sound better when the music comes from pixels?",
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770"
+    },
     {
       "category": "security",
       "publishedAt": "2026-12-31T17:17:01+00:00",
@@ -1391,30 +1408,6 @@
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
-    },
-    {
-      "category": "tech",
-      "publishedAt": "2026-12-29T16:00:00+00:00",
-      "source": "GitHub Blog",
-      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared…",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-28T22:03:09+00:00",
-      "source": "The Register",
-      "summary": "The Claudefather is watching",
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-    },
-    {
-      "category": "security",
-      "publishedAt": "2026-12-28T20:40:38+00:00",
-      "source": "The Register",
-      "summary": "Researchers gained full control of the device without needing physical access",
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
     }
   ]
 }
